@@ -1,0 +1,38 @@
+name: Deploy
+
+on:
+  push:
+    branches: [ "master" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Deploy
+        uses: appleboy/ssh-action@v1.2.5
+        with:
+          host: ${{ secrets.PHILO_CICD_HOST }}
+          username: ${{ secrets.PHILO_CICD_USER }}
+          key: ${{ secrets.PHILO_CICD_KEY }}
+          # Bỏ trống được; nên đặt để xác thực host key (chống MITM).
+          fingerprint: ${{ secrets.PHILO_CICD_FINGERPRINT }}
+          script_stop: true
+          command_timeout: 10m
+          script: |
+            set -euo pipefail
+            cd /mnt/SSD2/philosophy-atlas
+            git fetch --prune origin master
+            git reset --hard origin/master
+            bash run up
+            PORT=$(grep -E '^PORT=' .env 2>/dev/null | cut -d= -f2- || true)
+            curl -fsS --retry 10 --retry-delay 2 --retry-connrefused \
+              "http://127.0.0.1:${PORT:-8787}/api/health"
