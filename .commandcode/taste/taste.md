@@ -1,0 +1,2 @@
+- Communicates in Vietnamese and expects Vietnamese-language deliverables (UI copy, system prompts, docs, comments) for Vietnamese-language projects. Confidence: 0.8
+- Prefers UIs where clicking a suggested prompt auto-triggers the answer, and the answer plus any follow-up history is persisted locally so re-clicking restores the saved thread instead of recomputing it. Confidence: 0.65

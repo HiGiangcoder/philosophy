@@ -1,0 +1,1049 @@
+{
+  "id": "dao-duc-hoc",
+  "order": 5,
+  "name": "Đạo đức học",
+  "en": "Ethics",
+  "icon": "⚖",
+  "description": "Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.",
+  "topics": [
+    {
+      "id": "dao-duc-hoc",
+      "name": "Đạo đức học",
+      "en": "Ethics",
+      "summary": "Lĩnh vực triết học về giá trị đạo đức, hành vi đúng sai, phẩm chất tốt xấu và cách con người nên sống.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Điều gì làm cho một hành động là đúng hay sai?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Có giá trị đạo đức khách quan không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Đạo đức là sản phẩm của tự nhiên, xã hội hay lý trí?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Đức hạnh luận của Aristotle, nghĩa vụ luận của Kant và hệ quả luận của Mill bất đồng ở điểm nào về cách xác định hành vi đúng?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Đạo đức học khác siêu đạo đức học và đạo đức học chuẩn tắc ở chỗ nào: nghiên cứu tiêu chuẩn hay nghiên cứu bản chất của việc đánh giá?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Dùng các khái niệm 'Nghĩa vụ' và 'Trách nhiệm' của Aristotle, Kant và Bernard Williams, ta phân tích một quyết định nghề nghiệp cụ thể ra sao?"
+        }
+      ],
+      "concepts": [
+        "Tốt",
+        "Đúng",
+        "Nghĩa vụ",
+        "Đức hạnh",
+        "Giá trị",
+        "Trách nhiệm"
+      ],
+      "thinkers": [
+        "Socrates",
+        "Aristotle",
+        "Immanuel Kant",
+        "John Stuart Mill",
+        "Bernard Williams"
+      ],
+      "texts": [
+        "Aristotle — Nicomachean Ethics",
+        "Kant — Groundwork",
+        "Mill — Utilitarianism"
+      ],
+      "related": [
+        "dao-duc-hoc-chuan-tac",
+        "sieu-dao-duc-hoc",
+        "cong-ly"
+      ],
+      "content": "## Khái quát\n\nLĩnh vực triết học về giá trị đạo đức, hành vi đúng sai, phẩm chất tốt xấu và cách con người nên sống.\n\n**Đạo đức học** (*Ethics*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Tốt, Đúng, Nghĩa vụ, Đức hạnh, Giá trị và Trách nhiệm.\n**Triết gia/tác giả tiêu biểu:** Socrates, Aristotle, Immanuel Kant, John Stuart Mill và Bernard Williams.\n**Tác phẩm/nguồn gợi ý:** Aristotle — Nicomachean Ethics, Kant — Groundwork và Mill — Utilitarianism.\n**Chủ đề liên quan:** Đạo đức học chuẩn tắc, Siêu đạo đức học và Công lý.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đạo đức học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Điều gì làm cho một hành động là đúng hay sai?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Điều gì làm cho một hành động là đúng hay sai?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Đạo đức là sản phẩm của tự nhiên, xã hội hay lý trí?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Đức hạnh luận của Aristotle, nghĩa vụ luận của Kant và hệ quả luận của Mill bất đồng ở điểm nào về cách xác định hành vi đúng?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Có giá trị đạo đức khách quan không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Đạo đức học khác siêu đạo đức học và đạo đức học chuẩn tắc ở chỗ nào: nghiên cứu tiêu chuẩn hay nghiên cứu bản chất của việc đánh giá?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Dùng các khái niệm 'Nghĩa vụ' và 'Trách nhiệm' của Aristotle, Kant và Bernard Williams, ta phân tích một quyết định nghề nghiệp cụ thể ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đạo đức học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tốt** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đúng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nghĩa vụ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đức hạnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giá trị** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trách nhiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Socrates**\n- **Aristotle**\n- **Immanuel Kant**\n- **John Stuart Mill**\n- **Bernard Williams**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aristotle — Nicomachean Ethics*\n- *Kant — Groundwork*\n- *Mill — Utilitarianism*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tốt, Đúng, Nghĩa vụ và Đức hạnh, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đạo đức học chuẩn tắc, Siêu đạo đức học và Công lý.\n\n## Điều cần ghi nhớ\n\n- **Đạo đức học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tốt, Đúng và Nghĩa vụ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đạo đức học chuẩn tắc, Siêu đạo đức học và Công lý, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đạo đức học chuẩn tắc\n- Siêu đạo đức học\n- Công lý\n"
+    },
+    {
+      "id": "dao-duc-hoc-chuan-tac",
+      "name": "Đạo đức học chuẩn tắc",
+      "en": "Normative Ethics",
+      "summary": "Các lý thuyết đưa ra tiêu chuẩn để đánh giá hành vi: hệ quả luận, nghĩa vụ luận, đức hạnh luận và các biến thể.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tiêu chuẩn tối hậu của hành vi đúng là gì?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Có thể kết hợp nhiều lý thuyết chuẩn tắc không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Một lý thuyết đạo đức tốt cần thỏa mãn những điều kiện nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hệ quả luận của Bentham, nghĩa vụ luận của Kant, đức hạnh luận của Aristotle và nghĩa vụ sơ cấp của Ross bất đồng ở điểm nào về tiêu chuẩn tối hậu?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Dòng chảy từ chuẩn tắc của Aristotle và Kant đến Ross và Scanlon có điểm chung nào về cách xác lập nghĩa vụ?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Áp dụng nguyên tắc 'không đặt gánh nặng lên vai người khác' của Scanlon vào một ca khó, ta ra quyết định khác gì so với hệ quả luận?"
+        }
+      ],
+      "concepts": [
+        "Chuẩn tắc",
+        "Nghĩa vụ",
+        "Hệ quả",
+        "Đức hạnh",
+        "Quy tắc",
+        "Cân nhắc"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Immanuel Kant",
+        "John Stuart Mill",
+        "W.D. Ross",
+        "T.M. Scanlon"
+      ],
+      "texts": [
+        "Kant — Groundwork",
+        "Mill — Utilitarianism",
+        "Ross — The Right and the Good"
+      ],
+      "related": [
+        "he-qua-luan",
+        "nghia-vu-luan",
+        "duc-hanh-luan"
+      ],
+      "content": "## Khái quát\n\nCác lý thuyết đưa ra tiêu chuẩn để đánh giá hành vi: hệ quả luận, nghĩa vụ luận, đức hạnh luận và các biến thể.\n\n**Đạo đức học chuẩn tắc** (*Normative Ethics*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Chuẩn tắc, Nghĩa vụ, Hệ quả, Đức hạnh, Quy tắc và Cân nhắc.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Immanuel Kant, John Stuart Mill, W.D. Ross và T.M. Scanlon.\n**Tác phẩm/nguồn gợi ý:** Kant — Groundwork, Mill — Utilitarianism và Ross — The Right and the Good.\n**Chủ đề liên quan:** Hệ quả luận, Nghĩa vụ luận và Đức hạnh luận.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đạo đức học chuẩn tắc** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Tiêu chuẩn tối hậu của hành vi đúng là gì?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Tiêu chuẩn tối hậu của hành vi đúng là gì?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Dòng chảy từ chuẩn tắc của Aristotle và Kant đến Ross và Scanlon có điểm chung nào về cách xác lập nghĩa vụ?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hệ quả luận của Bentham, nghĩa vụ luận của Kant, đức hạnh luận của Aristotle và nghĩa vụ sơ cấp của Ross bất đồng ở điểm nào về tiêu chuẩn tối hậu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Một lý thuyết đạo đức tốt cần thỏa mãn những điều kiện nào?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Có thể kết hợp nhiều lý thuyết chuẩn tắc không?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Áp dụng nguyên tắc 'không đặt gánh nặng lên vai người khác' của Scanlon vào một ca khó, ta ra quyết định khác gì so với hệ quả luận?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đạo đức học chuẩn tắc**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Chuẩn tắc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nghĩa vụ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hệ quả** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đức hạnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy tắc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cân nhắc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Immanuel Kant**\n- **John Stuart Mill**\n- **W.D. Ross**\n- **T.M. Scanlon**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kant — Groundwork*\n- *Mill — Utilitarianism*\n- *Ross — The Right and the Good*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Chuẩn tắc, Nghĩa vụ, Hệ quả và Đức hạnh, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Hệ quả luận, Nghĩa vụ luận và Đức hạnh luận.\n\n## Điều cần ghi nhớ\n\n- **Đạo đức học chuẩn tắc** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Chuẩn tắc, Nghĩa vụ và Hệ quả, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Hệ quả luận, Nghĩa vụ luận và Đức hạnh luận, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Hệ quả luận\n- Nghĩa vụ luận\n- Đức hạnh luận\n"
+    },
+    {
+      "id": "sieu-dao-duc-hoc",
+      "name": "Siêu đạo đức học",
+      "en": "Metaethics",
+      "summary": "Nghiên cứu bản chất của ngôn ngữ và sự thật đạo đức: giá trị đạo đức có khách quan không, và ta biết chúng bằng cách nào.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Các phán đoán đạo đức có thể đúng sai như mệnh đề khoa học không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Giá trị đạo đức có tồn tại độc lập với con người?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Nếu đạo đức chỉ là cảm xúc, làm sao giải thích bất đồng đạo đức?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hiện thực luận của Moore, phi nhận thức luận của Ayer và chủ nghĩa cảm xúc khác nhau thế nào về cách ta biết giá trị đạo đức?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Siêu đạo đức học và đạo đức học chuẩn tắc dùng chung các thuật ngữ 'đúng', 'sai', 'nghĩa vụ' nhưng khác nhau ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Với các 'đức hạnh thứ hai' của Mackie, một phán đoán đạo đức cụ thể trong đời sống thường ngày được giải thích thế nào?"
+        }
+      ],
+      "concepts": [
+        "Hiện thực luận đạo đức",
+        "Phi nhận thức luận",
+        "Chủ nghĩa cảm xúc",
+        "Tự nhiên luận",
+        "Tính khách quan"
+      ],
+      "thinkers": [
+        "G.E. Moore",
+        "A.J. Ayer",
+        "J.L. Mackie",
+        "Philippa Foot",
+        "Simon Blackburn"
+      ],
+      "texts": [
+        "Moore — Principia Ethica",
+        "Ayer — Language, Truth and Logic",
+        "Mackie — Ethics: Inventing Right and Wrong"
+      ],
+      "related": [
+        "dao-duc-hoc",
+        "chu-nghia-tuong-doi-dao-duc",
+        "chan-ly"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất của ngôn ngữ và sự thật đạo đức: giá trị đạo đức có khách quan không, và ta biết chúng bằng cách nào.\n\n**Siêu đạo đức học** (*Metaethics*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Hiện thực luận đạo đức, Phi nhận thức luận, Chủ nghĩa cảm xúc, Tự nhiên luận và Tính khách quan.\n**Triết gia/tác giả tiêu biểu:** G.E. Moore, A.J. Ayer, J.L. Mackie, Philippa Foot và Simon Blackburn.\n**Tác phẩm/nguồn gợi ý:** Moore — Principia Ethica, Ayer — Language, Truth and Logic và Mackie — Ethics: Inventing Right and Wrong.\n**Chủ đề liên quan:** Đạo đức học, Thuyết tương đối đạo đức và Chân lý.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Siêu đạo đức học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Các phán đoán đạo đức có thể đúng sai như mệnh đề khoa học không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Các phán đoán đạo đức có thể đúng sai như mệnh đề khoa học không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Nếu đạo đức chỉ là cảm xúc, làm sao giải thích bất đồng đạo đức?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hiện thực luận của Moore, phi nhận thức luận của Ayer và chủ nghĩa cảm xúc khác nhau thế nào về cách ta biết giá trị đạo đức?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Giá trị đạo đức có tồn tại độc lập với con người?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Siêu đạo đức học và đạo đức học chuẩn tắc dùng chung các thuật ngữ 'đúng', 'sai', 'nghĩa vụ' nhưng khác nhau ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Với các 'đức hạnh thứ hai' của Mackie, một phán đoán đạo đức cụ thể trong đời sống thường ngày được giải thích thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Siêu đạo đức học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Hiện thực luận đạo đức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phi nhận thức luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chủ nghĩa cảm xúc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự nhiên luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính khách quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **G.E. Moore**\n- **A.J. Ayer**\n- **J.L. Mackie**\n- **Philippa Foot**\n- **Simon Blackburn**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Moore — Principia Ethica*\n- *Ayer — Language, Truth and Logic*\n- *Mackie — Ethics: Inventing Right and Wrong*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Hiện thực luận đạo đức, Phi nhận thức luận, Chủ nghĩa cảm xúc và Tự nhiên luận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đạo đức học, Thuyết tương đối đạo đức và Chân lý.\n\n## Điều cần ghi nhớ\n\n- **Siêu đạo đức học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Hiện thực luận đạo đức, Phi nhận thức luận và Chủ nghĩa cảm xúc, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đạo đức học, Thuyết tương đối đạo đức và Chân lý, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đạo đức học\n- Thuyết tương đối đạo đức\n- Chân lý\n"
+    },
+    {
+      "id": "dao-duc-hoc-ung-dung",
+      "name": "Đạo đức học ứng dụng",
+      "en": "Applied Ethics",
+      "summary": "Áp dụng lý thuyết đạo đức vào các vấn đề cụ thể như y tế, môi trường, công nghệ, chiến tranh và quyền động vật.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Lý thuyết đạo đức có giúp giải quyết ca khó thực tế không?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Ai có thẩm quyền quyết định các vấn đề đạo đức ứng dụng?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Các nguyên tắc đạo đức có thể xung đột và cần được cân bằng thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Nguyên tắc của Beauchamp & Childress, các tình huống khó của Singer và lập trường nhất quán nguyên tắc của O'Neill bất đồng ở điểm nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Đạo đức học ứng dụng đi từ đạo đức nghề nghiệp trong y tế và luật sang AI, môi trường và sinh học như thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Đạo đức học ứng dụng khác đạo đức môi trường và đạo đức sinh học ở chỗ nào khi cùng dựa trên phẩm giá con người?"
+        }
+      ],
+      "concepts": [
+        "Ca khó",
+        "Nguyên tắc",
+        "Cân bằng phản tư",
+        "Đồng thuận",
+        "Trách nhiệm"
+      ],
+      "thinkers": [
+        "Peter Singer",
+        "Tom Beauchamp",
+        "James Childress",
+        "Onora O'Neill",
+        "Ruth Faden"
+      ],
+      "texts": [
+        "Singer — Practical Ethics",
+        "Beauchamp & Childress — Principles of Biomedical Ethics",
+        "O'Neill — Acting on Principle"
+      ],
+      "related": [
+        "dao-duc-moi-truong",
+        "dao-duc-sinh-hoc",
+        "dao-duc-ai-cong-nghe"
+      ],
+      "content": "## Khái quát\n\nÁp dụng lý thuyết đạo đức vào các vấn đề cụ thể như y tế, môi trường, công nghệ, chiến tranh và quyền động vật.\n\n**Đạo đức học ứng dụng** (*Applied Ethics*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Ca khó, Nguyên tắc, Cân bằng phản tư, Đồng thuận và Trách nhiệm.\n**Triết gia/tác giả tiêu biểu:** Peter Singer, Tom Beauchamp, James Childress, Onora O'Neill và Ruth Faden.\n**Tác phẩm/nguồn gợi ý:** Singer — Practical Ethics, Beauchamp & Childress — Principles of Biomedical Ethics và O'Neill — Acting on Principle.\n**Chủ đề liên quan:** Đạo đức môi trường, Đạo đức sinh học và Đạo đức AI & Công nghệ.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đạo đức học ứng dụng** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Lý thuyết đạo đức có giúp giải quyết ca khó thực tế không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Các nguyên tắc đạo đức có thể xung đột và cần được cân bằng thế nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Đạo đức học ứng dụng đi từ đạo đức nghề nghiệp trong y tế và luật sang AI, môi trường và sinh học như thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Nguyên tắc của Beauchamp & Childress, các tình huống khó của Singer và lập trường nhất quán nguyên tắc của O'Neill bất đồng ở điểm nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Lý thuyết đạo đức có giúp giải quyết ca khó thực tế không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Đạo đức học ứng dụng khác đạo đức môi trường và đạo đức sinh học ở chỗ nào khi cùng dựa trên phẩm giá con người?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Ai có thẩm quyền quyết định các vấn đề đạo đức ứng dụng?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đạo đức học ứng dụng**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ca khó** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nguyên tắc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cân bằng phản tư** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đồng thuận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trách nhiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Peter Singer**\n- **Tom Beauchamp**\n- **James Childress**\n- **Onora O'Neill**\n- **Ruth Faden**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Singer — Practical Ethics*\n- *Beauchamp & Childress — Principles of Biomedical Ethics*\n- *O'Neill — Acting on Principle*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ca khó, Nguyên tắc, Cân bằng phản tư và Đồng thuận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đạo đức môi trường, Đạo đức sinh học và Đạo đức AI & Công nghệ.\n\n## Điều cần ghi nhớ\n\n- **Đạo đức học ứng dụng** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ca khó, Nguyên tắc và Cân bằng phản tư, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đạo đức môi trường, Đạo đức sinh học và Đạo đức AI & Công nghệ, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đạo đức môi trường\n- Đạo đức sinh học\n- Đạo đức AI & Công nghệ\n"
+    },
+    {
+      "id": "he-qua-luan",
+      "name": "Hệ quả luận",
+      "en": "Consequentialism",
+      "summary": "Lý thuyết cho rằng tính đúng sai của hành vi được quyết định bởi hệ quả của nó, tiêu biểu là công lợi luận.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Có hành vi nào sai bất kể hệ quả tốt đến đâu?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Hệ quả cần được đo lường theo tiêu chí nào và cho ai?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Hệ quả luận có thể xử lý công bằng giữa các thế hệ không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Bentham và Mill phát triển hệ quả luận từ đâu, và Sidgwick bổ sung gì để khắc phục điểm yếu của nó?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Lợi ích riêng của Bentham, lợi ích đa dạng của Mill và chủ nghĩa chủ năng của Hare khác nhau thế nào về cách xác định hệ quả tốt?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Hệ quả luận xử lý công bằng giữa các thế hệ khác với vị trí nguyên thủy của Rawls ra sao?"
+        }
+      ],
+      "concepts": [
+        "Hệ quả",
+        "Tối đa hóa",
+        "Tổng lợi",
+        "Quy tắc",
+        "Hành vi",
+        "Dự báo"
+      ],
+      "thinkers": [
+        "Jeremy Bentham",
+        "John Stuart Mill",
+        "Henry Sidgwick",
+        "R.M. Hare",
+        "Peter Singer"
+      ],
+      "texts": [
+        "Bentham — An Introduction to the Principles of Morals and Legislation",
+        "Mill — Utilitarianism",
+        "Sidgwick — The Methods of Ethics"
+      ],
+      "related": [
+        "cong-loi-luan",
+        "nghia-vu-luan",
+        "dao-duc-hoc-chuan-tac"
+      ],
+      "content": "## Khái quát\n\nLý thuyết cho rằng tính đúng sai của hành vi được quyết định bởi hệ quả của nó, tiêu biểu là công lợi luận.\n\n**Hệ quả luận** (*Consequentialism*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Hệ quả, Tối đa hóa, Tổng lợi, Quy tắc, Hành vi và Dự báo.\n**Triết gia/tác giả tiêu biểu:** Jeremy Bentham, John Stuart Mill, Henry Sidgwick, R.M. Hare và Peter Singer.\n**Tác phẩm/nguồn gợi ý:** Bentham — An Introduction to the Principles of Morals and Legislation, Mill — Utilitarianism và Sidgwick — The Methods of Ethics.\n**Chủ đề liên quan:** Công lợi luận, Nghĩa vụ luận và Đạo đức học chuẩn tắc.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Hệ quả luận** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Có hành vi nào sai bất kể hệ quả tốt đến đâu?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Hệ quả cần được đo lường theo tiêu chí nào và cho ai?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Bentham và Mill phát triển hệ quả luận từ đâu, và Sidgwick bổ sung gì để khắc phục điểm yếu của nó?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Lợi ích riêng của Bentham, lợi ích đa dạng của Mill và chủ nghĩa chủ năng của Hare khác nhau thế nào về cách xác định hệ quả tốt?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Có hành vi nào sai bất kể hệ quả tốt đến đâu?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Hệ quả luận xử lý công bằng giữa các thế hệ khác với vị trí nguyên thủy của Rawls ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Hệ quả luận có thể xử lý công bằng giữa các thế hệ không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Hệ quả luận**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Hệ quả** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tối đa hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tổng lợi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy tắc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hành vi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Dự báo** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Jeremy Bentham**\n- **John Stuart Mill**\n- **Henry Sidgwick**\n- **R.M. Hare**\n- **Peter Singer**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Bentham — An Introduction to the Principles of Morals and Legislation*\n- *Mill — Utilitarianism*\n- *Sidgwick — The Methods of Ethics*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Hệ quả, Tối đa hóa, Tổng lợi và Quy tắc, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Công lợi luận, Nghĩa vụ luận và Đạo đức học chuẩn tắc.\n\n## Điều cần ghi nhớ\n\n- **Hệ quả luận** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Hệ quả, Tối đa hóa và Tổng lợi, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Công lợi luận, Nghĩa vụ luận và Đạo đức học chuẩn tắc, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Công lợi luận\n- Nghĩa vụ luận\n- Đạo đức học chuẩn tắc\n"
+    },
+    {
+      "id": "cong-loi-luan",
+      "name": "Công lợi luận",
+      "en": "Utilitarianism",
+      "summary": "Dạng hệ quả luận cho rằng hành vi đúng là hành vi tối đa hóa hạnh phúc hay lợi ích tổng thể cho tất cả chúng sinh.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Hạnh phúc của số đông có thể biện minh cho sự hy sinh thiểu số?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Có thể đo lường và so sánh hạnh phúc giữa các cá nhân không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Công lợi luận hành vi và công lợi luận quy tắc khác nhau ở đâu?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Bentham định nghĩa 'tổng lợi' thế nào trong Principles of Morals and Legislation, và Mill sửa đổi ra sao?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Công lợi luận của Bentham, của Mill và của Sidgwick bất đồng ở điểm nào về cách cân bằng lợi ích cá nhân với lợi ích chung?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Kết luận khó chịu mà Parfit nêu buộc ta phải đánh giá lại điều gì giữa tổng lợi và số lượng người?"
+        }
+      ],
+      "concepts": [
+        "Hạnh phúc",
+        "Lợi ích",
+        "Tổng lợi",
+        "Công lợi luận hành vi",
+        "Công lợi luận quy tắc",
+        "Tính vô tư"
+      ],
+      "thinkers": [
+        "Jeremy Bentham",
+        "John Stuart Mill",
+        "Henry Sidgwick",
+        "Peter Singer",
+        "Derek Parfit"
+      ],
+      "texts": [
+        "Bentham — Principles of Morals and Legislation",
+        "Mill — Utilitarianism",
+        "Singer — Practical Ethics"
+      ],
+      "related": [
+        "he-qua-luan",
+        "cong-ly",
+        "dao-duc-dong-vat"
+      ],
+      "content": "## Khái quát\n\nDạng hệ quả luận cho rằng hành vi đúng là hành vi tối đa hóa hạnh phúc hay lợi ích tổng thể cho tất cả chúng sinh.\n\n**Công lợi luận** (*Utilitarianism*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Hạnh phúc, Lợi ích, Tổng lợi, Công lợi luận hành vi, Công lợi luận quy tắc và Tính vô tư.\n**Triết gia/tác giả tiêu biểu:** Jeremy Bentham, John Stuart Mill, Henry Sidgwick, Peter Singer và Derek Parfit.\n**Tác phẩm/nguồn gợi ý:** Bentham — Principles of Morals and Legislation, Mill — Utilitarianism và Singer — Practical Ethics.\n**Chủ đề liên quan:** Hệ quả luận, Công lý và Đạo đức động vật.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Công lợi luận** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Hạnh phúc của số đông có thể biện minh cho sự hy sinh thiểu số?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Có thể đo lường và so sánh hạnh phúc giữa các cá nhân không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Bentham định nghĩa 'tổng lợi' thế nào trong Principles of Morals and Legislation, và Mill sửa đổi ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Công lợi luận của Bentham, của Mill và của Sidgwick bất đồng ở điểm nào về cách cân bằng lợi ích cá nhân với lợi ích chung?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Hạnh phúc của số đông có thể biện minh cho sự hy sinh thiểu số?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Công lợi luận hành vi và công lợi luận quy tắc khác nhau ở đâu?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Kết luận khó chịu mà Parfit nêu buộc ta phải đánh giá lại điều gì giữa tổng lợi và số lượng người?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Công lợi luận**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Hạnh phúc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lợi ích** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tổng lợi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Công lợi luận hành vi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Công lợi luận quy tắc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính vô tư** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Jeremy Bentham**\n- **John Stuart Mill**\n- **Henry Sidgwick**\n- **Peter Singer**\n- **Derek Parfit**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Bentham — Principles of Morals and Legislation*\n- *Mill — Utilitarianism*\n- *Singer — Practical Ethics*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Hạnh phúc, Lợi ích, Tổng lợi và Công lợi luận hành vi, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Hệ quả luận, Công lý và Đạo đức động vật.\n\n## Điều cần ghi nhớ\n\n- **Công lợi luận** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Hạnh phúc, Lợi ích và Tổng lợi, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Hệ quả luận, Công lý và Đạo đức động vật, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Hệ quả luận\n- Công lý\n- Đạo đức động vật\n"
+    },
+    {
+      "id": "nghia-vu-luan",
+      "name": "Nghĩa vụ luận",
+      "en": "Deontology",
+      "summary": "Lý thuyết cho rằng một số hành vi đúng hay sai tự thân, dựa trên nghĩa vụ và quy tắc, không phụ thuộc hoàn toàn vào hệ quả.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Có nghĩa vụ tuyệt đối nào không bao giờ được vi phạm?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Quy tắc đạo đức nên được áp dụng cứng nhắc hay có ngoại lệ?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Mệnh lệnh tuyệt đối của Kant có giải quyết được xung đột nghĩa vụ?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Mệnh lệnh tuyệt đối của Kant, nghĩa vụ sơ cấp của Ross và lập trường hợp đồng của Korsgaard khác nhau thế nào về nguồn gốc nghĩa vụ?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Học thuyết về ý chí thiện và tự trị trong Groundwork của Kant mở ra từ vấn đề lý trí nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Nghĩa vụ luận khác hệ quả luận ở chỗ nào khi ý chí tự trị của Kant và tối đa hóa hạnh phúc của Mill cho kết quả trái ngược?"
+        }
+      ],
+      "concepts": [
+        "Nghĩa vụ",
+        "Mệnh lệnh tuyệt đối",
+        "Nhân vị",
+        "Quy tắc",
+        "Ý chí thiện",
+        "Tự trị"
+      ],
+      "thinkers": [
+        "Immanuel Kant",
+        "W.D. Ross",
+        "Christine Korsgaard",
+        "Onora O'Neill",
+        "Frances Kamm"
+      ],
+      "texts": [
+        "Kant — Groundwork",
+        "Kant — Critique of Practical Reason",
+        "Ross — The Right and the Good"
+      ],
+      "related": [
+        "nghia-vu-luan",
+        "he-qua-luan",
+        "nhan-quyen"
+      ],
+      "content": "## Khái quát\n\nLý thuyết cho rằng một số hành vi đúng hay sai tự thân, dựa trên nghĩa vụ và quy tắc, không phụ thuộc hoàn toàn vào hệ quả.\n\n**Nghĩa vụ luận** (*Deontology*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Nghĩa vụ, Mệnh lệnh tuyệt đối, Nhân vị, Quy tắc, Ý chí thiện và Tự trị.\n**Triết gia/tác giả tiêu biểu:** Immanuel Kant, W.D. Ross, Christine Korsgaard, Onora O'Neill và Frances Kamm.\n**Tác phẩm/nguồn gợi ý:** Kant — Groundwork, Kant — Critique of Practical Reason và Ross — The Right and the Good.\n**Chủ đề liên quan:** Nghĩa vụ luận, Hệ quả luận và Quyền con người.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Nghĩa vụ luận** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Có nghĩa vụ tuyệt đối nào không bao giờ được vi phạm?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Có nghĩa vụ tuyệt đối nào không bao giờ được vi phạm?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Học thuyết về ý chí thiện và tự trị trong Groundwork của Kant mở ra từ vấn đề lý trí nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Mệnh lệnh tuyệt đối của Kant, nghĩa vụ sơ cấp của Ross và lập trường hợp đồng của Korsgaard khác nhau thế nào về nguồn gốc nghĩa vụ?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Mệnh lệnh tuyệt đối của Kant có giải quyết được xung đột nghĩa vụ?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Nghĩa vụ luận khác hệ quả luận ở chỗ nào khi ý chí tự trị của Kant và tối đa hóa hạnh phúc của Mill cho kết quả trái ngược?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Quy tắc đạo đức nên được áp dụng cứng nhắc hay có ngoại lệ?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Nghĩa vụ luận**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Nghĩa vụ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mệnh lệnh tuyệt đối** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân vị** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy tắc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý chí thiện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự trị** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Immanuel Kant**\n- **W.D. Ross**\n- **Christine Korsgaard**\n- **Onora O'Neill**\n- **Frances Kamm**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kant — Groundwork*\n- *Kant — Critique of Practical Reason*\n- *Ross — The Right and the Good*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Nghĩa vụ, Mệnh lệnh tuyệt đối, Nhân vị và Quy tắc, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Nghĩa vụ luận, Hệ quả luận và Quyền con người.\n\n## Điều cần ghi nhớ\n\n- **Nghĩa vụ luận** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Nghĩa vụ, Mệnh lệnh tuyệt đối và Nhân vị, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Nghĩa vụ luận, Hệ quả luận và Quyền con người, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Nghĩa vụ luận\n- Hệ quả luận\n- Quyền con người\n"
+    },
+    {
+      "id": "duc-hanh-luan",
+      "name": "Đức hạnh luận",
+      "en": "Virtue Ethics",
+      "summary": "Truyền thống tập trung vào phẩm chất của người hành động — can đảm, công bằng, khôn ngoan — thay vì chỉ quy tắc hay hệ quả.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Một người đức hạnh sẽ hành động thế nào trong tình huống khó?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Đức hạnh có thể dạy được hay chỉ có thể rèn luyện?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Đức hạnh luận có đủ hướng dẫn cho các vấn đề đạo đức hiện đại?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Đức hạnh luận của Aristotle, quan niệm của Mạnh Tử và chủ nghĩa đức hạnh của MacIntyre khác nhau thế nào về nguồn gốc phẩm chất?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Phronesis của Aristotle khác gì với cách Philippa Foot phân biệt đức hạnh tự nhiên và đức hạnh luân lý?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Dùng 'trung dung' và 'phronesis' của Aristotle, ta đánh giá một nhân viên trung thành nhưng thiếu can đảm khi phải báo cáo sai lệch ra sao?"
+        }
+      ],
+      "concepts": [
+        "Đức hạnh",
+        "Phronesis",
+        "Trung dung",
+        "Mục đích luận",
+        "Nhân cách",
+        "Mẫu hình"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Confucius",
+        "Thomas Aquinas",
+        "Alasdair MacIntyre",
+        "Philippa Foot"
+      ],
+      "texts": [
+        "Aristotle — Nicomachean Ethics",
+        "MacIntyre — After Virtue",
+        "Foot — Virtues and Vices"
+      ],
+      "related": [
+        "dao-duc-hoc-chuan-tac",
+        "duc-hanh-luan",
+        "nho-giao"
+      ],
+      "content": "## Khái quát\n\nTruyền thống tập trung vào phẩm chất của người hành động — can đảm, công bằng, khôn ngoan — thay vì chỉ quy tắc hay hệ quả.\n\n**Đức hạnh luận** (*Virtue Ethics*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Đức hạnh, Phronesis, Trung dung, Mục đích luận, Nhân cách và Mẫu hình.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Confucius, Thomas Aquinas, Alasdair MacIntyre và Philippa Foot.\n**Tác phẩm/nguồn gợi ý:** Aristotle — Nicomachean Ethics, MacIntyre — After Virtue và Foot — Virtues and Vices.\n**Chủ đề liên quan:** Đạo đức học chuẩn tắc, Đức hạnh luận và Nho giáo.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đức hạnh luận** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Một người đức hạnh sẽ hành động thế nào trong tình huống khó?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Một người đức hạnh sẽ hành động thế nào trong tình huống khó?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Đức hạnh có thể dạy được hay chỉ có thể rèn luyện?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Đức hạnh luận của Aristotle, quan niệm của Mạnh Tử và chủ nghĩa đức hạnh của MacIntyre khác nhau thế nào về nguồn gốc phẩm chất?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Đức hạnh luận có đủ hướng dẫn cho các vấn đề đạo đức hiện đại?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Phronesis của Aristotle khác gì với cách Philippa Foot phân biệt đức hạnh tự nhiên và đức hạnh luân lý?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Dùng 'trung dung' và 'phronesis' của Aristotle, ta đánh giá một nhân viên trung thành nhưng thiếu can đảm khi phải báo cáo sai lệch ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đức hạnh luận**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Đức hạnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phronesis** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trung dung** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mục đích luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân cách** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mẫu hình** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Confucius**\n- **Thomas Aquinas**\n- **Alasdair MacIntyre**\n- **Philippa Foot**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aristotle — Nicomachean Ethics*\n- *MacIntyre — After Virtue*\n- *Foot — Virtues and Vices*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Đức hạnh, Phronesis, Trung dung và Mục đích luận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đạo đức học chuẩn tắc, Đức hạnh luận và Nho giáo.\n\n## Điều cần ghi nhớ\n\n- **Đức hạnh luận** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Đức hạnh, Phronesis và Trung dung, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đạo đức học chuẩn tắc, Đức hạnh luận và Nho giáo, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đạo đức học chuẩn tắc\n- Đức hạnh luận\n- Nho giáo\n"
+    },
+    {
+      "id": "chu-nghia-khoai-lac",
+      "name": "Chủ nghĩa khoái lạc",
+      "en": "Hedonism",
+      "summary": "Quan điểm cho rằng khoái lạc là giá trị cao nhất và mục tiêu của đời sống là tối đa hóa khoái lạc, giảm thiểu đau khổ.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Khoái lạc có phải là điều duy nhất có giá trị nội tại?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Có khoái lạc cao cấp và thấp cấp khác nhau không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Chủ nghĩa khoái lạc có thể dẫn đến ích kỷ không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Epicurus dựng chủ nghĩa khoái lạc từ đâu, và ataraxia giữ vai trò gì trong thư gửi Menoeceus?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khoái lạc của Epicurus khác tổng lợi của Bentham và của Mill ở cách xếp hạng các loại khoái lạc thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Với 'tính nội tại' và thuyết vô tư của Fred Feldman, ta đánh giá một lựa chọn giải trí cá nhân làm giảm sự hài lòng của người khác ra sao?"
+        }
+      ],
+      "concepts": [
+        "Khoái lạc",
+        "Đau khổ",
+        "Khoái lạc cao cấp",
+        "Ataraxia",
+        "Tính nội tại"
+      ],
+      "thinkers": [
+        "Aristippus",
+        "Epicurus",
+        "Jeremy Bentham",
+        "John Stuart Mill",
+        "Fred Feldman"
+      ],
+      "texts": [
+        "Epicurus — Letter to Menoeceus",
+        "Mill — Utilitarianism",
+        "Feldman — Pleasure and the Good Life"
+      ],
+      "related": [
+        "cong-loi-luan",
+        "epicurus",
+        "duc-hanh-luan"
+      ],
+      "content": "## Khái quát\n\nQuan điểm cho rằng khoái lạc là giá trị cao nhất và mục tiêu của đời sống là tối đa hóa khoái lạc, giảm thiểu đau khổ.\n\n**Chủ nghĩa khoái lạc** (*Hedonism*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Khoái lạc, Đau khổ, Khoái lạc cao cấp, Ataraxia và Tính nội tại.\n**Triết gia/tác giả tiêu biểu:** Aristippus, Epicurus, Jeremy Bentham, John Stuart Mill và Fred Feldman.\n**Tác phẩm/nguồn gợi ý:** Epicurus — Letter to Menoeceus, Mill — Utilitarianism và Feldman — Pleasure and the Good Life.\n**Chủ đề liên quan:** Công lợi luận, Chủ nghĩa Epicurus và Đức hạnh luận.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa khoái lạc** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Khoái lạc có phải là điều duy nhất có giá trị nội tại?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Khoái lạc có phải là điều duy nhất có giá trị nội tại?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Epicurus dựng chủ nghĩa khoái lạc từ đâu, và ataraxia giữ vai trò gì trong thư gửi Menoeceus?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Có khoái lạc cao cấp và thấp cấp khác nhau không?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Chủ nghĩa khoái lạc có thể dẫn đến ích kỷ không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khoái lạc của Epicurus khác tổng lợi của Bentham và của Mill ở cách xếp hạng các loại khoái lạc thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Với 'tính nội tại' và thuyết vô tư của Fred Feldman, ta đánh giá một lựa chọn giải trí cá nhân làm giảm sự hài lòng của người khác ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa khoái lạc**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Khoái lạc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đau khổ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khoái lạc cao cấp** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ataraxia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính nội tại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristippus**\n- **Epicurus**\n- **Jeremy Bentham**\n- **John Stuart Mill**\n- **Fred Feldman**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Epicurus — Letter to Menoeceus*\n- *Mill — Utilitarianism*\n- *Feldman — Pleasure and the Good Life*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Khoái lạc, Đau khổ, Khoái lạc cao cấp và Ataraxia, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Công lợi luận, Chủ nghĩa Epicurus và Đức hạnh luận.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa khoái lạc** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Khoái lạc, Đau khổ và Khoái lạc cao cấp, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Công lợi luận, Chủ nghĩa Epicurus và Đức hạnh luận, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Công lợi luận\n- Chủ nghĩa Epicurus\n- Đức hạnh luận\n"
+    },
+    {
+      "id": "chu-nghia-tuong-doi-dao-duc",
+      "name": "Thuyết tương đối đạo đức",
+      "en": "Moral Relativism",
+      "summary": "Quan điểm rằng các chuẩn mực đạo đức phụ thuộc vào văn hóa, cá nhân hoặc bối cảnh, không có tiêu chuẩn phổ quát tuyệt đối.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nếu mọi chuẩn mực chỉ là tương đối, ta có thể phê phán hành vi tàn bạo không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Tương đối đạo đức có khác với khoan dung văn hóa?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Có những giá trị đạo đức phổ quát tối thiểu không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Herodotus và Montaigne đưa ra quan sát nào về khác biệt văn hóa khiến tương đối đạo đức thành vấn đề triết học?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Tương đối văn hóa của Ruth Benedict, tương đối cá nhân của Jesse Prinz và chủ nghĩa phổ quát đạo đức bất đồng ở điểm nào về nguồn gốc chuẩn mực?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Áp dụng lập trường của Gilbert Harman, ta đánh giá một phong tục cụ thể mà cộng đồng này chấp nhận nhưng xung đột với cộng đồng khác ra sao?"
+        }
+      ],
+      "concepts": [
+        "Tương đối văn hóa",
+        "Tương đối cá nhân",
+        "Khoan dung",
+        "Phổ quát",
+        "Bất đồng đạo đức"
+      ],
+      "thinkers": [
+        "Herodotus",
+        "Michel de Montaigne",
+        "Ruth Benedict",
+        "Gilbert Harman",
+        "Jesse Prinz"
+      ],
+      "texts": [
+        "Montaigne — Essays",
+        "Benedict — Patterns of Culture",
+        "Harman — The Nature of Morality"
+      ],
+      "related": [
+        "sieu-dao-duc-hoc",
+        "dao-duc-hoc",
+        "triet-hoc-so-sanh"
+      ],
+      "content": "## Khái quát\n\nQuan điểm rằng các chuẩn mực đạo đức phụ thuộc vào văn hóa, cá nhân hoặc bối cảnh, không có tiêu chuẩn phổ quát tuyệt đối.\n\n**Thuyết tương đối đạo đức** (*Moral Relativism*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Tương đối văn hóa, Tương đối cá nhân, Khoan dung, Phổ quát và Bất đồng đạo đức.\n**Triết gia/tác giả tiêu biểu:** Herodotus, Michel de Montaigne, Ruth Benedict, Gilbert Harman và Jesse Prinz.\n**Tác phẩm/nguồn gợi ý:** Montaigne — Essays, Benedict — Patterns of Culture và Harman — The Nature of Morality.\n**Chủ đề liên quan:** Siêu đạo đức học, Đạo đức học và Triết học so sánh.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thuyết tương đối đạo đức** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Nếu mọi chuẩn mực chỉ là tương đối, ta có thể phê phán hành vi tàn bạo không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Có những giá trị đạo đức phổ quát tối thiểu không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Herodotus và Montaigne đưa ra quan sát nào về khác biệt văn hóa khiến tương đối đạo đức thành vấn đề triết học?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Tương đối văn hóa của Ruth Benedict, tương đối cá nhân của Jesse Prinz và chủ nghĩa phổ quát đạo đức bất đồng ở điểm nào về nguồn gốc chuẩn mực?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nếu mọi chuẩn mực chỉ là tương đối, ta có thể phê phán hành vi tàn bạo không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Tương đối đạo đức có khác với khoan dung văn hóa?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Áp dụng lập trường của Gilbert Harman, ta đánh giá một phong tục cụ thể mà cộng đồng này chấp nhận nhưng xung đột với cộng đồng khác ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thuyết tương đối đạo đức**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tương đối văn hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tương đối cá nhân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khoan dung** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phổ quát** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bất đồng đạo đức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Herodotus**\n- **Michel de Montaigne**\n- **Ruth Benedict**\n- **Gilbert Harman**\n- **Jesse Prinz**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Montaigne — Essays*\n- *Benedict — Patterns of Culture*\n- *Harman — The Nature of Morality*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tương đối văn hóa, Tương đối cá nhân, Khoan dung và Phổ quát, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Siêu đạo đức học, Đạo đức học và Triết học so sánh.\n\n## Điều cần ghi nhớ\n\n- **Thuyết tương đối đạo đức** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tương đối văn hóa, Tương đối cá nhân và Khoan dung, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Siêu đạo đức học, Đạo đức học và Triết học so sánh, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Siêu đạo đức học\n- Đạo đức học\n- Triết học so sánh\n"
+    },
+    {
+      "id": "chu-nghia-pho-quat-dao-duc",
+      "name": "Chủ nghĩa phổ quát đạo đức",
+      "en": "Moral Universalism",
+      "summary": "Quan điểm rằng có những nguyên tắc đạo đức áp dụng cho mọi người ở mọi nơi, bất kể văn hóa hay tôn giáo.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Có thể tìm ra một đạo đức tối thiểu chung cho nhân loại?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Phổ quát đạo đức có áp đặt giá trị phương Tây lên các nền văn hóa?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Nhân quyền có phải là một dạng phổ quát đạo đức?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khái niệm phẩm giá trong truyền thống Aquinas và Kant dẫn tới cách lập luận phổ quát đạo đức thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Phổ quát của Kant, cách nhìn của Amartya Sen và cách tiếp cận năng lực của Martha Nussbaum khác nhau ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Dùng ý tưởng 'đối thoại liên văn hóa' và Global Ethic của Hans Küng, ta xử lý một cuộc tranh luận đạo đức cụ thể giữa hai nền văn hóa thế nào?"
+        }
+      ],
+      "concepts": [
+        "Phổ quát",
+        "Nhân quyền",
+        "Phẩm giá",
+        "Quy tắc vàng",
+        "Đối thoại liên văn hóa"
+      ],
+      "thinkers": [
+        "Immanuel Kant",
+        "Thomas Aquinas",
+        "Amartya Sen",
+        "Martha Nussbaum",
+        "Hans Küng"
+      ],
+      "texts": [
+        "Kant — Groundwork",
+        "Nussbaum — Women and Human Development",
+        "Küng — Global Ethic"
+      ],
+      "related": [
+        "chu-nghia-tuong-doi-dao-duc",
+        "nhan-quyen",
+        "cong-ly"
+      ],
+      "content": "## Khái quát\n\nQuan điểm rằng có những nguyên tắc đạo đức áp dụng cho mọi người ở mọi nơi, bất kể văn hóa hay tôn giáo.\n\n**Chủ nghĩa phổ quát đạo đức** (*Moral Universalism*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Phổ quát, Nhân quyền, Phẩm giá, Quy tắc vàng và Đối thoại liên văn hóa.\n**Triết gia/tác giả tiêu biểu:** Immanuel Kant, Thomas Aquinas, Amartya Sen, Martha Nussbaum và Hans Küng.\n**Tác phẩm/nguồn gợi ý:** Kant — Groundwork, Nussbaum — Women and Human Development và Küng — Global Ethic.\n**Chủ đề liên quan:** Thuyết tương đối đạo đức, Quyền con người và Công lý.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa phổ quát đạo đức** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Có thể tìm ra một đạo đức tối thiểu chung cho nhân loại?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Có thể tìm ra một đạo đức tối thiểu chung cho nhân loại?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khái niệm phẩm giá trong truyền thống Aquinas và Kant dẫn tới cách lập luận phổ quát đạo đức thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Phổ quát của Kant, cách nhìn của Amartya Sen và cách tiếp cận năng lực của Martha Nussbaum khác nhau ra sao?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Phổ quát đạo đức có áp đặt giá trị phương Tây lên các nền văn hóa?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Nhân quyền có phải là một dạng phổ quát đạo đức?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Dùng ý tưởng 'đối thoại liên văn hóa' và Global Ethic của Hans Küng, ta xử lý một cuộc tranh luận đạo đức cụ thể giữa hai nền văn hóa thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa phổ quát đạo đức**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Phổ quát** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân quyền** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phẩm giá** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy tắc vàng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đối thoại liên văn hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Immanuel Kant**\n- **Thomas Aquinas**\n- **Amartya Sen**\n- **Martha Nussbaum**\n- **Hans Küng**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kant — Groundwork*\n- *Nussbaum — Women and Human Development*\n- *Küng — Global Ethic*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Phổ quát, Nhân quyền, Phẩm giá và Quy tắc vàng, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Thuyết tương đối đạo đức, Quyền con người và Công lý.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa phổ quát đạo đức** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Phổ quát, Nhân quyền và Phẩm giá, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Thuyết tương đối đạo đức, Quyền con người và Công lý, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Thuyết tương đối đạo đức\n- Quyền con người\n- Công lý\n"
+    },
+    {
+      "id": "dao-duc-cham-soc",
+      "name": "Đạo đức chăm sóc",
+      "en": "Ethics of Care",
+      "summary": "Lý thuyết đạo đức nhấn mạnh quan hệ, sự phụ thuộc và trách nhiệm chăm sóc cụ thể, thay vì chỉ nguyên tắc trừu tượng.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Chăm sóc có phải là phạm trù đạo đức trung tâm?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Đạo đức chăm sóc có thể mở rộng ra ngoài gia đình và cộng đồng?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Lý thuyết này có đối lập với công lý phổ quát không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ In a Different Voice của Gilligan đến Moral Boundaries của Tronto, đạo đức chăm sóc đã dịch chuyển thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Đạo đức chăm sóc, chủ nghĩa nữ quyền của Beauvoir và công lý phổ quát bất đồng ở điểm nào về nhu cầu phụ thuộc?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Đạo đức chăm sóc của Gilligan và Noddings khác đạo đức nghĩa vụ của Kant ở điểm nào khi đánh giá một quyết định hy sinh lợi ích cá nhân?"
+        }
+      ],
+      "concepts": [
+        "Chăm sóc",
+        "Quan hệ",
+        "Phụ thuộc",
+        "Đồng cảm",
+        "Trách nhiệm cụ thể",
+        "Giọng nói đạo đức"
+      ],
+      "thinkers": [
+        "Carol Gilligan",
+        "Nel Noddings",
+        "Virginia Held",
+        "Eva Kittay",
+        "Joan Tronto"
+      ],
+      "texts": [
+        "Gilligan — In a Different Voice",
+        "Noddings — Caring",
+        "Tronto — Moral Boundaries"
+      ],
+      "related": [
+        "chu-nghia-nu-quyen",
+        "dao-duc-hoc",
+        "cong-ly"
+      ],
+      "content": "## Khái quát\n\nLý thuyết đạo đức nhấn mạnh quan hệ, sự phụ thuộc và trách nhiệm chăm sóc cụ thể, thay vì chỉ nguyên tắc trừu tượng.\n\n**Đạo đức chăm sóc** (*Ethics of Care*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Chăm sóc, Quan hệ, Phụ thuộc, Đồng cảm, Trách nhiệm cụ thể và Giọng nói đạo đức.\n**Triết gia/tác giả tiêu biểu:** Carol Gilligan, Nel Noddings, Virginia Held, Eva Kittay và Joan Tronto.\n**Tác phẩm/nguồn gợi ý:** Gilligan — In a Different Voice, Noddings — Caring và Tronto — Moral Boundaries.\n**Chủ đề liên quan:** Chủ nghĩa nữ quyền, Đạo đức học và Công lý.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đạo đức chăm sóc** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Chăm sóc có phải là phạm trù đạo đức trung tâm?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Chăm sóc có phải là phạm trù đạo đức trung tâm?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ In a Different Voice của Gilligan đến Moral Boundaries của Tronto, đạo đức chăm sóc đã dịch chuyển thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Đạo đức chăm sóc, chủ nghĩa nữ quyền của Beauvoir và công lý phổ quát bất đồng ở điểm nào về nhu cầu phụ thuộc?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Lý thuyết này có đối lập với công lý phổ quát không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Đạo đức chăm sóc của Gilligan và Noddings khác đạo đức nghĩa vụ của Kant ở điểm nào khi đánh giá một quyết định hy sinh lợi ích cá nhân?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Đạo đức chăm sóc có thể mở rộng ra ngoài gia đình và cộng đồng?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đạo đức chăm sóc**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Chăm sóc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quan hệ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phụ thuộc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đồng cảm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trách nhiệm cụ thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giọng nói đạo đức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Carol Gilligan**\n- **Nel Noddings**\n- **Virginia Held**\n- **Eva Kittay**\n- **Joan Tronto**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Gilligan — In a Different Voice*\n- *Noddings — Caring*\n- *Tronto — Moral Boundaries*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Chăm sóc, Quan hệ, Phụ thuộc và Đồng cảm, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa nữ quyền, Đạo đức học và Công lý.\n\n## Điều cần ghi nhớ\n\n- **Đạo đức chăm sóc** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Chăm sóc, Quan hệ và Phụ thuộc, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa nữ quyền, Đạo đức học và Công lý, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa nữ quyền\n- Đạo đức học\n- Công lý\n"
+    },
+    {
+      "id": "dao-duc-moi-truong",
+      "name": "Đạo đức môi trường",
+      "en": "Environmental Ethics",
+      "summary": "Các lập trường về giá trị đạo đức của tự nhiên, loài và hệ sinh thái, cùng trách nhiệm của con người với môi trường.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Tự nhiên có giá trị nội tại hay chỉ có giá trị công cụ cho con người?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Trách nhiệm với các thế hệ tương lai được biện minh thế nào?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tăng trưởng kinh tế và bảo vệ môi trường có thể dung hòa?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Leopold mở rộng khái niệm 'giá trị nội tại' trong A Sand County Almanac như thế nào qua đạo đức đất đai?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Sinh thái trung tâm của Næss phát triển từ đâu, và khác với quan niệm của Leopold ở điểm nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Đạo đức môi trường khác đạo đức động vật của Singer và Regan ở điểm nào: đơn vị mang giá trị là cá nhân, loài hay cả hệ sinh thái?"
+        }
+      ],
+      "concepts": [
+        "Giá trị nội tại",
+        "Giá trị công cụ",
+        "Nhân trung tâm",
+        "Sinh trung tâm",
+        "Sinh thái trung tâm",
+        "Bền vững"
+      ],
+      "thinkers": [
+        "Aldo Leopold",
+        "Arne Næss",
+        "Peter Singer",
+        "Holmes Rolston III",
+        "Val Plumwood"
+      ],
+      "texts": [
+        "Leopold — A Sand County Almanac",
+        "Næss — Ecology, Community and Lifestyle",
+        "Singer — Animal Liberation"
+      ],
+      "related": [
+        "dao-duc-dong-vat",
+        "dao-duc-hoc-ung-dung",
+        "triet-hoc-cong-nghe"
+      ],
+      "content": "## Khái quát\n\nCác lập trường về giá trị đạo đức của tự nhiên, loài và hệ sinh thái, cùng trách nhiệm của con người với môi trường.\n\n**Đạo đức môi trường** (*Environmental Ethics*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Giá trị nội tại, Giá trị công cụ, Nhân trung tâm, Sinh trung tâm, Sinh thái trung tâm và Bền vững.\n**Triết gia/tác giả tiêu biểu:** Aldo Leopold, Arne Næss, Peter Singer, Holmes Rolston III và Val Plumwood.\n**Tác phẩm/nguồn gợi ý:** Leopold — A Sand County Almanac, Næss — Ecology, Community and Lifestyle và Singer — Animal Liberation.\n**Chủ đề liên quan:** Đạo đức động vật, Đạo đức học ứng dụng và Triết học công nghệ.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đạo đức môi trường** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Tự nhiên có giá trị nội tại hay chỉ có giá trị công cụ cho con người?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Leopold mở rộng khái niệm 'giá trị nội tại' trong A Sand County Almanac như thế nào qua đạo đức đất đai?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Sinh thái trung tâm của Næss phát triển từ đâu, và khác với quan niệm của Leopold ở điểm nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Tự nhiên có giá trị nội tại hay chỉ có giá trị công cụ cho con người?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tăng trưởng kinh tế và bảo vệ môi trường có thể dung hòa?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Đạo đức môi trường khác đạo đức động vật của Singer và Regan ở điểm nào: đơn vị mang giá trị là cá nhân, loài hay cả hệ sinh thái?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Trách nhiệm với các thế hệ tương lai được biện minh thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đạo đức môi trường**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Giá trị nội tại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giá trị công cụ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân trung tâm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Sinh trung tâm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Sinh thái trung tâm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bền vững** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aldo Leopold**\n- **Arne Næss**\n- **Peter Singer**\n- **Holmes Rolston III**\n- **Val Plumwood**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Leopold — A Sand County Almanac*\n- *Næss — Ecology, Community and Lifestyle*\n- *Singer — Animal Liberation*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Giá trị nội tại, Giá trị công cụ, Nhân trung tâm và Sinh trung tâm, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đạo đức động vật, Đạo đức học ứng dụng và Triết học công nghệ.\n\n## Điều cần ghi nhớ\n\n- **Đạo đức môi trường** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Giá trị nội tại, Giá trị công cụ và Nhân trung tâm, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đạo đức động vật, Đạo đức học ứng dụng và Triết học công nghệ, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đạo đức động vật\n- Đạo đức học ứng dụng\n- Triết học công nghệ\n"
+    },
+    {
+      "id": "dao-duc-dong-vat",
+      "name": "Đạo đức động vật",
+      "en": "Animal Ethics",
+      "summary": "Bàn về địa vị đạo đức của động vật, quyền của chúng và những hàm ý cho tiêu dùng, nghiên cứu và bảo tồn.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Động vật có quyền không bị làm hại không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tiêu chí nào quyết định một sinh thể có địa vị đạo đức?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Đạo đức động vật có đòi hỏi chủ nghĩa ăn chay không?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Tiêu chí đau khổ của Singer, tiêu chí bản chất và giá trị nội tại của Regan, tiêu chí năng lực của Nussbaum bất đồng ở điểm nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khái niệm 'có thể chịu đau' của Bentham thay thế quan niệm chỉ con người mới có địa vị đạo đức như thế nào, và Ryder phát triển từ đâu?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Đạo đức động vật khác đạo đức môi trường của Leopold ở điểm nào khi đơn vị mang giá trị là cá nhân có cảm xúc hay cả hệ sinh thái?"
+        }
+      ],
+      "concepts": [
+        "Địa vị đạo đức",
+        "Quyền động vật",
+        "Đau khổ",
+        "Loài luận",
+        "Nhân vị",
+        "Chủ nghĩa ăn chay"
+      ],
+      "thinkers": [
+        "Peter Singer",
+        "Tom Regan",
+        "Martha Nussbaum",
+        "Richard Ryder",
+        "Gary Francione"
+      ],
+      "texts": [
+        "Singer — Animal Liberation",
+        "Regan — The Case for Animal Rights",
+        "Nussbaum — Justice for Animals"
+      ],
+      "related": [
+        "dao-duc-moi-truong",
+        "cong-loi-luan",
+        "dao-duc-hoc-ung-dung"
+      ],
+      "content": "## Khái quát\n\nBàn về địa vị đạo đức của động vật, quyền của chúng và những hàm ý cho tiêu dùng, nghiên cứu và bảo tồn.\n\n**Đạo đức động vật** (*Animal Ethics*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Địa vị đạo đức, Quyền động vật, Đau khổ, Loài luận, Nhân vị và Chủ nghĩa ăn chay.\n**Triết gia/tác giả tiêu biểu:** Peter Singer, Tom Regan, Martha Nussbaum, Richard Ryder và Gary Francione.\n**Tác phẩm/nguồn gợi ý:** Singer — Animal Liberation, Regan — The Case for Animal Rights và Nussbaum — Justice for Animals.\n**Chủ đề liên quan:** Đạo đức môi trường, Công lợi luận và Đạo đức học ứng dụng.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đạo đức động vật** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Động vật có quyền không bị làm hại không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Động vật có quyền không bị làm hại không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khái niệm 'có thể chịu đau' của Bentham thay thế quan niệm chỉ con người mới có địa vị đạo đức như thế nào, và Ryder phát triển từ đâu?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Tiêu chí đau khổ của Singer, tiêu chí bản chất và giá trị nội tại của Regan, tiêu chí năng lực của Nussbaum bất đồng ở điểm nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tiêu chí nào quyết định một sinh thể có địa vị đạo đức?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Đạo đức động vật khác đạo đức môi trường của Leopold ở điểm nào khi đơn vị mang giá trị là cá nhân có cảm xúc hay cả hệ sinh thái?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Đạo đức động vật có đòi hỏi chủ nghĩa ăn chay không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đạo đức động vật**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Địa vị đạo đức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quyền động vật** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đau khổ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Loài luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân vị** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chủ nghĩa ăn chay** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Peter Singer**\n- **Tom Regan**\n- **Martha Nussbaum**\n- **Richard Ryder**\n- **Gary Francione**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Singer — Animal Liberation*\n- *Regan — The Case for Animal Rights*\n- *Nussbaum — Justice for Animals*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Địa vị đạo đức, Quyền động vật, Đau khổ và Loài luận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đạo đức môi trường, Công lợi luận và Đạo đức học ứng dụng.\n\n## Điều cần ghi nhớ\n\n- **Đạo đức động vật** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Địa vị đạo đức, Quyền động vật và Đau khổ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đạo đức môi trường, Công lợi luận và Đạo đức học ứng dụng, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đạo đức môi trường\n- Công lợi luận\n- Đạo đức học ứng dụng\n"
+    },
+    {
+      "id": "dao-duc-sinh-hoc",
+      "name": "Đạo đức sinh học",
+      "en": "Bioethics",
+      "summary": "Các vấn đề đạo đức trong y tế và sinh học: đồng thuận, an tử, phá thai, chỉnh sửa gen, phân bổ nguồn lực y tế.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Quyền tự quyết của bệnh nhân nên giới hạn ở đâu?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Chỉnh sửa gen người có vượt qua ranh giới đạo đức?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Làm sao phân bổ nguồn lực y tế khan hiếm một cách công bằng?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Nguyên tắc 'không gây hại' của Beauchamp, cách phân bổ theo nhu cầu của Ruth Macklin và lập trường của Callahan khác nhau thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ các ca thí nghiệm y sinh học đầu thập niên 1970, đạo đức sinh học đã mở rộng từ bệnh nhân sang công nghệ và xã hội ra sao?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Cách nhìn năng lực của Amartya Sen khác với cách phân bổ nguồn lực y tế theo nhu cầu của Ruth Macklin thế nào?"
+        }
+      ],
+      "concepts": [
+        "Đồng thuận",
+        "Tự quyết",
+        "Không gây hại",
+        "Công bằng",
+        "Phẩm giá",
+        "An tử"
+      ],
+      "thinkers": [
+        "Tom Beauchamp",
+        "James Childress",
+        "Peter Singer",
+        "Ruth Macklin",
+        "Daniel Callahan"
+      ],
+      "texts": [
+        "Beauchamp & Childress — Principles of Biomedical Ethics",
+        "Singer — Rethinking Life and Death",
+        "Callahan — The Troubled Dream of Life"
+      ],
+      "related": [
+        "dao-duc-hoc-ung-dung",
+        "nhan-quyen",
+        "dao-duc-ai-cong-nghe"
+      ],
+      "content": "## Khái quát\n\nCác vấn đề đạo đức trong y tế và sinh học: đồng thuận, an tử, phá thai, chỉnh sửa gen, phân bổ nguồn lực y tế.\n\n**Đạo đức sinh học** (*Bioethics*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Đồng thuận, Tự quyết, Không gây hại, Công bằng, Phẩm giá và An tử.\n**Triết gia/tác giả tiêu biểu:** Tom Beauchamp, James Childress, Peter Singer, Ruth Macklin và Daniel Callahan.\n**Tác phẩm/nguồn gợi ý:** Beauchamp & Childress — Principles of Biomedical Ethics, Singer — Rethinking Life and Death và Callahan — The Troubled Dream of Life.\n**Chủ đề liên quan:** Đạo đức học ứng dụng, Quyền con người và Đạo đức AI & Công nghệ.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đạo đức sinh học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Quyền tự quyết của bệnh nhân nên giới hạn ở đâu?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Quyền tự quyết của bệnh nhân nên giới hạn ở đâu?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ các ca thí nghiệm y sinh học đầu thập niên 1970, đạo đức sinh học đã mở rộng từ bệnh nhân sang công nghệ và xã hội ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Nguyên tắc 'không gây hại' của Beauchamp, cách phân bổ theo nhu cầu của Ruth Macklin và lập trường của Callahan khác nhau thế nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Chỉnh sửa gen người có vượt qua ranh giới đạo đức?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Cách nhìn năng lực của Amartya Sen khác với cách phân bổ nguồn lực y tế theo nhu cầu của Ruth Macklin thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Làm sao phân bổ nguồn lực y tế khan hiếm một cách công bằng?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đạo đức sinh học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Đồng thuận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự quyết** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Không gây hại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Công bằng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phẩm giá** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **An tử** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Tom Beauchamp**\n- **James Childress**\n- **Peter Singer**\n- **Ruth Macklin**\n- **Daniel Callahan**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Beauchamp & Childress — Principles of Biomedical Ethics*\n- *Singer — Rethinking Life and Death*\n- *Callahan — The Troubled Dream of Life*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Đồng thuận, Tự quyết, Không gây hại và Công bằng, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đạo đức học ứng dụng, Quyền con người và Đạo đức AI & Công nghệ.\n\n## Điều cần ghi nhớ\n\n- **Đạo đức sinh học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Đồng thuận, Tự quyết và Không gây hại, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đạo đức học ứng dụng, Quyền con người và Đạo đức AI & Công nghệ, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đạo đức học ứng dụng\n- Quyền con người\n- Đạo đức AI & Công nghệ\n"
+    },
+    {
+      "id": "dao-duc-ai-cong-nghe",
+      "name": "Đạo đức AI & Công nghệ",
+      "en": "AI and Technology Ethics",
+      "summary": "Các câu hỏi đạo đức về thuật toán, dữ liệu, tự động hóa, thiên kiến, quyền riêng tư và trách nhiệm của hệ thống thông minh.",
+      "questions": [
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Ai chịu trách nhiệm khi AI gây hại?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thiên kiến thuật toán có thể được loại bỏ hoàn toàn?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Con người có quyền từ chối bị đánh giá bởi máy móc?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao nghiên cứu thiên kiến thuật toán bùng nổ sau ví dụ hệ thống chấm điểm của O'Neil?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Crawford, O'Neil và cách tiếp cận triết học thông tin của Floridi bất đồng ở điểm nào về nguồn gốc thiên kiến?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Đạo đức AI khác triết học công nghệ của Heidegger và Ellul ở chỗ nào khi nói về một thuật toán tối ưu hoá doanh thu?"
+        }
+      ],
+      "concepts": [
+        "Thiên kiến thuật toán",
+        "Quyền riêng tư",
+        "Trách nhiệm",
+        "Minh bạch",
+        "Công bằng",
+        "Tự chủ"
+      ],
+      "thinkers": [
+        "Kate Crawford",
+        "Cathy O'Neil",
+        "Luciano Floridi",
+        "Shannon Vallor",
+        "Timnit Gebru"
+      ],
+      "texts": [
+        "Crawford — Atlas of AI",
+        "O'Neil — Weapons of Math Destruction",
+        "Floridi — The Ethics of Information"
+      ],
+      "related": [
+        "tri-tue-nhan-tao-va-tam-tri",
+        "triet-hoc-cong-nghe",
+        "dao-duc-hoc-ung-dung"
+      ],
+      "content": "## Khái quát\n\nCác câu hỏi đạo đức về thuật toán, dữ liệu, tự động hóa, thiên kiến, quyền riêng tư và trách nhiệm của hệ thống thông minh.\n\n**Đạo đức AI & Công nghệ** (*AI and Technology Ethics*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Thiên kiến thuật toán, Quyền riêng tư, Trách nhiệm, Minh bạch, Công bằng và Tự chủ.\n**Triết gia/tác giả tiêu biểu:** Kate Crawford, Cathy O'Neil, Luciano Floridi, Shannon Vallor và Timnit Gebru.\n**Tác phẩm/nguồn gợi ý:** Crawford — Atlas of AI, O'Neil — Weapons of Math Destruction và Floridi — The Ethics of Information.\n**Chủ đề liên quan:** Trí tuệ nhân tạo & Tâm trí, Triết học công nghệ và Đạo đức học ứng dụng.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đạo đức AI & Công nghệ** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Ai chịu trách nhiệm khi AI gây hại?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Con người có quyền từ chối bị đánh giá bởi máy móc?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao nghiên cứu thiên kiến thuật toán bùng nổ sau ví dụ hệ thống chấm điểm của O'Neil?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Crawford, O'Neil và cách tiếp cận triết học thông tin của Floridi bất đồng ở điểm nào về nguồn gốc thiên kiến?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thiên kiến thuật toán có thể được loại bỏ hoàn toàn?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Đạo đức AI khác triết học công nghệ của Heidegger và Ellul ở chỗ nào khi nói về một thuật toán tối ưu hoá doanh thu?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Ai chịu trách nhiệm khi AI gây hại?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đạo đức AI & Công nghệ**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Thiên kiến thuật toán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quyền riêng tư** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trách nhiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Minh bạch** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Công bằng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự chủ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Kate Crawford**\n- **Cathy O'Neil**\n- **Luciano Floridi**\n- **Shannon Vallor**\n- **Timnit Gebru**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Crawford — Atlas of AI*\n- *O'Neil — Weapons of Math Destruction*\n- *Floridi — The Ethics of Information*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Thiên kiến thuật toán, Quyền riêng tư, Trách nhiệm và Minh bạch, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Trí tuệ nhân tạo & Tâm trí, Triết học công nghệ và Đạo đức học ứng dụng.\n\n## Điều cần ghi nhớ\n\n- **Đạo đức AI & Công nghệ** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Thiên kiến thuật toán, Quyền riêng tư và Trách nhiệm, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Trí tuệ nhân tạo & Tâm trí, Triết học công nghệ và Đạo đức học ứng dụng, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Trí tuệ nhân tạo & Tâm trí\n- Triết học công nghệ\n- Đạo đức học ứng dụng\n"
+    },
+    {
+      "id": "cong-ly",
+      "name": "Công lý",
+      "en": "Justice",
+      "summary": "Bàn về phân phối công bằng lợi ích và gánh nặng, quyền và cơ hội, cùng các lý thuyết công lý từ Plato đến Rawls.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Công lý là cho mỗi người phần xứng đáng hay bình đẳng?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Bất bình đẳng xã hội có thể chính đáng trong điều kiện nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Công lý phân phối và công lý thủ tục khác nhau thế nào?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Plato quy công lý cho 'mỗi người làm việc của mình' thế nào trong Republic, và ý nghĩa đó còn dùng được không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ 'vị trí nguyên thủy' của Rawls đến 'khả năng' của Sen, lý thuyết công lý hiện đại dịch chuyển thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Dùng 'tấm màn vô tri' của Rawls, ta đánh giá một chính sách thuế tài sản cụ thể thế nào?"
+        }
+      ],
+      "concepts": [
+        "Công lý phân phối",
+        "Bình đẳng",
+        "Công bằng",
+        "Vị trí nguyên thủy",
+        "Tấm màn vô tri",
+        "Xứng đáng"
+      ],
+      "thinkers": [
+        "Plato",
+        "Aristotle",
+        "John Rawls",
+        "Robert Nozick",
+        "Amartya Sen"
+      ],
+      "texts": [
+        "Plato — Republic",
+        "Rawls — A Theory of Justice",
+        "Sen — The Idea of Justice"
+      ],
+      "related": [
+        "binh-dang",
+        "nhan-quyen",
+        "triet-hoc-chinh-tri"
+      ],
+      "content": "## Khái quát\n\nBàn về phân phối công bằng lợi ích và gánh nặng, quyền và cơ hội, cùng các lý thuyết công lý từ Plato đến Rawls.\n\n**Công lý** (*Justice*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Công lý phân phối, Bình đẳng, Công bằng, Vị trí nguyên thủy, Tấm màn vô tri và Xứng đáng.\n**Triết gia/tác giả tiêu biểu:** Plato, Aristotle, John Rawls, Robert Nozick và Amartya Sen.\n**Tác phẩm/nguồn gợi ý:** Plato — Republic, Rawls — A Theory of Justice và Sen — The Idea of Justice.\n**Chủ đề liên quan:** Bình đẳng, Quyền con người và Triết học chính trị.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Công lý** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Công lý là cho mỗi người phần xứng đáng hay bình đẳng?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Plato quy công lý cho 'mỗi người làm việc của mình' thế nào trong Republic, và ý nghĩa đó còn dùng được không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ 'vị trí nguyên thủy' của Rawls đến 'khả năng' của Sen, lý thuyết công lý hiện đại dịch chuyển thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Công lý là cho mỗi người phần xứng đáng hay bình đẳng?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Bất bình đẳng xã hội có thể chính đáng trong điều kiện nào?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Công lý phân phối và công lý thủ tục khác nhau thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Dùng 'tấm màn vô tri' của Rawls, ta đánh giá một chính sách thuế tài sản cụ thể thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Công lý**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Công lý phân phối** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bình đẳng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Công bằng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vị trí nguyên thủy** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tấm màn vô tri** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Xứng đáng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plato**\n- **Aristotle**\n- **John Rawls**\n- **Robert Nozick**\n- **Amartya Sen**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plato — Republic*\n- *Rawls — A Theory of Justice*\n- *Sen — The Idea of Justice*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Công lý phân phối, Bình đẳng, Công bằng và Vị trí nguyên thủy, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Bình đẳng, Quyền con người và Triết học chính trị.\n\n## Điều cần ghi nhớ\n\n- **Công lý** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Công lý phân phối, Bình đẳng và Công bằng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Bình đẳng, Quyền con người và Triết học chính trị, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Bình đẳng\n- Quyền con người\n- Triết học chính trị\n"
+    },
+    {
+      "id": "tu-do-va-trach-nhiem",
+      "name": "Tự do & Trách nhiệm",
+      "en": "Freedom and Responsibility",
+      "summary": "Quan hệ giữa khả năng hành động theo ý mình và việc phải chịu trách nhiệm về hành vi, cá nhân cũng như tập thể.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tự do cá nhân có giới hạn ở tự do của người khác?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Trách nhiệm tập thể có thể quy về từng cá nhân không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Hoàn cảnh xã hội làm giảm trách nhiệm cá nhân đến đâu?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Hai khái niệm tự do của Berlin trong Two Concepts of Liberty có nguồn gốc từ phân biệt nào của các truyền thống triết học?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Sartre và Arendt bất đồng thế nào về việc trách nhiệm cá nhân bám vào tự do hay bám vào phán đoán của cộng đồng?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Dùng khung 'khế ước' và khái niệm 'tự quyết', ta phân định trách nhiệm ra sao khi một quyết định do hệ thống tự động hóa đưa ra?"
+        }
+      ],
+      "concepts": [
+        "Tự do tiêu cực",
+        "Tự do tích cực",
+        "Trách nhiệm",
+        "Tự quyết",
+        "Khế ước",
+        "Quyền"
+      ],
+      "thinkers": [
+        "Isaiah Berlin",
+        "Jean-Paul Sartre",
+        "Hannah Arendt",
+        "Charles Taylor",
+        "Philip Pettit"
+      ],
+      "texts": [
+        "Berlin — Two Concepts of Liberty",
+        "Sartre — Existentialism Is a Humanism",
+        "Arendt — The Human Condition"
+      ],
+      "related": [
+        "tu-do",
+        "tu-do-y-chi",
+        "triet-hoc-chinh-tri"
+      ],
+      "content": "## Khái quát\n\nQuan hệ giữa khả năng hành động theo ý mình và việc phải chịu trách nhiệm về hành vi, cá nhân cũng như tập thể.\n\n**Tự do & Trách nhiệm** (*Freedom and Responsibility*) thuộc nhánh **Đạo đức học**.\nTrong bản đồ này, nhánh đó được hiểu là: Thế nào là sống tốt, đâu là tiêu chuẩn của hành vi đúng, và các vấn đề đạo đức của đời sống hiện đại.\n\n**Trục khái niệm:** Tự do tiêu cực, Tự do tích cực, Trách nhiệm, Tự quyết, Khế ước và Quyền.\n**Triết gia/tác giả tiêu biểu:** Isaiah Berlin, Jean-Paul Sartre, Hannah Arendt, Charles Taylor và Philip Pettit.\n**Tác phẩm/nguồn gợi ý:** Berlin — Two Concepts of Liberty, Sartre — Existentialism Is a Humanism và Arendt — The Human Condition.\n**Chủ đề liên quan:** Tự do, Tự do ý chí và Triết học chính trị.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tự do & Trách nhiệm** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Tự do cá nhân có giới hạn ở tự do của người khác?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Tự do cá nhân có giới hạn ở tự do của người khác?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Hai khái niệm tự do của Berlin trong Two Concepts of Liberty có nguồn gốc từ phân biệt nào của các truyền thống triết học?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Sartre và Arendt bất đồng thế nào về việc trách nhiệm cá nhân bám vào tự do hay bám vào phán đoán của cộng đồng?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Hoàn cảnh xã hội làm giảm trách nhiệm cá nhân đến đâu?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Trách nhiệm tập thể có thể quy về từng cá nhân không?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Dùng khung 'khế ước' và khái niệm 'tự quyết', ta phân định trách nhiệm ra sao khi một quyết định do hệ thống tự động hóa đưa ra?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tự do & Trách nhiệm**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tự do tiêu cực** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do tích cực** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trách nhiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự quyết** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khế ước** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quyền** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Isaiah Berlin**\n- **Jean-Paul Sartre**\n- **Hannah Arendt**\n- **Charles Taylor**\n- **Philip Pettit**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Berlin — Two Concepts of Liberty*\n- *Sartre — Existentialism Is a Humanism*\n- *Arendt — The Human Condition*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tự do tiêu cực, Tự do tích cực, Trách nhiệm và Tự quyết, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Tự do, Tự do ý chí và Triết học chính trị.\n\n## Điều cần ghi nhớ\n\n- **Tự do & Trách nhiệm** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tự do tiêu cực, Tự do tích cực và Trách nhiệm, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Tự do, Tự do ý chí và Triết học chính trị, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Tự do\n- Tự do ý chí\n- Triết học chính trị\n"
+    }
+  ]
+}

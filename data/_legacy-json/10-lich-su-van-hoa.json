@@ -1,0 +1,706 @@
+{
+  "id": "lich-su-van-hoa",
+  "order": 10,
+  "name": "Lịch sử, Văn hóa & Đời sống",
+  "en": "History, Culture & Life",
+  "icon": "❖",
+  "description": "Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.",
+  "topics": [
+    {
+      "id": "triet-hoc-lich-su",
+      "name": "Triết học lịch sử",
+      "en": "Philosophy of History",
+      "summary": "Nghiên cứu bản chất của tiến trình lịch sử, ý nghĩa của nó và khả năng hiểu biết lịch sử một cách khách quan.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Lịch sử có mục đích hay quy luật không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nhà sử học có thể tách khỏi bối cảnh của chính mình?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Ý nghĩa lịch sử do sự kiện hay do người kể tạo ra?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ 'Bài giảng về triết học lịch sử' (1830) của Hegel, khái niệm 'Tinh thần dân tộc' giải thích điều gì về tiến trình lịch sử?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khái niệm 'Công sở hóa' (Aufhebung) của Hegel khác thế nào so với ý niệm tiến bộ tuyến tính mà Kant nêu trong 'Idea for a Universal History'?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Viết lịch sử của tiến bộ khoa học hay của Covid-19 mà tránh tự sự 'tiến bộ tuyến tính' nên bắt đầu từ đâu?"
+        }
+      ],
+      "concepts": [
+        "Tiến trình",
+        "Mục đích luận",
+        "Quy luật lịch sử",
+        "Thông diễn",
+        "Khách quan",
+        "Tự sự"
+      ],
+      "thinkers": [
+        "Georg Wilhelm Friedrich Hegel",
+        "Karl Marx",
+        "Wilhelm Dilthey",
+        "R.G. Collingwood",
+        "Hayden White"
+      ],
+      "texts": [
+        "Hegel — Lectures on the Philosophy of History",
+        "Collingwood — The Idea of History",
+        "White — Metahistory"
+      ],
+      "related": [
+        "thoi-gian-lich-su",
+        "tien-bo",
+        "thong-dien-hoc"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất của tiến trình lịch sử, ý nghĩa của nó và khả năng hiểu biết lịch sử một cách khách quan.\n\n**Triết học lịch sử** (*Philosophy of History*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Tiến trình, Mục đích luận, Quy luật lịch sử, Thông diễn, Khách quan và Tự sự.\n**Triết gia/tác giả tiêu biểu:** Georg Wilhelm Friedrich Hegel, Karl Marx, Wilhelm Dilthey, R.G. Collingwood và Hayden White.\n**Tác phẩm/nguồn gợi ý:** Hegel — Lectures on the Philosophy of History, Collingwood — The Idea of History và White — Metahistory.\n**Chủ đề liên quan:** Thời gian lịch sử, Tiến bộ và Thông diễn học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học lịch sử** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Lịch sử có mục đích hay quy luật không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Lịch sử có mục đích hay quy luật không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ 'Bài giảng về triết học lịch sử' (1830) của Hegel, khái niệm 'Tinh thần dân tộc' giải thích điều gì về tiến trình lịch sử?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Ý nghĩa lịch sử do sự kiện hay do người kể tạo ra?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nhà sử học có thể tách khỏi bối cảnh của chính mình?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khái niệm 'Công sở hóa' (Aufhebung) của Hegel khác thế nào so với ý niệm tiến bộ tuyến tính mà Kant nêu trong 'Idea for a Universal History'?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Viết lịch sử của tiến bộ khoa học hay của Covid-19 mà tránh tự sự 'tiến bộ tuyến tính' nên bắt đầu từ đâu?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học lịch sử**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tiến trình** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mục đích luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy luật lịch sử** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thông diễn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khách quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự sự** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Georg Wilhelm Friedrich Hegel**\n- **Karl Marx**\n- **Wilhelm Dilthey**\n- **R.G. Collingwood**\n- **Hayden White**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Hegel — Lectures on the Philosophy of History*\n- *Collingwood — The Idea of History*\n- *White — Metahistory*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tiến trình, Mục đích luận, Quy luật lịch sử và Thông diễn, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Thời gian lịch sử, Tiến bộ và Thông diễn học.\n\n## Điều cần ghi nhớ\n\n- **Triết học lịch sử** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tiến trình, Mục đích luận và Quy luật lịch sử, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Thời gian lịch sử, Tiến bộ và Thông diễn học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Thời gian lịch sử\n- Tiến bộ\n- Thông diễn học\n"
+    },
+    {
+      "id": "thoi-gian-lich-su",
+      "name": "Thời gian lịch sử",
+      "en": "Historical Time",
+      "summary": "Các quan niệm về thời gian trong lịch sử: tuyến tính, chu kỳ, khủng hoảng và những cách con người trải nghiệm thời gian.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Thời gian lịch sử có tuyến tính hay chu kỳ?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Tăng tốc lịch sử ảnh hưởng đến ý thức con người thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Các nền văn hóa trải nghiệm thời gian khác nhau ra sao?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Augustine phân biệt thời gian của tâm linh và thời gian của thế giới vật chất trong 'Confessions XI' như thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khái niệm 'thời gian đồng thời' (Gleichzeitigkeit) mà Koselleck xây dựng trong 'Futures Past' có gốc rễ từ đâu?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Cách Hartog đặt trọng tâm vào 'hiện tại' trong 'Regimes of Historicity' có giới hạn gì khi áp dụng vào lịch sử Việt Nam gần đây?"
+        }
+      ],
+      "concepts": [
+        "Tuyến tính",
+        "Chu kỳ",
+        "Tăng tốc",
+        "Đồng thời",
+        "Ký ức",
+        "Tự sự"
+      ],
+      "thinkers": [
+        "Augustine",
+        "Giambattista Vico",
+        "Walter Benjamin",
+        "Reinhart Koselleck",
+        "François Hartog"
+      ],
+      "texts": [
+        "Augustine — Confessions XI",
+        "Vico — The New Science",
+        "Koselleck — Futures Past"
+      ],
+      "related": [
+        "triet-hoc-lich-su",
+        "thoi-gian-khong-gian",
+        "tien-bo"
+      ],
+      "content": "## Khái quát\n\nCác quan niệm về thời gian trong lịch sử: tuyến tính, chu kỳ, khủng hoảng và những cách con người trải nghiệm thời gian.\n\n**Thời gian lịch sử** (*Historical Time*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Tuyến tính, Chu kỳ, Tăng tốc, Đồng thời, Ký ức và Tự sự.\n**Triết gia/tác giả tiêu biểu:** Augustine, Giambattista Vico, Walter Benjamin, Reinhart Koselleck và François Hartog.\n**Tác phẩm/nguồn gợi ý:** Augustine — Confessions XI, Vico — The New Science và Koselleck — Futures Past.\n**Chủ đề liên quan:** Triết học lịch sử, Thời gian & Không gian và Tiến bộ.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thời gian lịch sử** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Thời gian lịch sử có tuyến tính hay chu kỳ?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Augustine phân biệt thời gian của tâm linh và thời gian của thế giới vật chất trong 'Confessions XI' như thế nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khái niệm 'thời gian đồng thời' (Gleichzeitigkeit) mà Koselleck xây dựng trong 'Futures Past' có gốc rễ từ đâu?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Thời gian lịch sử có tuyến tính hay chu kỳ?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Cách Hartog đặt trọng tâm vào 'hiện tại' trong 'Regimes of Historicity' có giới hạn gì khi áp dụng vào lịch sử Việt Nam gần đây?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Các nền văn hóa trải nghiệm thời gian khác nhau ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Tăng tốc lịch sử ảnh hưởng đến ý thức con người thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thời gian lịch sử**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tuyến tính** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chu kỳ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tăng tốc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đồng thời** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ký ức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự sự** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Augustine**\n- **Giambattista Vico**\n- **Walter Benjamin**\n- **Reinhart Koselleck**\n- **François Hartog**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Augustine — Confessions XI*\n- *Vico — The New Science*\n- *Koselleck — Futures Past*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tuyến tính, Chu kỳ, Tăng tốc và Đồng thời, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học lịch sử, Thời gian & Không gian và Tiến bộ.\n\n## Điều cần ghi nhớ\n\n- **Thời gian lịch sử** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tuyến tính, Chu kỳ và Tăng tốc, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học lịch sử, Thời gian & Không gian và Tiến bộ, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học lịch sử\n- Thời gian & Không gian\n- Tiến bộ\n"
+    },
+    {
+      "id": "tien-bo",
+      "name": "Tiến bộ",
+      "en": "Progress",
+      "summary": "Ý tưởng rằng nhân loại phát triển theo hướng tốt hơn về tri thức, đạo đức hay xã hội, cùng những phê phán đối với nó.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Lịch sử có chứng minh con người tiến bộ về đạo đức?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Tiến bộ khoa học có đồng nghĩa tiến bộ xã hội?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Niềm tin vào tiến bộ có phải là một dạng tôn giáo thế tục?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Bản thảo 'Sketch for a Historical Picture of the Progress of the Human Mind' (1795) của Condorcet ra đời trong bối cảnh Cách mạng Pháp thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Kant và Hegel giải thích tiến bộ khác nhau thế nào: tiến bộ của cá nhân hay tiến bộ của cộng đồng nhân loại?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Ý niệm 'không tiến bộ' trong 'Straw Dogs' của John Gray giúp đánh giá các cuộc cải cách công nghệ hôm nay như thế nào?"
+        }
+      ],
+      "concepts": [
+        "Tiến bộ",
+        "Tăng trưởng",
+        "Khai sáng",
+        "Tất yếu",
+        "Phê phán",
+        "Hy vọng"
+      ],
+      "thinkers": [
+        "Condorcet",
+        "Immanuel Kant",
+        "G.W.F. Hegel",
+        "Theodor Adorno",
+        "John Gray"
+      ],
+      "texts": [
+        "Condorcet — Sketch for a Historical Picture of the Progress of the Human Mind",
+        "Kant — Idea for a Universal History",
+        "Gray — Straw Dogs"
+      ],
+      "related": [
+        "triet-hoc-lich-su",
+        "khai-sang",
+        "ly-thuyet-phe-phan"
+      ],
+      "content": "## Khái quát\n\nÝ tưởng rằng nhân loại phát triển theo hướng tốt hơn về tri thức, đạo đức hay xã hội, cùng những phê phán đối với nó.\n\n**Tiến bộ** (*Progress*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Tiến bộ, Tăng trưởng, Khai sáng, Tất yếu, Phê phán và Hy vọng.\n**Triết gia/tác giả tiêu biểu:** Condorcet, Immanuel Kant, G.W.F. Hegel, Theodor Adorno và John Gray.\n**Tác phẩm/nguồn gợi ý:** Condorcet — Sketch for a Historical Picture of the Progress of the Human Mind, Kant — Idea for a Universal History và Gray — Straw Dogs.\n**Chủ đề liên quan:** Triết học lịch sử, Khai sáng và Lý thuyết phê phán.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tiến bộ** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Lịch sử có chứng minh con người tiến bộ về đạo đức?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Niềm tin vào tiến bộ có phải là một dạng tôn giáo thế tục?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Bản thảo 'Sketch for a Historical Picture of the Progress of the Human Mind' (1795) của Condorcet ra đời trong bối cảnh Cách mạng Pháp thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Kant và Hegel giải thích tiến bộ khác nhau thế nào: tiến bộ của cá nhân hay tiến bộ của cộng đồng nhân loại?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Lịch sử có chứng minh con người tiến bộ về đạo đức?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Tiến bộ khoa học có đồng nghĩa tiến bộ xã hội?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Ý niệm 'không tiến bộ' trong 'Straw Dogs' của John Gray giúp đánh giá các cuộc cải cách công nghệ hôm nay như thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tiến bộ**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tiến bộ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tăng trưởng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khai sáng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tất yếu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phê phán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hy vọng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Condorcet**\n- **Immanuel Kant**\n- **G.W.F. Hegel**\n- **Theodor Adorno**\n- **John Gray**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Condorcet — Sketch for a Historical Picture of the Progress of the Human Mind*\n- *Kant — Idea for a Universal History*\n- *Gray — Straw Dogs*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tiến bộ, Tăng trưởng, Khai sáng và Tất yếu, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học lịch sử, Khai sáng và Lý thuyết phê phán.\n\n## Điều cần ghi nhớ\n\n- **Tiến bộ** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tiến bộ, Tăng trưởng và Khai sáng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học lịch sử, Khai sáng và Lý thuyết phê phán, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học lịch sử\n- Khai sáng\n- Lý thuyết phê phán\n"
+    },
+    {
+      "id": "triet-hoc-van-hoa",
+      "name": "Triết học văn hóa",
+      "en": "Philosophy of Culture",
+      "summary": "Nghiên cứu bản chất, cấu trúc và vai trò của văn hóa trong đời sống con người, cùng quan hệ giữa tự nhiên và văn hóa.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Văn hóa có phải là bản chất thứ hai của con người?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Có thể đánh giá văn hóa này cao hơn văn hóa khác?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Toàn cầu hóa đang đồng nhất hóa hay làm phong phú văn hóa?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khái niệm 'tinh thần dân tộc' (Volksgeist) của Herder hình thành trong bối cảnh phản hệ quốc gia cuối thế kỷ 18 thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Cassirer xem văn hóa là 'hình thức biểu tượng' còn Geertz xem là 'văn bản có nghĩa': khác biệt nằm ở đâu?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Phê phán của Eagleton trong 'The Idea of Culture' về cách văn hóa bị chính trị hóa mạnh và yếu ở chỗ nào?"
+        }
+      ],
+      "concepts": [
+        "Văn hóa",
+        "Tự nhiên",
+        "Biểu tượng",
+        "Truyền thống",
+        "Đa dạng",
+        "Toàn cầu hóa"
+      ],
+      "thinkers": [
+        "Johann Gottfried Herder",
+        "Ernst Cassirer",
+        "Clifford Geertz",
+        "Charles Taylor",
+        "Terry Eagleton"
+      ],
+      "texts": [
+        "Cassirer — An Essay on Man",
+        "Geertz — The Interpretation of Cultures",
+        "Eagleton — The Idea of Culture"
+      ],
+      "related": [
+        "van-hoa-va-ky-hieu-hoc",
+        "triet-hoc-nhan-hoc",
+        "triet-hoc-so-sanh"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất, cấu trúc và vai trò của văn hóa trong đời sống con người, cùng quan hệ giữa tự nhiên và văn hóa.\n\n**Triết học văn hóa** (*Philosophy of Culture*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Văn hóa, Tự nhiên, Biểu tượng, Truyền thống, Đa dạng và Toàn cầu hóa.\n**Triết gia/tác giả tiêu biểu:** Johann Gottfried Herder, Ernst Cassirer, Clifford Geertz, Charles Taylor và Terry Eagleton.\n**Tác phẩm/nguồn gợi ý:** Cassirer — An Essay on Man, Geertz — The Interpretation of Cultures và Eagleton — The Idea of Culture.\n**Chủ đề liên quan:** Văn hóa & Ký hiệu học, Triết học nhân học và Triết học so sánh.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học văn hóa** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Văn hóa có phải là bản chất thứ hai của con người?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Văn hóa có phải là bản chất thứ hai của con người?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khái niệm 'tinh thần dân tộc' (Volksgeist) của Herder hình thành trong bối cảnh phản hệ quốc gia cuối thế kỷ 18 thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Có thể đánh giá văn hóa này cao hơn văn hóa khác?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Phê phán của Eagleton trong 'The Idea of Culture' về cách văn hóa bị chính trị hóa mạnh và yếu ở chỗ nào?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Cassirer xem văn hóa là 'hình thức biểu tượng' còn Geertz xem là 'văn bản có nghĩa': khác biệt nằm ở đâu?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Toàn cầu hóa đang đồng nhất hóa hay làm phong phú văn hóa?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học văn hóa**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Văn hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biểu tượng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Truyền thống** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đa dạng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Toàn cầu hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Johann Gottfried Herder**\n- **Ernst Cassirer**\n- **Clifford Geertz**\n- **Charles Taylor**\n- **Terry Eagleton**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Cassirer — An Essay on Man*\n- *Geertz — The Interpretation of Cultures*\n- *Eagleton — The Idea of Culture*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Văn hóa, Tự nhiên, Biểu tượng và Truyền thống, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Văn hóa & Ký hiệu học, Triết học nhân học và Triết học so sánh.\n\n## Điều cần ghi nhớ\n\n- **Triết học văn hóa** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Văn hóa, Tự nhiên và Biểu tượng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Văn hóa & Ký hiệu học, Triết học nhân học và Triết học so sánh, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Văn hóa & Ký hiệu học\n- Triết học nhân học\n- Triết học so sánh\n"
+    },
+    {
+      "id": "triet-hoc-giao-duc",
+      "name": "Triết học giáo dục",
+      "en": "Philosophy of Education",
+      "summary": "Các quan niệm về mục đích, bản chất và phương pháp giáo dục, cùng quan hệ giữa dạy học và tự do.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Giáo dục nên hướng tới tự do hay kỷ luật?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Dạy là truyền đạt tri thức hay khơi gợi tư duy?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Giáo dục có trách nhiệm tạo ra công dân tốt?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "'Emile' (1762) của Rousseau đánh dấu bước chuyển nào trong tư tưởng giáo dục so với truyền thống dạy học theo lớp thời Phong Nhã?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Freire phê phán 'giáo dục bảo hộ' (banking concept) trong 'Pedagogy of the Oppressed' như thế nào, và điều đó có nguy cơ gì khi áp dụng vào lớp học số?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Dewey trong 'Democracy and Education' khác Socrates ở điểm nào khi cả hai đều coi tranh luận là phương tiện dạy học?"
+        }
+      ],
+      "concepts": [
+        "Mục đích giáo dục",
+        "Tự do",
+        "Kỷ luật",
+        "Phát triển",
+        "Công dân",
+        "Học tập"
+      ],
+      "thinkers": [
+        "Socrates",
+        "Jean-Jacques Rousseau",
+        "John Dewey",
+        "Paulo Freire",
+        "Nel Noddings"
+      ],
+      "texts": [
+        "Rousseau — Emile",
+        "Dewey — Democracy and Education",
+        "Freire — Pedagogy of the Oppressed"
+      ],
+      "related": [
+        "dan-chu",
+        "duc-hanh-luan",
+        "triet-hoc-nhan-hoc"
+      ],
+      "content": "## Khái quát\n\nCác quan niệm về mục đích, bản chất và phương pháp giáo dục, cùng quan hệ giữa dạy học và tự do.\n\n**Triết học giáo dục** (*Philosophy of Education*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Mục đích giáo dục, Tự do, Kỷ luật, Phát triển, Công dân và Học tập.\n**Triết gia/tác giả tiêu biểu:** Socrates, Jean-Jacques Rousseau, John Dewey, Paulo Freire và Nel Noddings.\n**Tác phẩm/nguồn gợi ý:** Rousseau — Emile, Dewey — Democracy and Education và Freire — Pedagogy of the Oppressed.\n**Chủ đề liên quan:** Dân chủ, Đức hạnh luận và Triết học nhân học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học giáo dục** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Giáo dục nên hướng tới tự do hay kỷ luật?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Dạy là truyền đạt tri thức hay khơi gợi tư duy?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- 'Emile' (1762) của Rousseau đánh dấu bước chuyển nào trong tư tưởng giáo dục so với truyền thống dạy học theo lớp thời Phong Nhã?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Giáo dục nên hướng tới tự do hay kỷ luật?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Freire phê phán 'giáo dục bảo hộ' (banking concept) trong 'Pedagogy of the Oppressed' như thế nào, và điều đó có nguy cơ gì khi áp dụng vào lớp học số?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Dewey trong 'Democracy and Education' khác Socrates ở điểm nào khi cả hai đều coi tranh luận là phương tiện dạy học?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Giáo dục có trách nhiệm tạo ra công dân tốt?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học giáo dục**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Mục đích giáo dục** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Kỷ luật** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phát triển** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Công dân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Học tập** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Socrates**\n- **Jean-Jacques Rousseau**\n- **John Dewey**\n- **Paulo Freire**\n- **Nel Noddings**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Rousseau — Emile*\n- *Dewey — Democracy and Education*\n- *Freire — Pedagogy of the Oppressed*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Mục đích giáo dục, Tự do, Kỷ luật và Phát triển, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Dân chủ, Đức hạnh luận và Triết học nhân học.\n\n## Điều cần ghi nhớ\n\n- **Triết học giáo dục** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Mục đích giáo dục, Tự do và Kỷ luật, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Dân chủ, Đức hạnh luận và Triết học nhân học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Dân chủ\n- Đức hạnh luận\n- Triết học nhân học\n"
+    },
+    {
+      "id": "triet-hoc-luat",
+      "name": "Triết học luật",
+      "en": "Philosophy of Law",
+      "summary": "Nghiên cứu bản chất của luật, quan hệ giữa luật và đạo đức, cùng các lý thuyết về công lý và thẩm quyền pháp lý.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Luật bất công có còn là luật?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Luật nên dựa trên đạo đức hay trên thủ tục hợp pháp?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Quyền tự do cá nhân và an ninh cộng đồng cân bằng thế nào?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Theo Hart trong 'The Concept of Law', quy phạm pháp lý khác quy tắc đạo đức và tập quyền ở điểm nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Cicero đưa khái niệm 'luật thiên nhiên' vào 'De Re Publica' như thế nào, và khái niệm này còn giá trị gì trong luật quốc tế hiện đại?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Dworkin phản bác điểm nào của chủ nghĩa thực chứng pháp lý mà Hart bảo vệ khi đưa ra khái niệm 'nguyên tắc chính trị' trong 'Law's Empire'?"
+        }
+      ],
+      "concepts": [
+        "Luật tự nhiên",
+        "Thực chứng luận pháp lý",
+        "Quy phạm",
+        "Chủ quyền",
+        "Công lý",
+        "Trách nhiệm"
+      ],
+      "thinkers": [
+        "Cicero",
+        "Thomas Aquinas",
+        "John Austin",
+        "H.L.A. Hart",
+        "Ronald Dworkin"
+      ],
+      "texts": [
+        "Aquinas — Summa Theologiae",
+        "Hart — The Concept of Law",
+        "Dworkin — Law's Empire"
+      ],
+      "related": [
+        "cong-ly",
+        "nhan-quyen",
+        "triet-hoc-chinh-tri"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất của luật, quan hệ giữa luật và đạo đức, cùng các lý thuyết về công lý và thẩm quyền pháp lý.\n\n**Triết học luật** (*Philosophy of Law*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Luật tự nhiên, Thực chứng luận pháp lý, Quy phạm, Chủ quyền, Công lý và Trách nhiệm.\n**Triết gia/tác giả tiêu biểu:** Cicero, Thomas Aquinas, John Austin, H.L.A. Hart và Ronald Dworkin.\n**Tác phẩm/nguồn gợi ý:** Aquinas — Summa Theologiae, Hart — The Concept of Law và Dworkin — Law's Empire.\n**Chủ đề liên quan:** Công lý, Quyền con người và Triết học chính trị.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học luật** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Luật bất công có còn là luật?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Theo Hart trong 'The Concept of Law', quy phạm pháp lý khác quy tắc đạo đức và tập quyền ở điểm nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Cicero đưa khái niệm 'luật thiên nhiên' vào 'De Re Publica' như thế nào, và khái niệm này còn giá trị gì trong luật quốc tế hiện đại?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Luật nên dựa trên đạo đức hay trên thủ tục hợp pháp?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Luật bất công có còn là luật?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Dworkin phản bác điểm nào của chủ nghĩa thực chứng pháp lý mà Hart bảo vệ khi đưa ra khái niệm 'nguyên tắc chính trị' trong 'Law's Empire'?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Quyền tự do cá nhân và an ninh cộng đồng cân bằng thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học luật**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Luật tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thực chứng luận pháp lý** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy phạm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chủ quyền** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Công lý** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trách nhiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Cicero**\n- **Thomas Aquinas**\n- **John Austin**\n- **H.L.A. Hart**\n- **Ronald Dworkin**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aquinas — Summa Theologiae*\n- *Hart — The Concept of Law*\n- *Dworkin — Law's Empire*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Luật tự nhiên, Thực chứng luận pháp lý, Quy phạm và Chủ quyền, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Công lý, Quyền con người và Triết học chính trị.\n\n## Điều cần ghi nhớ\n\n- **Triết học luật** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Luật tự nhiên, Thực chứng luận pháp lý và Quy phạm, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Công lý, Quyền con người và Triết học chính trị, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Công lý\n- Quyền con người\n- Triết học chính trị\n"
+    },
+    {
+      "id": "triet-hoc-nhan-hoc",
+      "name": "Triết học nhân học",
+      "en": "Philosophical Anthropology",
+      "summary": "Nghiên cứu bản chất con người: điều gì làm con người khác các sinh thể khác, và con người có một bản chất cố định không.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Con người có bản chất cố định hay tự tạo ra chính mình?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Điều gì phân biệt con người với động vật và máy móc?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Nhân học triết học có thể tách khỏi khoa học xã hội?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Đầu thế kỷ 20, Scheler đặt câu hỏi 'vị trí của con người trong vũ trụ' trong 'The Human Place in the Cosmos' để phản bác cách giải thích sinh học nào?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nhân học triết học có nguy cơ đóng băng con người thành một 'bản chất' cố định: Cassirer và Plessner phản biện thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Trong đời sống số hôm nay, 'con vật sáng tạo biểu tượng' của Cassirer có giải thích được hiện tượng nhân hóa AI không?"
+        }
+      ],
+      "concepts": [
+        "Bản chất người",
+        "Tự do",
+        "Lý trí",
+        "Thân thể",
+        "Văn hóa",
+        "Tha hóa"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Immanuel Kant",
+        "Max Scheler",
+        "Helmuth Plessner",
+        "Ernst Cassirer"
+      ],
+      "texts": [
+        "Kant — Anthropology from a Pragmatic Point of View",
+        "Scheler — The Human Place in the Cosmos",
+        "Cassirer — An Essay on Man"
+      ],
+      "related": [
+        "triet-hoc-van-hoa",
+        "hien-sinh",
+        "triet-hoc-tam-tri"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất con người: điều gì làm con người khác các sinh thể khác, và con người có một bản chất cố định không.\n\n**Triết học nhân học** (*Philosophical Anthropology*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Bản chất người, Tự do, Lý trí, Thân thể, Văn hóa và Tha hóa.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Immanuel Kant, Max Scheler, Helmuth Plessner và Ernst Cassirer.\n**Tác phẩm/nguồn gợi ý:** Kant — Anthropology from a Pragmatic Point of View, Scheler — The Human Place in the Cosmos và Cassirer — An Essay on Man.\n**Chủ đề liên quan:** Triết học văn hóa, Chủ nghĩa hiện sinh và Triết học tâm trí.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học nhân học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Con người có bản chất cố định hay tự tạo ra chính mình?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Điều gì phân biệt con người với động vật và máy móc?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Đầu thế kỷ 20, Scheler đặt câu hỏi 'vị trí của con người trong vũ trụ' trong 'The Human Place in the Cosmos' để phản bác cách giải thích sinh học nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Con người có bản chất cố định hay tự tạo ra chính mình?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nhân học triết học có nguy cơ đóng băng con người thành một 'bản chất' cố định: Cassirer và Plessner phản biện thế nào?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Nhân học triết học có thể tách khỏi khoa học xã hội?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Trong đời sống số hôm nay, 'con vật sáng tạo biểu tượng' của Cassirer có giải thích được hiện tượng nhân hóa AI không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học nhân học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Bản chất người** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lý trí** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thân thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Văn hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tha hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Immanuel Kant**\n- **Max Scheler**\n- **Helmuth Plessner**\n- **Ernst Cassirer**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kant — Anthropology from a Pragmatic Point of View*\n- *Scheler — The Human Place in the Cosmos*\n- *Cassirer — An Essay on Man*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Bản chất người, Tự do, Lý trí và Thân thể, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học văn hóa, Chủ nghĩa hiện sinh và Triết học tâm trí.\n\n## Điều cần ghi nhớ\n\n- **Triết học nhân học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Bản chất người, Tự do và Lý trí, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học văn hóa, Chủ nghĩa hiện sinh và Triết học tâm trí, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học văn hóa\n- Chủ nghĩa hiện sinh\n- Triết học tâm trí\n"
+    },
+    {
+      "id": "triet-hoc-lao-dong",
+      "name": "Triết học lao động",
+      "en": "Philosophy of Work",
+      "summary": "Phân tích ý nghĩa của lao động, tha hóa, phân công, tự do và phẩm giá con người trong thế giới việc làm.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Lao động chỉ là phương tiện hay còn là nhu cầu tự biểu hiện?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tha hóa lao động có thể được khắc phục?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Tự động hóa sẽ giải phóng hay triệt tiêu ý nghĩa lao động?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Arendt phân biệt 'lao động', 'công việc' và 'hành động' trong 'The Human Condition' khác nhau thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Đoạn 'chủ–nô' (Master–Slave) trong 'Phenomenology of Spirit' của Hegel mở ra bài toán lao động nào cho thế kỷ 19?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "So với Hegel, Marx trong 'Economic and Philosophic Manuscripts' định nghĩa tha hóa lao động khác ở điểm nào?"
+        }
+      ],
+      "concepts": [
+        "Lao động",
+        "Tha hóa",
+        "Phân công",
+        "Phẩm giá",
+        "Tự do",
+        "Sản xuất"
+      ],
+      "thinkers": [
+        "Georg Wilhelm Friedrich Hegel",
+        "Karl Marx",
+        "Hannah Arendt",
+        "John Dewey",
+        "Guy Standing"
+      ],
+      "texts": [
+        "Hegel — Phenomenology of Spirit (Master–Slave)",
+        "Marx — Economic and Philosophic Manuscripts",
+        "Arendt — The Human Condition"
+      ],
+      "related": [
+        "chu-nghia-marx",
+        "triet-hoc-cong-nghe",
+        "y-nghia-cuoc-song"
+      ],
+      "content": "## Khái quát\n\nPhân tích ý nghĩa của lao động, tha hóa, phân công, tự do và phẩm giá con người trong thế giới việc làm.\n\n**Triết học lao động** (*Philosophy of Work*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Lao động, Tha hóa, Phân công, Phẩm giá, Tự do và Sản xuất.\n**Triết gia/tác giả tiêu biểu:** Georg Wilhelm Friedrich Hegel, Karl Marx, Hannah Arendt, John Dewey và Guy Standing.\n**Tác phẩm/nguồn gợi ý:** Hegel — Phenomenology of Spirit (Master–Slave), Marx — Economic and Philosophic Manuscripts và Arendt — The Human Condition.\n**Chủ đề liên quan:** Chủ nghĩa Marx, Triết học công nghệ và Ý nghĩa cuộc sống.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học lao động** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Lao động chỉ là phương tiện hay còn là nhu cầu tự biểu hiện?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Arendt phân biệt 'lao động', 'công việc' và 'hành động' trong 'The Human Condition' khác nhau thế nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Đoạn 'chủ–nô' (Master–Slave) trong 'Phenomenology of Spirit' của Hegel mở ra bài toán lao động nào cho thế kỷ 19?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Lao động chỉ là phương tiện hay còn là nhu cầu tự biểu hiện?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tha hóa lao động có thể được khắc phục?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- So với Hegel, Marx trong 'Economic and Philosophic Manuscripts' định nghĩa tha hóa lao động khác ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Tự động hóa sẽ giải phóng hay triệt tiêu ý nghĩa lao động?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học lao động**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Lao động** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tha hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phân công** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phẩm giá** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Sản xuất** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Georg Wilhelm Friedrich Hegel**\n- **Karl Marx**\n- **Hannah Arendt**\n- **John Dewey**\n- **Guy Standing**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Hegel — Phenomenology of Spirit (Master–Slave)*\n- *Marx — Economic and Philosophic Manuscripts*\n- *Arendt — The Human Condition*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Lao động, Tha hóa, Phân công và Phẩm giá, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa Marx, Triết học công nghệ và Ý nghĩa cuộc sống.\n\n## Điều cần ghi nhớ\n\n- **Triết học lao động** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Lao động, Tha hóa và Phân công, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa Marx, Triết học công nghệ và Ý nghĩa cuộc sống, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa Marx\n- Triết học công nghệ\n- Ý nghĩa cuộc sống\n"
+    },
+    {
+      "id": "triet-hoc-hanh-phuc",
+      "name": "Triết học hạnh phúc",
+      "en": "Philosophy of Happiness",
+      "summary": "Các quan niệm về hạnh phúc từ eudaimonia của Aristotle đến hạnh phúc như cảm xúc, sự hài lòng và ý nghĩa.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Hạnh phúc là cảm giác hay là cách sống?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Hạnh phúc có thể đo lường và thiết kế chính sách?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Đau khổ có cần thiết cho một đời sống có ý nghĩa?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khái niệm 'eudaimonia' của Aristotle trong 'Nicomachean Ethics' khác gì với cách Mill xem hạnh phúc trong 'Utilitarianism'?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Mill và Frankl đặt mối quan hệ giữa hạnh phúc và ý nghĩa khác nhau ra sao: hạnh phúc là mục tiêu tối đa hay là hệ quả của ý nghĩa?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khái niệm 'khoái lạc' của Epicurus khác 'khoái lạc' của Mill trong chủ nghĩa lợi ích như thế nào khi cả hai đều theo đuổi thỏa mãn?"
+        }
+      ],
+      "concepts": [
+        "Eudaimonia",
+        "Khoái lạc",
+        "Hài lòng",
+        "Ý nghĩa",
+        "Đức hạnh",
+        "Cân bằng"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Epicurus",
+        "John Stuart Mill",
+        "Viktor Frankl",
+        "Sonja Lyubomirsky"
+      ],
+      "texts": [
+        "Aristotle — Nicomachean Ethics",
+        "Mill — Utilitarianism",
+        "Frankl — Man's Search for Meaning"
+      ],
+      "related": [
+        "duc-hanh-luan",
+        "y-nghia-cuoc-song",
+        "chu-nghia-khoai-lac"
+      ],
+      "content": "## Khái quát\n\nCác quan niệm về hạnh phúc từ eudaimonia của Aristotle đến hạnh phúc như cảm xúc, sự hài lòng và ý nghĩa.\n\n**Triết học hạnh phúc** (*Philosophy of Happiness*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Eudaimonia, Khoái lạc, Hài lòng, Ý nghĩa, Đức hạnh và Cân bằng.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Epicurus, John Stuart Mill, Viktor Frankl và Sonja Lyubomirsky.\n**Tác phẩm/nguồn gợi ý:** Aristotle — Nicomachean Ethics, Mill — Utilitarianism và Frankl — Man's Search for Meaning.\n**Chủ đề liên quan:** Đức hạnh luận, Ý nghĩa cuộc sống và Chủ nghĩa khoái lạc.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học hạnh phúc** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Hạnh phúc là cảm giác hay là cách sống?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Hạnh phúc là cảm giác hay là cách sống?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khái niệm 'eudaimonia' của Aristotle trong 'Nicomachean Ethics' khác gì với cách Mill xem hạnh phúc trong 'Utilitarianism'?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Mill và Frankl đặt mối quan hệ giữa hạnh phúc và ý nghĩa khác nhau ra sao: hạnh phúc là mục tiêu tối đa hay là hệ quả của ý nghĩa?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Đau khổ có cần thiết cho một đời sống có ý nghĩa?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khái niệm 'khoái lạc' của Epicurus khác 'khoái lạc' của Mill trong chủ nghĩa lợi ích như thế nào khi cả hai đều theo đuổi thỏa mãn?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Hạnh phúc có thể đo lường và thiết kế chính sách?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học hạnh phúc**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Eudaimonia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khoái lạc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hài lòng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý nghĩa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đức hạnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cân bằng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Epicurus**\n- **John Stuart Mill**\n- **Viktor Frankl**\n- **Sonja Lyubomirsky**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aristotle — Nicomachean Ethics*\n- *Mill — Utilitarianism*\n- *Frankl — Man's Search for Meaning*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Eudaimonia, Khoái lạc, Hài lòng và Ý nghĩa, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đức hạnh luận, Ý nghĩa cuộc sống và Chủ nghĩa khoái lạc.\n\n## Điều cần ghi nhớ\n\n- **Triết học hạnh phúc** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Eudaimonia, Khoái lạc và Hài lòng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đức hạnh luận, Ý nghĩa cuộc sống và Chủ nghĩa khoái lạc, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đức hạnh luận\n- Ý nghĩa cuộc sống\n- Chủ nghĩa khoái lạc\n"
+    },
+    {
+      "id": "triet-hoc-ve-cai-chet",
+      "name": "Triết học về cái chết",
+      "en": "Philosophy of Death",
+      "summary": "Suy tư về ý nghĩa của cái chết, nỗi sợ chết, sự bất tử và cách ý thức về hữu hạn định hình đời sống.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Cái chết có phải là điều xấu cho người đã chết?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Sự bất tử có thực sự đáng mong muốn?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Ý thức về cái chết làm đời sống có ý nghĩa hơn hay vô nghĩa?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Heidegger đặt vấn đề 'sự-hữu-tử' trong 'Being and Time' (1927) để cải cách nào về cái chết so với đạo đức tôn giáo?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Epicurus trong 'Letter to Menoeceus' giải thích nỗi sợ chết khác với Seneca trong 'On the Shortness of Life' ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Kagan xử lý nỗi sợ chết trong 'Death' như thế nào, và lập luận đó liên quan gì đến tranh luận về trợ lý tử?"
+        }
+      ],
+      "concepts": [
+        "Hữu hạn",
+        "Bất tử",
+        "Nỗi sợ",
+        "Ý nghĩa",
+        "Cái chết",
+        "Tồn tại"
+      ],
+      "thinkers": [
+        "Epicurus",
+        "Seneca",
+        "Martin Heidegger",
+        "Thomas Nagel",
+        "Shelly Kagan"
+      ],
+      "texts": [
+        "Epicurus — Letter to Menoeceus",
+        "Seneca — On the Shortness of Life",
+        "Nagel — Death"
+      ],
+      "related": [
+        "hien-sinh",
+        "y-nghia-cuoc-song",
+        "epicurus"
+      ],
+      "content": "## Khái quát\n\nSuy tư về ý nghĩa của cái chết, nỗi sợ chết, sự bất tử và cách ý thức về hữu hạn định hình đời sống.\n\n**Triết học về cái chết** (*Philosophy of Death*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Hữu hạn, Bất tử, Nỗi sợ, Ý nghĩa, Cái chết và Tồn tại.\n**Triết gia/tác giả tiêu biểu:** Epicurus, Seneca, Martin Heidegger, Thomas Nagel và Shelly Kagan.\n**Tác phẩm/nguồn gợi ý:** Epicurus — Letter to Menoeceus, Seneca — On the Shortness of Life và Nagel — Death.\n**Chủ đề liên quan:** Chủ nghĩa hiện sinh, Ý nghĩa cuộc sống và Chủ nghĩa Epicurus.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học về cái chết** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cái chết có phải là điều xấu cho người đã chết?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Cái chết có phải là điều xấu cho người đã chết?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Heidegger đặt vấn đề 'sự-hữu-tử' trong 'Being and Time' (1927) để cải cách nào về cái chết so với đạo đức tôn giáo?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Ý thức về cái chết làm đời sống có ý nghĩa hơn hay vô nghĩa?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Sự bất tử có thực sự đáng mong muốn?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Epicurus trong 'Letter to Menoeceus' giải thích nỗi sợ chết khác với Seneca trong 'On the Shortness of Life' ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Kagan xử lý nỗi sợ chết trong 'Death' như thế nào, và lập luận đó liên quan gì đến tranh luận về trợ lý tử?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học về cái chết**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Hữu hạn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bất tử** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nỗi sợ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý nghĩa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cái chết** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tồn tại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Epicurus**\n- **Seneca**\n- **Martin Heidegger**\n- **Thomas Nagel**\n- **Shelly Kagan**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Epicurus — Letter to Menoeceus*\n- *Seneca — On the Shortness of Life*\n- *Nagel — Death*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Hữu hạn, Bất tử, Nỗi sợ và Ý nghĩa, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa hiện sinh, Ý nghĩa cuộc sống và Chủ nghĩa Epicurus.\n\n## Điều cần ghi nhớ\n\n- **Triết học về cái chết** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Hữu hạn, Bất tử và Nỗi sợ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa hiện sinh, Ý nghĩa cuộc sống và Chủ nghĩa Epicurus, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa hiện sinh\n- Ý nghĩa cuộc sống\n- Chủ nghĩa Epicurus\n"
+    },
+    {
+      "id": "triet-hoc-ve-tinh-yeu",
+      "name": "Triết học về tình yêu",
+      "en": "Philosophy of Love",
+      "summary": "Các lý thuyết về bản chất của tình yêu: eros, agape, philia, tình yêu lãng mạn và quan hệ giữa yêu và tự do.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tình yêu là cảm xúc, lựa chọn hay quan hệ?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Yêu một người có phải là muốn điều tốt cho họ?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tình yêu có thể vừa chiếm hữu vừa tôn trọng tự do?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Các bài phát biểu về eros trong 'Symposium' của Plato — của Pausanias, Aristophanes và Diotima — khác nhau ở mục đích của tình yêu thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Kierkegaard trong 'Works of Love' phê phán tự yêu mình của Aristotle ra sao, và vì sao ông coi tình yêu lân bang là nghĩa vụ chứ không phải lợi ích?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Từ 'tình yêu như một nghệ thuật' của Fromm và phê phán của bell hooks về 'tình yêu nam giới', các ứng dụng hẹn hò hôm nay đang lý tưởng hóa điều gì?"
+        }
+      ],
+      "concepts": [
+        "Eros",
+        "Agape",
+        "Philia",
+        "Lãng mạn",
+        "Tự do",
+        "Dấn thân"
+      ],
+      "thinkers": [
+        "Plato",
+        "Aristotle",
+        "Søren Kierkegaard",
+        "Erich Fromm",
+        "bell hooks"
+      ],
+      "texts": [
+        "Plato — Symposium",
+        "Kierkegaard — Works of Love",
+        "Fromm — The Art of Loving"
+      ],
+      "related": [
+        "hien-sinh",
+        "y-nghia-cuoc-song",
+        "dao-duc-cham-soc"
+      ],
+      "content": "## Khái quát\n\nCác lý thuyết về bản chất của tình yêu: eros, agape, philia, tình yêu lãng mạn và quan hệ giữa yêu và tự do.\n\n**Triết học về tình yêu** (*Philosophy of Love*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Eros, Agape, Philia, Lãng mạn, Tự do và Dấn thân.\n**Triết gia/tác giả tiêu biểu:** Plato, Aristotle, Søren Kierkegaard, Erich Fromm và bell hooks.\n**Tác phẩm/nguồn gợi ý:** Plato — Symposium, Kierkegaard — Works of Love và Fromm — The Art of Loving.\n**Chủ đề liên quan:** Chủ nghĩa hiện sinh, Ý nghĩa cuộc sống và Đạo đức chăm sóc.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học về tình yêu** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Tình yêu là cảm xúc, lựa chọn hay quan hệ?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Tình yêu là cảm xúc, lựa chọn hay quan hệ?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Các bài phát biểu về eros trong 'Symposium' của Plato — của Pausanias, Aristophanes và Diotima — khác nhau ở mục đích của tình yêu thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Yêu một người có phải là muốn điều tốt cho họ?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tình yêu có thể vừa chiếm hữu vừa tôn trọng tự do?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Kierkegaard trong 'Works of Love' phê phán tự yêu mình của Aristotle ra sao, và vì sao ông coi tình yêu lân bang là nghĩa vụ chứ không phải lợi ích?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Từ 'tình yêu như một nghệ thuật' của Fromm và phê phán của bell hooks về 'tình yêu nam giới', các ứng dụng hẹn hò hôm nay đang lý tưởng hóa điều gì?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học về tình yêu**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Eros** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Agape** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Philia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lãng mạn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Dấn thân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plato**\n- **Aristotle**\n- **Søren Kierkegaard**\n- **Erich Fromm**\n- **bell hooks**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plato — Symposium*\n- *Kierkegaard — Works of Love*\n- *Fromm — The Art of Loving*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Eros, Agape, Philia và Lãng mạn, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa hiện sinh, Ý nghĩa cuộc sống và Đạo đức chăm sóc.\n\n## Điều cần ghi nhớ\n\n- **Triết học về tình yêu** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Eros, Agape và Philia, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa hiện sinh, Ý nghĩa cuộc sống và Đạo đức chăm sóc, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa hiện sinh\n- Ý nghĩa cuộc sống\n- Đạo đức chăm sóc\n"
+    },
+    {
+      "id": "y-nghia-cuoc-song",
+      "name": "Ý nghĩa cuộc sống",
+      "en": "The Meaning of Life",
+      "summary": "Câu hỏi về việc đời sống có ý nghĩa nội tại, do con người tạo ra, hay hoàn toàn vô nghĩa; và điều gì làm nên một đời sống đáng sống.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Ý nghĩa cuộc sống là khám phá hay sáng tạo?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Vũ trụ vô nghĩa có làm đời sống cá nhân vô nghĩa?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Điều gì làm cho một đời sống đáng sống?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Camus viết 'The Myth of Sisyphus' (1942) trong bối cảnh nào, và biểu tượng Sisyphus mang ý nghĩa gì cho vấn đề ý nghĩa?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Nietzsche đề xuất tạo ý nghĩa bằng 'siêu nhân' khác gì với cách Frankl tìm ý nghĩa trong 'Man's Search for Meaning'?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Susan Wolf lập luận ý nghĩa cần 'gán ý nghĩa' chứ không chỉ mục đích: điều đó thay đổi gì trong cách doanh nghiệp nói về ý nghĩa nghề nghiệp?"
+        }
+      ],
+      "concepts": [
+        "Ý nghĩa",
+        "Mục đích",
+        "Hữu hạn",
+        "Tự tạo",
+        "Giá trị",
+        "Kết nối"
+      ],
+      "thinkers": [
+        "Søren Kierkegaard",
+        "Friedrich Nietzsche",
+        "Albert Camus",
+        "Viktor Frankl",
+        "Susan Wolf"
+      ],
+      "texts": [
+        "Camus — The Myth of Sisyphus",
+        "Frankl — Man's Search for Meaning",
+        "Wolf — Meaning in Life and Why It Matters"
+      ],
+      "related": [
+        "hien-sinh",
+        "triet-hoc-ve-cai-chet",
+        "triet-hoc-hanh-phuc"
+      ],
+      "content": "## Khái quát\n\nCâu hỏi về việc đời sống có ý nghĩa nội tại, do con người tạo ra, hay hoàn toàn vô nghĩa; và điều gì làm nên một đời sống đáng sống.\n\n**Ý nghĩa cuộc sống** (*The Meaning of Life*) thuộc nhánh **Lịch sử, Văn hóa & Đời sống**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học lịch sử, văn hóa, giáo dục, luật, lao động, hạnh phúc, tình yêu, cái chết và ý nghĩa cuộc sống.\n\n**Trục khái niệm:** Ý nghĩa, Mục đích, Hữu hạn, Tự tạo, Giá trị và Kết nối.\n**Triết gia/tác giả tiêu biểu:** Søren Kierkegaard, Friedrich Nietzsche, Albert Camus, Viktor Frankl và Susan Wolf.\n**Tác phẩm/nguồn gợi ý:** Camus — The Myth of Sisyphus, Frankl — Man's Search for Meaning và Wolf — Meaning in Life and Why It Matters.\n**Chủ đề liên quan:** Chủ nghĩa hiện sinh, Triết học về cái chết và Triết học hạnh phúc.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Ý nghĩa cuộc sống** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Ý nghĩa cuộc sống là khám phá hay sáng tạo?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Điều gì làm cho một đời sống đáng sống?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Camus viết 'The Myth of Sisyphus' (1942) trong bối cảnh nào, và biểu tượng Sisyphus mang ý nghĩa gì cho vấn đề ý nghĩa?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Ý nghĩa cuộc sống là khám phá hay sáng tạo?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Vũ trụ vô nghĩa có làm đời sống cá nhân vô nghĩa?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Nietzsche đề xuất tạo ý nghĩa bằng 'siêu nhân' khác gì với cách Frankl tìm ý nghĩa trong 'Man's Search for Meaning'?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Susan Wolf lập luận ý nghĩa cần 'gán ý nghĩa' chứ không chỉ mục đích: điều đó thay đổi gì trong cách doanh nghiệp nói về ý nghĩa nghề nghiệp?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Ý nghĩa cuộc sống**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ý nghĩa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mục đích** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hữu hạn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự tạo** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giá trị** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Kết nối** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Søren Kierkegaard**\n- **Friedrich Nietzsche**\n- **Albert Camus**\n- **Viktor Frankl**\n- **Susan Wolf**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Camus — The Myth of Sisyphus*\n- *Frankl — Man's Search for Meaning*\n- *Wolf — Meaning in Life and Why It Matters*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ý nghĩa, Mục đích, Hữu hạn và Tự tạo, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa hiện sinh, Triết học về cái chết và Triết học hạnh phúc.\n\n## Điều cần ghi nhớ\n\n- **Ý nghĩa cuộc sống** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ý nghĩa, Mục đích và Hữu hạn, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa hiện sinh, Triết học về cái chết và Triết học hạnh phúc, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa hiện sinh\n- Triết học về cái chết\n- Triết học hạnh phúc\n"
+    }
+  ]
+}

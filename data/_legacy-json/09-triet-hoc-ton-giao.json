@@ -1,0 +1,477 @@
+{
+  "id": "triet-hoc-ton-giao",
+  "order": 9,
+  "name": "Triết học Tôn giáo",
+  "en": "Philosophy of Religion",
+  "icon": "✧",
+  "description": "Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.",
+  "topics": [
+    {
+      "id": "triet-hoc-ton-giao",
+      "name": "Triết học tôn giáo",
+      "en": "Philosophy of Religion",
+      "summary": "Phân tích lý tính các khái niệm, lập luận và thực hành tôn giáo, không dựa vào mặc khải hay thẩm quyền giáo hội.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Niềm tin tôn giáo có thể được đánh giá bằng lý trí?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Kinh nghiệm tôn giáo có phải là bằng chứng?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Đa dạng tôn giáo có thách thức tính chân thật của mỗi đức tin?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Triết học tôn giáo đổi hướng thế nào từ thần học của Aquinas đến phong trào 'tôn giáo thực nghiệm' mà James tiếp nối?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Độc nhất luận, bao hàm luận và đa nguyên luận bất đồng nhau thế nào về việc một đức tin có thể chiếm giữ chân lý tôn giáo?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Mặc khải theo Aquinas khác 'bước nhảy' của Kierkegaard thế nào trong quan hệ với lý trí?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Theo James, tiêu chí nào để phân biệt một trải nghiệm tôn giáo chính đáng với một trạng thái tâm lý bình thường?"
+        }
+      ],
+      "concepts": [
+        "Thượng đế",
+        "Mặc khải",
+        "Kinh nghiệm tôn giáo",
+        "Đức tin",
+        "Thần học",
+        "Đa nguyên"
+      ],
+      "thinkers": [
+        "Thomas Aquinas",
+        "Immanuel Kant",
+        "Søren Kierkegaard",
+        "William James",
+        "John Hick"
+      ],
+      "texts": [
+        "Aquinas — Summa Theologiae",
+        "James — The Varieties of Religious Experience",
+        "Hick — An Interpretation of Religion"
+      ],
+      "related": [
+        "triet-hoc-ve-thuong-de",
+        "duc-tin-va-ly-tri",
+        "van-de-cai-ac"
+      ],
+      "content": "## Khái quát\n\nPhân tích lý tính các khái niệm, lập luận và thực hành tôn giáo, không dựa vào mặc khải hay thẩm quyền giáo hội.\n\n**Triết học tôn giáo** (*Philosophy of Religion*) thuộc nhánh **Triết học Tôn giáo**.\nTrong bản đồ này, nhánh đó được hiểu là: Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.\n\n**Trục khái niệm:** Thượng đế, Mặc khải, Kinh nghiệm tôn giáo, Đức tin, Thần học và Đa nguyên.\n**Triết gia/tác giả tiêu biểu:** Thomas Aquinas, Immanuel Kant, Søren Kierkegaard, William James và John Hick.\n**Tác phẩm/nguồn gợi ý:** Aquinas — Summa Theologiae, James — The Varieties of Religious Experience và Hick — An Interpretation of Religion.\n**Chủ đề liên quan:** Triết học về Thượng đế, Đức tin & Lý trí và Vấn đề cái ác.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học tôn giáo** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Niềm tin tôn giáo có thể được đánh giá bằng lý trí?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Niềm tin tôn giáo có thể được đánh giá bằng lý trí?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Triết học tôn giáo đổi hướng thế nào từ thần học của Aquinas đến phong trào 'tôn giáo thực nghiệm' mà James tiếp nối?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Đa dạng tôn giáo có thách thức tính chân thật của mỗi đức tin?\n- Độc nhất luận, bao hàm luận và đa nguyên luận bất đồng nhau thế nào về việc một đức tin có thể chiếm giữ chân lý tôn giáo?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Kinh nghiệm tôn giáo có phải là bằng chứng?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Mặc khải theo Aquinas khác 'bước nhảy' của Kierkegaard thế nào trong quan hệ với lý trí?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Theo James, tiêu chí nào để phân biệt một trải nghiệm tôn giáo chính đáng với một trạng thái tâm lý bình thường?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học tôn giáo**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Thượng đế** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mặc khải** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Kinh nghiệm tôn giáo** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đức tin** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thần học** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đa nguyên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Thomas Aquinas**\n- **Immanuel Kant**\n- **Søren Kierkegaard**\n- **William James**\n- **John Hick**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aquinas — Summa Theologiae*\n- *James — The Varieties of Religious Experience*\n- *Hick — An Interpretation of Religion*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Thượng đế, Mặc khải, Kinh nghiệm tôn giáo và Đức tin, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học về Thượng đế, Đức tin & Lý trí và Vấn đề cái ác.\n\n## Điều cần ghi nhớ\n\n- **Triết học tôn giáo** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Thượng đế, Mặc khải và Kinh nghiệm tôn giáo, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học về Thượng đế, Đức tin & Lý trí và Vấn đề cái ác, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học về Thượng đế\n- Đức tin & Lý trí\n- Vấn đề cái ác\n"
+    },
+    {
+      "id": "van-de-cai-ac",
+      "name": "Vấn đề cái ác",
+      "en": "The Problem of Evil",
+      "summary": "Lập luận rằng sự tồn tại của cái ác dường như mâu thuẫn với một Thượng đế toàn năng, toàn tri và toàn thiện.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Cái ác có thể tương thích với Thượng đế toàn thiện?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thuyết hồn luyện (soul-making) có biện minh cho đau khổ?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Cái ác tự nhiên và cái ác đạo đức khác nhau thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Lập luận của Epicurus về ba khả năng của Thượng đế khác lập trường bảo vệ tự do của Plantinga ở điểm nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Augustine đã bỏ thuyết ngụ ý tội lỗi của thời trẻ như thế nào khi viết Confessions?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Với đau khổ vô tội, biện minh của Leibniz còn đủ sức thuyết phục không, hay cần tiêu chuẩn mới của Adams?"
+        }
+      ],
+      "concepts": [
+        "Cái ác",
+        "Đau khổ",
+        "Toàn năng",
+        "Thuyết hồn luyện",
+        "Ý chí tự do",
+        "Biện thần"
+      ],
+      "thinkers": [
+        "Epicurus",
+        "Augustine",
+        "Gottfried Wilhelm Leibniz",
+        "Alvin Plantinga",
+        "Marilyn McCord Adams"
+      ],
+      "texts": [
+        "Augustine — Confessions",
+        "Leibniz — Theodicy",
+        "Plantinga — God, Freedom, and Evil"
+      ],
+      "related": [
+        "triet-hoc-ve-thuong-de",
+        "triet-hoc-ton-giao",
+        "tu-do-y-chi"
+      ],
+      "content": "## Khái quát\n\nLập luận rằng sự tồn tại của cái ác dường như mâu thuẫn với một Thượng đế toàn năng, toàn tri và toàn thiện.\n\n**Vấn đề cái ác** (*The Problem of Evil*) thuộc nhánh **Triết học Tôn giáo**.\nTrong bản đồ này, nhánh đó được hiểu là: Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.\n\n**Trục khái niệm:** Cái ác, Đau khổ, Toàn năng, Thuyết hồn luyện, Ý chí tự do và Biện thần.\n**Triết gia/tác giả tiêu biểu:** Epicurus, Augustine, Gottfried Wilhelm Leibniz, Alvin Plantinga và Marilyn McCord Adams.\n**Tác phẩm/nguồn gợi ý:** Augustine — Confessions, Leibniz — Theodicy và Plantinga — God, Freedom, and Evil.\n**Chủ đề liên quan:** Triết học về Thượng đế, Triết học tôn giáo và Tự do ý chí.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Vấn đề cái ác** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cái ác có thể tương thích với Thượng đế toàn thiện?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Cái ác có thể tương thích với Thượng đế toàn thiện?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Augustine đã bỏ thuyết ngụ ý tội lỗi của thời trẻ như thế nào khi viết Confessions?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Lập luận của Epicurus về ba khả năng của Thượng đế khác lập trường bảo vệ tự do của Plantinga ở điểm nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thuyết hồn luyện (soul-making) có biện minh cho đau khổ?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Cái ác tự nhiên và cái ác đạo đức khác nhau thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Với đau khổ vô tội, biện minh của Leibniz còn đủ sức thuyết phục không, hay cần tiêu chuẩn mới của Adams?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Vấn đề cái ác**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Cái ác** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đau khổ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Toàn năng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thuyết hồn luyện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý chí tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biện thần** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Epicurus**\n- **Augustine**\n- **Gottfried Wilhelm Leibniz**\n- **Alvin Plantinga**\n- **Marilyn McCord Adams**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Augustine — Confessions*\n- *Leibniz — Theodicy*\n- *Plantinga — God, Freedom, and Evil*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Cái ác, Đau khổ, Toàn năng và Thuyết hồn luyện, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học về Thượng đế, Triết học tôn giáo và Tự do ý chí.\n\n## Điều cần ghi nhớ\n\n- **Vấn đề cái ác** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Cái ác, Đau khổ và Toàn năng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học về Thượng đế, Triết học tôn giáo và Tự do ý chí, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học về Thượng đế\n- Triết học tôn giáo\n- Tự do ý chí\n"
+    },
+    {
+      "id": "ton-giao-va-khoa-hoc",
+      "name": "Tôn giáo & Khoa học",
+      "en": "Religion and Science",
+      "summary": "Các mô hình quan hệ giữa tôn giáo và khoa học: xung đột, độc lập, đối thoại và hội nhập.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Khoa học và tôn giáo có thể cùng đúng?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thuyết tiến hóa có loại bỏ nhu cầu về Thượng đế?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Chân lý tôn giáo và chân lý khoa học khác nhau về loại?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Bốn mô hình xung đột, độc lập, đối thoại và hội nhập của Ian Barbour khác nhau ra sao về cách xử lý điểm giao cắt?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Lời gửi của Galileo cho Bà nữ trung tâm Christina đã định hình cuộc tranh luận giữa thánh kinh và khoa học như thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Một nhà khoa học làm việc ở viện nghiên cứu sẽ thực hành lập trường 'đối thoại' khác 'hội nhập' của Barbour ra sao?"
+        }
+      ],
+      "concepts": [
+        "Xung đột",
+        "Độc lập",
+        "Đối thoại",
+        "Hội nhập",
+        "Mặc khải",
+        "Phương pháp"
+      ],
+      "thinkers": [
+        "Galileo Galilei",
+        "William Paley",
+        "Charles Darwin",
+        "Ian Barbour",
+        "John Polkinghorne"
+      ],
+      "texts": [
+        "Galileo — Letter to the Grand Duchess Christina",
+        "Barbour — Religion and Science",
+        "Polkinghorne — Science and Religion in Quest of Truth"
+      ],
+      "related": [
+        "triet-hoc-ton-giao",
+        "triet-hoc-khoa-hoc",
+        "duc-tin-va-ly-tri"
+      ],
+      "content": "## Khái quát\n\nCác mô hình quan hệ giữa tôn giáo và khoa học: xung đột, độc lập, đối thoại và hội nhập.\n\n**Tôn giáo & Khoa học** (*Religion and Science*) thuộc nhánh **Triết học Tôn giáo**.\nTrong bản đồ này, nhánh đó được hiểu là: Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.\n\n**Trục khái niệm:** Xung đột, Độc lập, Đối thoại, Hội nhập, Mặc khải và Phương pháp.\n**Triết gia/tác giả tiêu biểu:** Galileo Galilei, William Paley, Charles Darwin, Ian Barbour và John Polkinghorne.\n**Tác phẩm/nguồn gợi ý:** Galileo — Letter to the Grand Duchess Christina, Barbour — Religion and Science và Polkinghorne — Science and Religion in Quest of Truth.\n**Chủ đề liên quan:** Triết học tôn giáo, Triết học khoa học và Đức tin & Lý trí.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tôn giáo & Khoa học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Khoa học và tôn giáo có thể cùng đúng?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Khoa học và tôn giáo có thể cùng đúng?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Lời gửi của Galileo cho Bà nữ trung tâm Christina đã định hình cuộc tranh luận giữa thánh kinh và khoa học như thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Bốn mô hình xung đột, độc lập, đối thoại và hội nhập của Ian Barbour khác nhau ra sao về cách xử lý điểm giao cắt?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thuyết tiến hóa có loại bỏ nhu cầu về Thượng đế?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Chân lý tôn giáo và chân lý khoa học khác nhau về loại?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Một nhà khoa học làm việc ở viện nghiên cứu sẽ thực hành lập trường 'đối thoại' khác 'hội nhập' của Barbour ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tôn giáo & Khoa học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Xung đột** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Độc lập** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đối thoại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hội nhập** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mặc khải** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phương pháp** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Galileo Galilei**\n- **William Paley**\n- **Charles Darwin**\n- **Ian Barbour**\n- **John Polkinghorne**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Galileo — Letter to the Grand Duchess Christina*\n- *Barbour — Religion and Science*\n- *Polkinghorne — Science and Religion in Quest of Truth*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Xung đột, Độc lập, Đối thoại và Hội nhập, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tôn giáo, Triết học khoa học và Đức tin & Lý trí.\n\n## Điều cần ghi nhớ\n\n- **Tôn giáo & Khoa học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Xung đột, Độc lập và Đối thoại, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tôn giáo, Triết học khoa học và Đức tin & Lý trí, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tôn giáo\n- Triết học khoa học\n- Đức tin & Lý trí\n"
+    },
+    {
+      "id": "than-hoc-tu-nhien",
+      "name": "Thần học tự nhiên",
+      "en": "Natural Theology",
+      "summary": "Nỗ lực chứng minh và hiểu Thượng đế chỉ bằng lý trí và quan sát tự nhiên, không dựa vào mặc khải.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Các chứng minh sự tồn tại của Thượng đế có thuyết phục?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Trật tự của tự nhiên có chỉ ra một nhà thiết kế?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Thần học tự nhiên có còn chỗ đứng sau Darwin?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hume bác bỏ lập luận thiết kế trong Dialogues, còn Swinburne bảo vệ tính hợp lý của nó: hai hướng đối lập bất đồng ở đâu?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Chứng minh vũ trụ học của Aquinas và chứng minh đạo đức của Swinburne dùng 'lý trí tự nhiên' khác nhau thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Sinh viên y tế thấy 'thiết kế' trong cơ thể người như Paley: câu hỏi nào của Hume bắt buộc họ phải xét lại?"
+        }
+      ],
+      "concepts": [
+        "Chứng minh vũ trụ học",
+        "Chứng minh mục đích luận",
+        "Chứng minh đạo đức",
+        "Thiết kế",
+        "Lý trí tự nhiên"
+      ],
+      "thinkers": [
+        "Thomas Aquinas",
+        "William Paley",
+        "Richard Swinburne",
+        "Alvin Plantinga",
+        "David Hume"
+      ],
+      "texts": [
+        "Aquinas — Summa Theologiae",
+        "Paley — Natural Theology",
+        "Hume — Dialogues Concerning Natural Religion"
+      ],
+      "related": [
+        "triet-hoc-ve-thuong-de",
+        "triet-hoc-ton-giao",
+        "ton-giao-va-khoa-hoc"
+      ],
+      "content": "## Khái quát\n\nNỗ lực chứng minh và hiểu Thượng đế chỉ bằng lý trí và quan sát tự nhiên, không dựa vào mặc khải.\n\n**Thần học tự nhiên** (*Natural Theology*) thuộc nhánh **Triết học Tôn giáo**.\nTrong bản đồ này, nhánh đó được hiểu là: Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.\n\n**Trục khái niệm:** Chứng minh vũ trụ học, Chứng minh mục đích luận, Chứng minh đạo đức, Thiết kế và Lý trí tự nhiên.\n**Triết gia/tác giả tiêu biểu:** Thomas Aquinas, William Paley, Richard Swinburne, Alvin Plantinga và David Hume.\n**Tác phẩm/nguồn gợi ý:** Aquinas — Summa Theologiae, Paley — Natural Theology và Hume — Dialogues Concerning Natural Religion.\n**Chủ đề liên quan:** Triết học về Thượng đế, Triết học tôn giáo và Tôn giáo & Khoa học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thần học tự nhiên** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Các chứng minh sự tồn tại của Thượng đế có thuyết phục?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Trật tự của tự nhiên có chỉ ra một nhà thiết kế?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Thần học tự nhiên có còn chỗ đứng sau Darwin?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hume bác bỏ lập luận thiết kế trong Dialogues, còn Swinburne bảo vệ tính hợp lý của nó: hai hướng đối lập bất đồng ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Các chứng minh sự tồn tại của Thượng đế có thuyết phục?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Chứng minh vũ trụ học của Aquinas và chứng minh đạo đức của Swinburne dùng 'lý trí tự nhiên' khác nhau thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Sinh viên y tế thấy 'thiết kế' trong cơ thể người như Paley: câu hỏi nào của Hume bắt buộc họ phải xét lại?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thần học tự nhiên**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Chứng minh vũ trụ học** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chứng minh mục đích luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chứng minh đạo đức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thiết kế** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lý trí tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Thomas Aquinas**\n- **William Paley**\n- **Richard Swinburne**\n- **Alvin Plantinga**\n- **David Hume**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aquinas — Summa Theologiae*\n- *Paley — Natural Theology*\n- *Hume — Dialogues Concerning Natural Religion*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Chứng minh vũ trụ học, Chứng minh mục đích luận, Chứng minh đạo đức và Thiết kế, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học về Thượng đế, Triết học tôn giáo và Tôn giáo & Khoa học.\n\n## Điều cần ghi nhớ\n\n- **Thần học tự nhiên** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Chứng minh vũ trụ học, Chứng minh mục đích luận và Chứng minh đạo đức, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học về Thượng đế, Triết học tôn giáo và Tôn giáo & Khoa học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học về Thượng đế\n- Triết học tôn giáo\n- Tôn giáo & Khoa học\n"
+    },
+    {
+      "id": "than-bi-hoc",
+      "name": "Thần bí học",
+      "en": "Mysticism",
+      "summary": "Các truyền thống và lý thuyết về trải nghiệm hợp nhất trực tiếp với thực tại tối hậu, vượt khỏi khái niệm và ngôn ngữ.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Trải nghiệm thần bí có thể diễn đạt bằng ngôn ngữ?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thần bí học có mâu thuẫn với tôn giáo thể chế?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Các truyền thống thần bí khác nhau có cùng một cốt lõi?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Plotinus qua Eckhart đến Rumi, thần bí học thay đổi bối cảnh nào khi nó rời triết học Neoplatonic?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hợp nhất trí tuệ của Plotinus và 'đêm tối của linh hồn' của Thánh Teresa khác nhau thế nào về điều người ta thực sự trải nghiệm?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Người hành hương tới nơi tu hành theo truyền thống Eckhart gặp 'đêm tối của linh hồn' như Teresa nên hiểu trải nghiệm đó thế nào?"
+        }
+      ],
+      "concepts": [
+        "Hợp nhất",
+        "Trải nghiệm tối hậu",
+        "Tính bất khả ngôn",
+        "Chiêm nghiệm",
+        "Xuất thần",
+        "Nội tại"
+      ],
+      "thinkers": [
+        "Plotinus",
+        "Meister Eckhart",
+        "Rumi",
+        "Thánh Teresa thành Ávila",
+        "Shankara"
+      ],
+      "texts": [
+        "Plotinus — Enneads",
+        "Eckhart — Sermons",
+        "Rumi — Masnavi"
+      ],
+      "related": [
+        "triet-hoc-ton-giao",
+        "sufism",
+        "vedanta"
+      ],
+      "content": "## Khái quát\n\nCác truyền thống và lý thuyết về trải nghiệm hợp nhất trực tiếp với thực tại tối hậu, vượt khỏi khái niệm và ngôn ngữ.\n\n**Thần bí học** (*Mysticism*) thuộc nhánh **Triết học Tôn giáo**.\nTrong bản đồ này, nhánh đó được hiểu là: Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.\n\n**Trục khái niệm:** Hợp nhất, Trải nghiệm tối hậu, Tính bất khả ngôn, Chiêm nghiệm, Xuất thần và Nội tại.\n**Triết gia/tác giả tiêu biểu:** Plotinus, Meister Eckhart, Rumi, Thánh Teresa thành Ávila và Shankara.\n**Tác phẩm/nguồn gợi ý:** Plotinus — Enneads, Eckhart — Sermons và Rumi — Masnavi.\n**Chủ đề liên quan:** Triết học tôn giáo, Sufism và Vedanta.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thần bí học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Trải nghiệm thần bí có thể diễn đạt bằng ngôn ngữ?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Trải nghiệm thần bí có thể diễn đạt bằng ngôn ngữ?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Plotinus qua Eckhart đến Rumi, thần bí học thay đổi bối cảnh nào khi nó rời triết học Neoplatonic?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hợp nhất trí tuệ của Plotinus và 'đêm tối của linh hồn' của Thánh Teresa khác nhau thế nào về điều người ta thực sự trải nghiệm?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thần bí học có mâu thuẫn với tôn giáo thể chế?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Các truyền thống thần bí khác nhau có cùng một cốt lõi?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Người hành hương tới nơi tu hành theo truyền thống Eckhart gặp 'đêm tối của linh hồn' như Teresa nên hiểu trải nghiệm đó thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thần bí học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Hợp nhất** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trải nghiệm tối hậu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính bất khả ngôn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chiêm nghiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Xuất thần** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nội tại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plotinus**\n- **Meister Eckhart**\n- **Rumi**\n- **Thánh Teresa thành Ávila**\n- **Shankara**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plotinus — Enneads*\n- *Eckhart — Sermons*\n- *Rumi — Masnavi*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Hợp nhất, Trải nghiệm tối hậu, Tính bất khả ngôn và Chiêm nghiệm, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tôn giáo, Sufism và Vedanta.\n\n## Điều cần ghi nhớ\n\n- **Thần bí học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Hợp nhất, Trải nghiệm tối hậu và Tính bất khả ngôn, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tôn giáo, Sufism và Vedanta, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tôn giáo\n- Sufism\n- Vedanta\n"
+    },
+    {
+      "id": "duc-tin-va-su-cuu-roi",
+      "name": "Đức tin & Sự cứu rỗi",
+      "en": "Faith and Salvation",
+      "summary": "Các quan niệm về cứu rỗi, ân sủng, tội lỗi và sự biến đổi đời sống trong các truyền thống tôn giáo.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Cứu rỗi là quà tặng hay thành quả của nỗ lực?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Đức tin không có việc làm có đủ?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Các tôn giáo có thể đối thoại về cứu rỗi mà không hòa tan khác biệt?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Theo Tillich, 'đức tin' khác 'niềm tin' ở chỗ nào, và điều đó quyết định thế nào về ý nghĩa của cứu rỗi?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Luther đến với khái niệm 'đức tin đơn sơ' từ đâu, và điều đó thay đổi gì trong cách đọc City of God của Augustine?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Sự 'cải hóa' mà Wesley nhấn mạnh khác 'sự tin nhận' và 'thừa đạo' của Shinran như thế nào về phương diện hành động?"
+        }
+      ],
+      "concepts": [
+        "Cứu rỗi",
+        "Ân sủng",
+        "Tội lỗi",
+        "Giải thoát",
+        "Đức tin",
+        "Cải hóa"
+      ],
+      "thinkers": [
+        "Augustine",
+        "Martin Luther",
+        "John Wesley",
+        "Shinran",
+        "Paul Tillich"
+      ],
+      "texts": [
+        "Augustine — City of God",
+        "Luther — Freedom of a Christian",
+        "Tillich — Dynamics of Faith"
+      ],
+      "related": [
+        "triet-hoc-ton-giao",
+        "duc-tin-va-ly-tri",
+        "phat-giao-triet-hoc"
+      ],
+      "content": "## Khái quát\n\nCác quan niệm về cứu rỗi, ân sủng, tội lỗi và sự biến đổi đời sống trong các truyền thống tôn giáo.\n\n**Đức tin & Sự cứu rỗi** (*Faith and Salvation*) thuộc nhánh **Triết học Tôn giáo**.\nTrong bản đồ này, nhánh đó được hiểu là: Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.\n\n**Trục khái niệm:** Cứu rỗi, Ân sủng, Tội lỗi, Giải thoát, Đức tin và Cải hóa.\n**Triết gia/tác giả tiêu biểu:** Augustine, Martin Luther, John Wesley, Shinran và Paul Tillich.\n**Tác phẩm/nguồn gợi ý:** Augustine — City of God, Luther — Freedom of a Christian và Tillich — Dynamics of Faith.\n**Chủ đề liên quan:** Triết học tôn giáo, Đức tin & Lý trí và Triết học Phật giáo.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đức tin & Sự cứu rỗi** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cứu rỗi là quà tặng hay thành quả của nỗ lực?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Theo Tillich, 'đức tin' khác 'niềm tin' ở chỗ nào, và điều đó quyết định thế nào về ý nghĩa của cứu rỗi?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Luther đến với khái niệm 'đức tin đơn sơ' từ đâu, và điều đó thay đổi gì trong cách đọc City of God của Augustine?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Cứu rỗi là quà tặng hay thành quả của nỗ lực?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Đức tin không có việc làm có đủ?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Các tôn giáo có thể đối thoại về cứu rỗi mà không hòa tan khác biệt?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Sự 'cải hóa' mà Wesley nhấn mạnh khác 'sự tin nhận' và 'thừa đạo' của Shinran như thế nào về phương diện hành động?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đức tin & Sự cứu rỗi**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Cứu rỗi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ân sủng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tội lỗi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giải thoát** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đức tin** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cải hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Augustine**\n- **Martin Luther**\n- **John Wesley**\n- **Shinran**\n- **Paul Tillich**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Augustine — City of God*\n- *Luther — Freedom of a Christian*\n- *Tillich — Dynamics of Faith*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Cứu rỗi, Ân sủng, Tội lỗi và Giải thoát, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tôn giáo, Đức tin & Lý trí và Triết học Phật giáo.\n\n## Điều cần ghi nhớ\n\n- **Đức tin & Sự cứu rỗi** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Cứu rỗi, Ân sủng và Tội lỗi, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tôn giáo, Đức tin & Lý trí và Triết học Phật giáo, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tôn giáo\n- Đức tin & Lý trí\n- Triết học Phật giáo\n"
+    },
+    {
+      "id": "ton-giao-va-dao-duc",
+      "name": "Tôn giáo & Đạo đức",
+      "en": "Religion and Morality",
+      "summary": "Tranh luận về nền tảng đạo đức của tôn giáo: thuyết thần lệnh, đạo đức tự trị và quan hệ giữa đức tin với lý trí thực hành.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Đạo đức có cần Thượng đế làm nền tảng?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thuyết thần lệnh có gặp nghịch lý Euthyphro?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Người không tôn giáo có thể có đời sống đạo đức đầy đủ?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Đạo đức tự trị của Kant, đạo đức thần lệnh và đạo đức đức hạnh của Murdoch lấy nguồn cảm hứng đạo đức từ đâu?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ luật tự nhiên của Aquinas đến đạo đức tự trị của Kant, quan niệm về nguồn gốc luật đạo đức đã chuyển dịch ra sao?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Kierkegaard phân biệt đạo đức lợi ích và đạo đức tuyệt đối thế nào, và điều đó có gì chung với ý niếm 'đức hạnh' của Murdoch?"
+        }
+      ],
+      "concepts": [
+        "Thần lệnh",
+        "Nghịch lý Euthyphro",
+        "Đạo đức tự trị",
+        "Thiện",
+        "Luật tự nhiên",
+        "Đức hạnh"
+      ],
+      "thinkers": [
+        "Plato",
+        "Thomas Aquinas",
+        "Immanuel Kant",
+        "Søren Kierkegaard",
+        "Iris Murdoch"
+      ],
+      "texts": [
+        "Plato — Euthyphro",
+        "Kant — Religion within the Bounds of Bare Reason",
+        "Murdoch — The Sovereignty of Good"
+      ],
+      "related": [
+        "dao-duc-hoc",
+        "triet-hoc-ton-giao",
+        "sieu-dao-duc-hoc"
+      ],
+      "content": "## Khái quát\n\nTranh luận về nền tảng đạo đức của tôn giáo: thuyết thần lệnh, đạo đức tự trị và quan hệ giữa đức tin với lý trí thực hành.\n\n**Tôn giáo & Đạo đức** (*Religion and Morality*) thuộc nhánh **Triết học Tôn giáo**.\nTrong bản đồ này, nhánh đó được hiểu là: Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.\n\n**Trục khái niệm:** Thần lệnh, Nghịch lý Euthyphro, Đạo đức tự trị, Thiện, Luật tự nhiên và Đức hạnh.\n**Triết gia/tác giả tiêu biểu:** Plato, Thomas Aquinas, Immanuel Kant, Søren Kierkegaard và Iris Murdoch.\n**Tác phẩm/nguồn gợi ý:** Plato — Euthyphro, Kant — Religion within the Bounds of Bare Reason và Murdoch — The Sovereignty of Good.\n**Chủ đề liên quan:** Đạo đức học, Triết học tôn giáo và Siêu đạo đức học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tôn giáo & Đạo đức** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Đạo đức có cần Thượng đế làm nền tảng?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Đạo đức có cần Thượng đế làm nền tảng?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ luật tự nhiên của Aquinas đến đạo đức tự trị của Kant, quan niệm về nguồn gốc luật đạo đức đã chuyển dịch ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Đạo đức tự trị của Kant, đạo đức thần lệnh và đạo đức đức hạnh của Murdoch lấy nguồn cảm hứng đạo đức từ đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thuyết thần lệnh có gặp nghịch lý Euthyphro?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Kierkegaard phân biệt đạo đức lợi ích và đạo đức tuyệt đối thế nào, và điều đó có gì chung với ý niếm 'đức hạnh' của Murdoch?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Người không tôn giáo có thể có đời sống đạo đức đầy đủ?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tôn giáo & Đạo đức**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Thần lệnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nghịch lý Euthyphro** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đạo đức tự trị** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thiện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Luật tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đức hạnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plato**\n- **Thomas Aquinas**\n- **Immanuel Kant**\n- **Søren Kierkegaard**\n- **Iris Murdoch**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plato — Euthyphro*\n- *Kant — Religion within the Bounds of Bare Reason*\n- *Murdoch — The Sovereignty of Good*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Thần lệnh, Nghịch lý Euthyphro, Đạo đức tự trị và Thiện, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đạo đức học, Triết học tôn giáo và Siêu đạo đức học.\n\n## Điều cần ghi nhớ\n\n- **Tôn giáo & Đạo đức** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Thần lệnh, Nghịch lý Euthyphro và Đạo đức tự trị, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đạo đức học, Triết học tôn giáo và Siêu đạo đức học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đạo đức học\n- Triết học tôn giáo\n- Siêu đạo đức học\n"
+    },
+    {
+      "id": "da-nguyen-ton-giao",
+      "name": "Đa nguyên tôn giáo",
+      "en": "Religious Pluralism",
+      "summary": "Các lập trường về việc nhiều tôn giáo cùng tồn tại: độc nhất, bao hàm, đa nguyên và đối thoại liên tôn.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Chỉ một tôn giáo có thể đúng hoàn toàn?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Đa nguyên tôn giáo có làm mất đi chiều sâu của đức tin?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Đối thoại liên tôn có thể tiến tới chân lý chung?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Hick tái định nghĩa 'mặc khải' theo nghĩa mới từ đâu, và vì sao ông cho rằng các truyền thống cổ đại đã 'mặc khải' điều tuyệt đối?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Độc nhất luận của D'Costa, bao hàm luận của Rahner và đa nguyên luận của Hick bất đồng nhau ở điểm nào về giá trị của khác biệt?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Hick xem các tôn giáo là những con đường 'xác minh cuối cùng', còn Nasr nhấn mạnh chiều sâu truyền thống: hai tiêu chuẩn chân lý đó khác gì nhau?"
+        }
+      ],
+      "concepts": [
+        "Độc nhất luận",
+        "Bao hàm luận",
+        "Đa nguyên luận",
+        "Đối thoại",
+        "Chân lý tôn giáo",
+        "Khoan dung"
+      ],
+      "thinkers": [
+        "John Hick",
+        "Karl Rahner",
+        "Gavin D'Costa",
+        "Seyyed Hossein Nasr",
+        "Paul Knitter"
+      ],
+      "texts": [
+        "Hick — An Interpretation of Religion",
+        "Rahner — Theological Investigations",
+        "Nasr — Knowledge and the Sacred"
+      ],
+      "related": [
+        "triet-hoc-ton-giao",
+        "triet-hoc-so-sanh",
+        "chu-nghia-pho-quat-dao-duc"
+      ],
+      "content": "## Khái quát\n\nCác lập trường về việc nhiều tôn giáo cùng tồn tại: độc nhất, bao hàm, đa nguyên và đối thoại liên tôn.\n\n**Đa nguyên tôn giáo** (*Religious Pluralism*) thuộc nhánh **Triết học Tôn giáo**.\nTrong bản đồ này, nhánh đó được hiểu là: Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.\n\n**Trục khái niệm:** Độc nhất luận, Bao hàm luận, Đa nguyên luận, Đối thoại, Chân lý tôn giáo và Khoan dung.\n**Triết gia/tác giả tiêu biểu:** John Hick, Karl Rahner, Gavin D'Costa, Seyyed Hossein Nasr và Paul Knitter.\n**Tác phẩm/nguồn gợi ý:** Hick — An Interpretation of Religion, Rahner — Theological Investigations và Nasr — Knowledge and the Sacred.\n**Chủ đề liên quan:** Triết học tôn giáo, Triết học so sánh và Chủ nghĩa phổ quát đạo đức.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Đa nguyên tôn giáo** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Chỉ một tôn giáo có thể đúng hoàn toàn?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Chỉ một tôn giáo có thể đúng hoàn toàn?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Hick tái định nghĩa 'mặc khải' theo nghĩa mới từ đâu, và vì sao ông cho rằng các truyền thống cổ đại đã 'mặc khải' điều tuyệt đối?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Độc nhất luận của D'Costa, bao hàm luận của Rahner và đa nguyên luận của Hick bất đồng nhau ở điểm nào về giá trị của khác biệt?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Đa nguyên tôn giáo có làm mất đi chiều sâu của đức tin?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Hick xem các tôn giáo là những con đường 'xác minh cuối cùng', còn Nasr nhấn mạnh chiều sâu truyền thống: hai tiêu chuẩn chân lý đó khác gì nhau?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Đối thoại liên tôn có thể tiến tới chân lý chung?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đa nguyên tôn giáo**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Độc nhất luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bao hàm luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đa nguyên luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đối thoại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chân lý tôn giáo** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khoan dung** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **John Hick**\n- **Karl Rahner**\n- **Gavin D'Costa**\n- **Seyyed Hossein Nasr**\n- **Paul Knitter**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Hick — An Interpretation of Religion*\n- *Rahner — Theological Investigations*\n- *Nasr — Knowledge and the Sacred*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Độc nhất luận, Bao hàm luận, Đa nguyên luận và Đối thoại, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tôn giáo, Triết học so sánh và Chủ nghĩa phổ quát đạo đức.\n\n## Điều cần ghi nhớ\n\n- **Đa nguyên tôn giáo** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Độc nhất luận, Bao hàm luận và Đa nguyên luận, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tôn giáo, Triết học so sánh và Chủ nghĩa phổ quát đạo đức, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tôn giáo\n- Triết học so sánh\n- Chủ nghĩa phổ quát đạo đức\n"
+    }
+  ]
+}

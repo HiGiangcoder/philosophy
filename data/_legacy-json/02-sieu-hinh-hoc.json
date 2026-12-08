@@ -1,0 +1,661 @@
+{
+  "id": "sieu-hinh-hoc",
+  "order": 2,
+  "name": "Siêu hình học & Tồn tại học",
+  "en": "Metaphysics & Ontology",
+  "icon": "◇",
+  "description": "Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.",
+  "topics": [
+    {
+      "id": "sieu-hinh-hoc",
+      "name": "Siêu hình học",
+      "en": "Metaphysics",
+      "summary": "Lĩnh vực nghiên cứu những nguyên lý nền tảng nhất của thực tại: tồn tại, bản thể, nhân quả, đồng nhất, thời gian và tính tất yếu.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Siêu hình học có thể là khoa học không, hay chỉ là suy đoán?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Các câu hỏi siêu hình có câu trả lời đúng sai hay chỉ là cách nói khác nhau?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khoa học hiện đại có làm siêu hình học trở nên lỗi thời?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao tác phẩm Metaphysics của Aristotle xuất hiện sau Physics, và điều đó cho thấy gì về lịch sử hình thành của siêu hình học?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Kant chủ trương chỉ có hiện tượng luận, còn Whitehead dựng vũ trụ từ các sự kiện cơ bản — hai lập trường này xung đột ở đâu?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Phân tích một vụ bê bố đời thường bằng khung bản thể – thuộc tính – nhân quả mà không rơi vào suy đoán hỗn loạn thế nào?"
+        }
+      ],
+      "concepts": [
+        "Tồn tại",
+        "Bản thể",
+        "Thuộc tính",
+        "Nhân quả",
+        "Tất yếu",
+        "Đồng nhất"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Immanuel Kant",
+        "Martin Heidegger",
+        "Alfred North Whitehead",
+        "E.J. Lowe"
+      ],
+      "texts": [
+        "Aristotle — Metaphysics",
+        "Kant — Critique of Pure Reason",
+        "Heidegger — Being and Time"
+      ],
+      "related": [
+        "ton-tai-hoc",
+        "nhan-qua",
+        "thoi-gian-khong-gian",
+        "nhan-thuc-luan"
+      ],
+      "content": "## Khái quát\n\nLĩnh vực nghiên cứu những nguyên lý nền tảng nhất của thực tại: tồn tại, bản thể, nhân quả, đồng nhất, thời gian và tính tất yếu.\n\n**Siêu hình học** (*Metaphysics*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Tồn tại, Bản thể, Thuộc tính, Nhân quả, Tất yếu và Đồng nhất.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Immanuel Kant, Martin Heidegger, Alfred North Whitehead và E.J. Lowe.\n**Tác phẩm/nguồn gợi ý:** Aristotle — Metaphysics, Kant — Critique of Pure Reason và Heidegger — Being and Time.\n**Chủ đề liên quan:** Tồn tại học, Nhân quả, Thời gian & Không gian và Nhận thức luận.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Siêu hình học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Siêu hình học có thể là khoa học không, hay chỉ là suy đoán?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Các câu hỏi siêu hình có câu trả lời đúng sai hay chỉ là cách nói khác nhau?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao tác phẩm Metaphysics của Aristotle xuất hiện sau Physics, và điều đó cho thấy gì về lịch sử hình thành của siêu hình học?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Kant chủ trương chỉ có hiện tượng luận, còn Whitehead dựng vũ trụ từ các sự kiện cơ bản — hai lập trường này xung đột ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Siêu hình học có thể là khoa học không, hay chỉ là suy đoán?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khoa học hiện đại có làm siêu hình học trở nên lỗi thời?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Phân tích một vụ bê bố đời thường bằng khung bản thể – thuộc tính – nhân quả mà không rơi vào suy đoán hỗn loạn thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Siêu hình học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tồn tại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bản thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thuộc tính** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân quả** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tất yếu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đồng nhất** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Immanuel Kant**\n- **Martin Heidegger**\n- **Alfred North Whitehead**\n- **E.J. Lowe**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aristotle — Metaphysics*\n- *Kant — Critique of Pure Reason*\n- *Heidegger — Being and Time*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tồn tại, Bản thể, Thuộc tính và Nhân quả, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Tồn tại học, Nhân quả, Thời gian & Không gian và Nhận thức luận.\n\n## Điều cần ghi nhớ\n\n- **Siêu hình học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tồn tại, Bản thể và Thuộc tính, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Tồn tại học, Nhân quả và Thời gian & Không gian, ..., nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Tồn tại học\n- Nhân quả\n- Thời gian & Không gian\n- Nhận thức luận\n"
+    },
+    {
+      "id": "ton-tai-hoc",
+      "name": "Tồn tại học",
+      "en": "Ontology",
+      "summary": "Nghiên cứu các phạm trù và cấu trúc của cái tồn tại: cái gì có thật, theo nghĩa nào, và chúng quan hệ với nhau ra sao.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Những thực thể trừu tượng như số hay mệnh đề có tồn tại không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tiêu chí để nói một thứ 'tồn tại' là gì?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Tồn tại học mô tả hay quy định cách ta chia thế giới?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Quine bảo vệ chủ nghĩa duy nhất và phủ nhận tồn tại trừu tượng, còn Ingarden khẳng định tính quy giản của lý niệm — hai hướng này xung đột ra sao?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao Aristotle tách Categories thành một tác phẩm riêng, và việc phân loại phạm trù trong đó đặt nền móng cho câu hỏi 'điều gì tồn tại' ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Tiền bạc, thương hiệu và quyền sở hữu có phải thực thể theo nghĩa của Quine, hay phải quy về vật chất và ý thức?"
+        }
+      ],
+      "concepts": [
+        "Phạm trù",
+        "Thực thể",
+        "Tồn tại trừu tượng",
+        "Tính quy giản",
+        "Đa nguyên bản thể"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Willard Van Orman Quine",
+        "Peter Strawson",
+        "Roman Ingarden",
+        "Rein Raud"
+      ],
+      "texts": [
+        "Quine — On What There Is",
+        "Aristotle — Categories",
+        "Strawson — Individuals"
+      ],
+      "related": [
+        "sieu-hinh-hoc",
+        "ban-the-luan",
+        "triet-hoc-toan-hoc"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu các phạm trù và cấu trúc của cái tồn tại: cái gì có thật, theo nghĩa nào, và chúng quan hệ với nhau ra sao.\n\n**Tồn tại học** (*Ontology*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Phạm trù, Thực thể, Tồn tại trừu tượng, Tính quy giản và Đa nguyên bản thể.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Willard Van Orman Quine, Peter Strawson, Roman Ingarden và Rein Raud.\n**Tác phẩm/nguồn gợi ý:** Quine — On What There Is, Aristotle — Categories và Strawson — Individuals.\n**Chủ đề liên quan:** Siêu hình học, Bản thể luận và Triết học toán học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tồn tại học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Những thực thể trừu tượng như số hay mệnh đề có tồn tại không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Những thực thể trừu tượng như số hay mệnh đề có tồn tại không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao Aristotle tách Categories thành một tác phẩm riêng, và việc phân loại phạm trù trong đó đặt nền móng cho câu hỏi 'điều gì tồn tại' ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Quine bảo vệ chủ nghĩa duy nhất và phủ nhận tồn tại trừu tượng, còn Ingarden khẳng định tính quy giản của lý niệm — hai hướng này xung đột ra sao?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tiêu chí để nói một thứ 'tồn tại' là gì?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Tồn tại học mô tả hay quy định cách ta chia thế giới?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Tiền bạc, thương hiệu và quyền sở hữu có phải thực thể theo nghĩa của Quine, hay phải quy về vật chất và ý thức?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tồn tại học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Phạm trù** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thực thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tồn tại trừu tượng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính quy giản** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đa nguyên bản thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Willard Van Orman Quine**\n- **Peter Strawson**\n- **Roman Ingarden**\n- **Rein Raud**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Quine — On What There Is*\n- *Aristotle — Categories*\n- *Strawson — Individuals*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Phạm trù, Thực thể, Tồn tại trừu tượng và Tính quy giản, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Siêu hình học, Bản thể luận và Triết học toán học.\n\n## Điều cần ghi nhớ\n\n- **Tồn tại học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Phạm trù, Thực thể và Tồn tại trừu tượng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Siêu hình học, Bản thể luận và Triết học toán học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Siêu hình học\n- Bản thể luận\n- Triết học toán học\n"
+    },
+    {
+      "id": "vu-tru-hoc-triet-hoc",
+      "name": "Vũ trụ học triết học",
+      "en": "Philosophical Cosmology",
+      "summary": "Suy tư về nguồn gốc, cấu trúc và vận mệnh của vũ trụ, cùng vị trí của con người trong đó.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Vũ trụ có khởi đầu tuyệt đối không, và điều đó có ý nghĩa triết học gì?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Vũ trụ có mục đích hay chỉ là kết quả của các quy luật?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nguyên lý vũ trụ học nhân sinh (anthropic principle) có sức thuyết phục không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ trật tự dĩ thường của Plato trong Timaeus đến vũ trụ học giả tưởng của Kant, khung vũ trụ học đã dịch chuyển thế nào qua các thế kỷ?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Phản chứng đối lập của Kant trong Critique of Pure Reason — vũ trụ có khởi đầu hay vô đầu — liên hệ gì với ý tưởng 'nguyên nhân đầu tiên' của Plato?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Vũ trụ vô hạn không có trung tâm của Giordano Bruno buộc ta phải nói lại thế nào về vị trí của con người trong vũ trụ?"
+        }
+      ],
+      "concepts": [
+        "Vũ trụ",
+        "Nguyên nhân đầu tiên",
+        "Mục đích luận",
+        "Vô hạn",
+        "Nguyên lý nhân sinh"
+      ],
+      "thinkers": [
+        "Plato",
+        "Aristotle",
+        "Giordano Bruno",
+        "Immanuel Kant",
+        "Whitehead"
+      ],
+      "texts": [
+        "Plato — Timaeus",
+        "Kant — Universal Natural History and Theory of the Heavens",
+        "Whitehead — Process and Reality"
+      ],
+      "related": [
+        "sieu-hinh-hoc",
+        "triet-hoc-ton-giao",
+        "triet-hoc-vat-ly"
+      ],
+      "content": "## Khái quát\n\nSuy tư về nguồn gốc, cấu trúc và vận mệnh của vũ trụ, cùng vị trí của con người trong đó.\n\n**Vũ trụ học triết học** (*Philosophical Cosmology*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Vũ trụ, Nguyên nhân đầu tiên, Mục đích luận, Vô hạn và Nguyên lý nhân sinh.\n**Triết gia/tác giả tiêu biểu:** Plato, Aristotle, Giordano Bruno, Immanuel Kant và Whitehead.\n**Tác phẩm/nguồn gợi ý:** Plato — Timaeus, Kant — Universal Natural History and Theory of the Heavens và Whitehead — Process and Reality.\n**Chủ đề liên quan:** Siêu hình học, Triết học tôn giáo và Triết học vật lý.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Vũ trụ học triết học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Vũ trụ có khởi đầu tuyệt đối không, và điều đó có ý nghĩa triết học gì?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Vũ trụ có khởi đầu tuyệt đối không, và điều đó có ý nghĩa triết học gì?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ trật tự dĩ thường của Plato trong Timaeus đến vũ trụ học giả tưởng của Kant, khung vũ trụ học đã dịch chuyển thế nào qua các thế kỷ?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Vũ trụ có mục đích hay chỉ là kết quả của các quy luật?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nguyên lý vũ trụ học nhân sinh (anthropic principle) có sức thuyết phục không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Phản chứng đối lập của Kant trong Critique of Pure Reason — vũ trụ có khởi đầu hay vô đầu — liên hệ gì với ý tưởng 'nguyên nhân đầu tiên' của Plato?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Vũ trụ vô hạn không có trung tâm của Giordano Bruno buộc ta phải nói lại thế nào về vị trí của con người trong vũ trụ?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Vũ trụ học triết học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Vũ trụ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nguyên nhân đầu tiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mục đích luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vô hạn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nguyên lý nhân sinh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plato**\n- **Aristotle**\n- **Giordano Bruno**\n- **Immanuel Kant**\n- **Whitehead**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plato — Timaeus*\n- *Kant — Universal Natural History and Theory of the Heavens*\n- *Whitehead — Process and Reality*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Vũ trụ, Nguyên nhân đầu tiên, Mục đích luận và Vô hạn, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Siêu hình học, Triết học tôn giáo và Triết học vật lý.\n\n## Điều cần ghi nhớ\n\n- **Vũ trụ học triết học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Vũ trụ, Nguyên nhân đầu tiên và Mục đích luận, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Siêu hình học, Triết học tôn giáo và Triết học vật lý, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Siêu hình học\n- Triết học tôn giáo\n- Triết học vật lý\n"
+    },
+    {
+      "id": "triet-hoc-ve-thuong-de",
+      "name": "Triết học về Thượng đế",
+      "en": "Philosophical Theology",
+      "summary": "Phân tích lý tính các khái niệm về Thượng đế, các chứng minh sự tồn tại của Ngài và những nghịch lý của thần học.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Có thể chứng minh sự tồn tại của Thượng đế bằng lý trí không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thuộc tính toàn năng, toàn tri, toàn thiện có tương thích với nhau?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Ngôn ngữ của con người có thể nói về Thượng đế một cách đúng đắn?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Vì sao chứng minh bản thể của Anselm trong Proslogion được xem là a priori, khác với chứng minh vũ trụ học của Aquinas dựa trên chuỗi nhân quả?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Descartes tiếp nhận chứng minh bản thể của Anselm như thế nào, và bước chuyển từ đối thoại trước thần sang lập luận triết học tự sự thay đổi gì?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Lập luận 'tự do làm theo ý mình' trong God, Freedom, and Evil của Plantinga giải quyết vấn đề tương thích giữa toàn thiện và tự do đến đâu?"
+        }
+      ],
+      "concepts": [
+        "Toàn năng",
+        "Toàn tri",
+        "Toàn thiện",
+        "Chứng minh bản thể",
+        "Chứng minh vũ trụ học",
+        "Thuyết phủ định"
+      ],
+      "thinkers": [
+        "Anselm",
+        "Thomas Aquinas",
+        "René Descartes",
+        "Immanuel Kant",
+        "Alvin Plantinga"
+      ],
+      "texts": [
+        "Anselm — Proslogion",
+        "Aquinas — Summa Theologiae",
+        "Plantinga — God, Freedom, and Evil"
+      ],
+      "related": [
+        "triet-hoc-ton-giao",
+        "van-de-cai-ac",
+        "duc-tin-va-ly-tri"
+      ],
+      "content": "## Khái quát\n\nPhân tích lý tính các khái niệm về Thượng đế, các chứng minh sự tồn tại của Ngài và những nghịch lý của thần học.\n\n**Triết học về Thượng đế** (*Philosophical Theology*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Toàn năng, Toàn tri, Toàn thiện, Chứng minh bản thể, Chứng minh vũ trụ học và Thuyết phủ định.\n**Triết gia/tác giả tiêu biểu:** Anselm, Thomas Aquinas, René Descartes, Immanuel Kant và Alvin Plantinga.\n**Tác phẩm/nguồn gợi ý:** Anselm — Proslogion, Aquinas — Summa Theologiae và Plantinga — God, Freedom, and Evil.\n**Chủ đề liên quan:** Triết học tôn giáo, Vấn đề cái ác và Đức tin & Lý trí.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học về Thượng đế** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Có thể chứng minh sự tồn tại của Thượng đế bằng lý trí không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Vì sao chứng minh bản thể của Anselm trong Proslogion được xem là a priori, khác với chứng minh vũ trụ học của Aquinas dựa trên chuỗi nhân quả?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Descartes tiếp nhận chứng minh bản thể của Anselm như thế nào, và bước chuyển từ đối thoại trước thần sang lập luận triết học tự sự thay đổi gì?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Có thể chứng minh sự tồn tại của Thượng đế bằng lý trí không?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thuộc tính toàn năng, toàn tri, toàn thiện có tương thích với nhau?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Ngôn ngữ của con người có thể nói về Thượng đế một cách đúng đắn?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Lập luận 'tự do làm theo ý mình' trong God, Freedom, and Evil của Plantinga giải quyết vấn đề tương thích giữa toàn thiện và tự do đến đâu?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học về Thượng đế**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Toàn năng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Toàn tri** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Toàn thiện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chứng minh bản thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chứng minh vũ trụ học** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thuyết phủ định** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Anselm**\n- **Thomas Aquinas**\n- **René Descartes**\n- **Immanuel Kant**\n- **Alvin Plantinga**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Anselm — Proslogion*\n- *Aquinas — Summa Theologiae*\n- *Plantinga — God, Freedom, and Evil*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Toàn năng, Toàn tri, Toàn thiện và Chứng minh bản thể, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tôn giáo, Vấn đề cái ác và Đức tin & Lý trí.\n\n## Điều cần ghi nhớ\n\n- **Triết học về Thượng đế** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Toàn năng, Toàn tri và Toàn thiện, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tôn giáo, Vấn đề cái ác và Đức tin & Lý trí, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tôn giáo\n- Vấn đề cái ác\n- Đức tin & Lý trí\n"
+    },
+    {
+      "id": "nhan-qua",
+      "name": "Nhân quả",
+      "en": "Causality",
+      "summary": "Phân tích quan hệ nhân quả: cái gì làm cho một sự kiện sinh ra sự kiện khác, và ta biết điều đó bằng cách nào.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Nhân quả là quan hệ khách quan của thế giới hay là thói quen tâm lý?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Có thể suy ra nhân quả chỉ từ tương quan thống kê không?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Nhân quả có tính tất yếu hay chỉ là quy luật xác suất?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao Kant trong Critique of Pure Reason chuyển nhân quả từ quan hệ trong thế giới sang quy luật của chính trí chủ?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Định nghĩa nhân quả qua can thiệp của Judea Pearl khác gì với mô hình quy luật của Nancy Cartwright — mỗi bên giải thích hiện tượng nào tốt hơn?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Từ lý thuyết nhân quả, ta rút được tiêu chuẩn trách nhiệm đạo đức nào khi quy luật của Cartwright chỉ đúng 'ceteris paribus'?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khi can thiệp vào một biến trong sơ đồ của Pearl, ta kiểm chứng được điều gì về mũi tên nhân quả mà tương quan thuần túy không cho biết?"
+        }
+      ],
+      "concepts": [
+        "Nguyên nhân",
+        "Kết quả",
+        "Tương quan",
+        "Quy luật",
+        "Can thiệp",
+        "Nhân quả xuôi – ngược"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "David Hume",
+        "Immanuel Kant",
+        "Judea Pearl",
+        "Nancy Cartwright"
+      ],
+      "texts": [
+        "Hume — An Enquiry Concerning Human Understanding",
+        "Kant — Critique of Pure Reason",
+        "Pearl — Causality"
+      ],
+      "related": [
+        "thuyet-quyet-dinh",
+        "triet-hoc-khoa-hoc",
+        "sieu-hinh-hoc"
+      ],
+      "content": "## Khái quát\n\nPhân tích quan hệ nhân quả: cái gì làm cho một sự kiện sinh ra sự kiện khác, và ta biết điều đó bằng cách nào.\n\n**Nhân quả** (*Causality*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Nguyên nhân, Kết quả, Tương quan, Quy luật, Can thiệp và Nhân quả xuôi – ngược.\n**Triết gia/tác giả tiêu biểu:** Aristotle, David Hume, Immanuel Kant, Judea Pearl và Nancy Cartwright.\n**Tác phẩm/nguồn gợi ý:** Hume — An Enquiry Concerning Human Understanding, Kant — Critique of Pure Reason và Pearl — Causality.\n**Chủ đề liên quan:** Thuyết quyết định, Triết học khoa học và Siêu hình học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Nhân quả** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Nhân quả là quan hệ khách quan của thế giới hay là thói quen tâm lý?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Nhân quả có tính tất yếu hay chỉ là quy luật xác suất?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao Kant trong Critique of Pure Reason chuyển nhân quả từ quan hệ trong thế giới sang quy luật của chính trí chủ?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Nhân quả là quan hệ khách quan của thế giới hay là thói quen tâm lý?\n- Định nghĩa nhân quả qua can thiệp của Judea Pearl khác gì với mô hình quy luật của Nancy Cartwright — mỗi bên giải thích hiện tượng nào tốt hơn?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Từ lý thuyết nhân quả, ta rút được tiêu chuẩn trách nhiệm đạo đức nào khi quy luật của Cartwright chỉ đúng 'ceteris paribus'?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Có thể suy ra nhân quả chỉ từ tương quan thống kê không?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khi can thiệp vào một biến trong sơ đồ của Pearl, ta kiểm chứng được điều gì về mũi tên nhân quả mà tương quan thuần túy không cho biết?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Nhân quả**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Nguyên nhân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Kết quả** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tương quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy luật** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Can thiệp** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân quả xuôi – ngược** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **David Hume**\n- **Immanuel Kant**\n- **Judea Pearl**\n- **Nancy Cartwright**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Hume — An Enquiry Concerning Human Understanding*\n- *Kant — Critique of Pure Reason*\n- *Pearl — Causality*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Nguyên nhân, Kết quả, Tương quan và Quy luật, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Thuyết quyết định, Triết học khoa học và Siêu hình học.\n\n## Điều cần ghi nhớ\n\n- **Nhân quả** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Nguyên nhân, Kết quả và Tương quan, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Thuyết quyết định, Triết học khoa học và Siêu hình học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Thuyết quyết định\n- Triết học khoa học\n- Siêu hình học\n"
+    },
+    {
+      "id": "tat-yeu-ngau-nhien",
+      "name": "Tất yếu & Ngẫu nhiên",
+      "en": "Necessity and Contingency",
+      "summary": "Phân biệt cái không thể khác được với cái có thể đã khác, và ý nghĩa của sự ngẫu nhiên trong tự nhiên và lịch sử.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Có sự thật tất yếu nào về thế giới thực tại, hay mọi thứ đều ngẫu nhiên?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Ngẫu nhiên có thực hay chỉ là sự thiếu hiểu biết của ta?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Tự do của con người có cần một khoảng trống ngẫu nhiên không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Kripke trong Naming and Necessity đã lật ngược quan niệm của Leibniz về tất yếu — điều gì trong lập luận ấy đảo chiều?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Leibniz trong Theodicy nói mọi thế giới khả hữu đều tốt nhất có thể, còn Hume xem quy luật tự nhiên chỉ là thói quen — hai hướng này xung đột ở đâu?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Thế giới khả hữu của David Lewis khác gì với cách hiểu thế giới khả hữu như thuộc tính của đối tượng riêng biệt trong luận lý modal?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Lập luận của Meillassoux rằng quy luật tự nhiên không giải thích được tính quy giản của vật chất có đủ sức bác bỏ thuyết quyết định không?"
+        }
+      ],
+      "concepts": [
+        "Tất yếu",
+        "Ngẫu nhiên",
+        "Khả năng",
+        "Thế giới khả hữu",
+        "Quy luật tự nhiên"
+      ],
+      "thinkers": [
+        "Gottfried Wilhelm Leibniz",
+        "David Hume",
+        "Saul Kripke",
+        "David Lewis",
+        "Quentin Meillassoux"
+      ],
+      "texts": [
+        "Leibniz — Theodicy",
+        "Kripke — Naming and Necessity",
+        "Lewis — On the Plurality of Worlds"
+      ],
+      "related": [
+        "thuyet-quyet-dinh",
+        "tu-do-y-chi",
+        "sieu-hinh-hoc"
+      ],
+      "content": "## Khái quát\n\nPhân biệt cái không thể khác được với cái có thể đã khác, và ý nghĩa của sự ngẫu nhiên trong tự nhiên và lịch sử.\n\n**Tất yếu & Ngẫu nhiên** (*Necessity and Contingency*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Tất yếu, Ngẫu nhiên, Khả năng, Thế giới khả hữu và Quy luật tự nhiên.\n**Triết gia/tác giả tiêu biểu:** Gottfried Wilhelm Leibniz, David Hume, Saul Kripke, David Lewis và Quentin Meillassoux.\n**Tác phẩm/nguồn gợi ý:** Leibniz — Theodicy, Kripke — Naming and Necessity và Lewis — On the Plurality of Worlds.\n**Chủ đề liên quan:** Thuyết quyết định, Tự do ý chí và Siêu hình học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tất yếu & Ngẫu nhiên** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Có sự thật tất yếu nào về thế giới thực tại, hay mọi thứ đều ngẫu nhiên?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Có sự thật tất yếu nào về thế giới thực tại, hay mọi thứ đều ngẫu nhiên?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Kripke trong Naming and Necessity đã lật ngược quan niệm của Leibniz về tất yếu — điều gì trong lập luận ấy đảo chiều?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Ngẫu nhiên có thực hay chỉ là sự thiếu hiểu biết của ta?\n- Leibniz trong Theodicy nói mọi thế giới khả hữu đều tốt nhất có thể, còn Hume xem quy luật tự nhiên chỉ là thói quen — hai hướng này xung đột ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Lập luận của Meillassoux rằng quy luật tự nhiên không giải thích được tính quy giản của vật chất có đủ sức bác bỏ thuyết quyết định không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Thế giới khả hữu của David Lewis khác gì với cách hiểu thế giới khả hữu như thuộc tính của đối tượng riêng biệt trong luận lý modal?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Tự do của con người có cần một khoảng trống ngẫu nhiên không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tất yếu & Ngẫu nhiên**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tất yếu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ngẫu nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khả năng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thế giới khả hữu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy luật tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Gottfried Wilhelm Leibniz**\n- **David Hume**\n- **Saul Kripke**\n- **David Lewis**\n- **Quentin Meillassoux**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Leibniz — Theodicy*\n- *Kripke — Naming and Necessity*\n- *Lewis — On the Plurality of Worlds*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tất yếu, Ngẫu nhiên, Khả năng và Thế giới khả hữu, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Thuyết quyết định, Tự do ý chí và Siêu hình học.\n\n## Điều cần ghi nhớ\n\n- **Tất yếu & Ngẫu nhiên** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tất yếu, Ngẫu nhiên và Khả năng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Thuyết quyết định, Tự do ý chí và Siêu hình học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Thuyết quyết định\n- Tự do ý chí\n- Siêu hình học\n"
+    },
+    {
+      "id": "thoi-gian-khong-gian",
+      "name": "Thời gian & Không gian",
+      "en": "Time and Space",
+      "summary": "Các lý thuyết triết học về bản chất của thời gian và không gian: tuyệt đối hay tương đối, hiện thực hay quy ước, liên tục hay gián đoạn.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Thời gian có trôi chảy thực sự hay chỉ là ảo giác?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Không gian là thuộc tính của thế giới hay hình thức của trực quan?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Thuyết tương đối của Einstein nói gì về tranh luận Newton – Leibniz?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Bergson trong Time and Free Will đưa thời gian sống vào trung tâm trải nghiệm — bước chuyển đó khác thời gian vật lý của Newton ra sao?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "McTaggart trong The Unreality of Time cho rằng thời gian không tồn tại — lập luận ấy đụng độ với quan điểm của Kant trong Critique of Pure Reason ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Làm sao giải thích mũi tên thời gian bằng khối bốn chiều mà không làm mất tính quy ước của cảm giác 'hiện tại luôn trôi'?"
+        }
+      ],
+      "concepts": [
+        "Tuyệt đối",
+        "Tương đối",
+        "Hiện tại luận",
+        "Khối bốn chiều",
+        "Mũi tên thời gian"
+      ],
+      "thinkers": [
+        "Isaac Newton",
+        "Gottfried Wilhelm Leibniz",
+        "Immanuel Kant",
+        "Henri Bergson",
+        "J.M.E. McTaggart"
+      ],
+      "texts": [
+        "Kant — Critique of Pure Reason",
+        "Bergson — Time and Free Will",
+        "McTaggart — The Unreality of Time"
+      ],
+      "related": [
+        "sieu-hinh-hoc",
+        "triet-hoc-vat-ly",
+        "triet-hoc-lich-su"
+      ],
+      "content": "## Khái quát\n\nCác lý thuyết triết học về bản chất của thời gian và không gian: tuyệt đối hay tương đối, hiện thực hay quy ước, liên tục hay gián đoạn.\n\n**Thời gian & Không gian** (*Time and Space*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Tuyệt đối, Tương đối, Hiện tại luận, Khối bốn chiều và Mũi tên thời gian.\n**Triết gia/tác giả tiêu biểu:** Isaac Newton, Gottfried Wilhelm Leibniz, Immanuel Kant, Henri Bergson và J.M.E. McTaggart.\n**Tác phẩm/nguồn gợi ý:** Kant — Critique of Pure Reason, Bergson — Time and Free Will và McTaggart — The Unreality of Time.\n**Chủ đề liên quan:** Siêu hình học, Triết học vật lý và Triết học lịch sử.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thời gian & Không gian** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Thời gian có trôi chảy thực sự hay chỉ là ảo giác?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Thời gian có trôi chảy thực sự hay chỉ là ảo giác?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Bergson trong Time and Free Will đưa thời gian sống vào trung tâm trải nghiệm — bước chuyển đó khác thời gian vật lý của Newton ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Không gian là thuộc tính của thế giới hay hình thức của trực quan?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- McTaggart trong The Unreality of Time cho rằng thời gian không tồn tại — lập luận ấy đụng độ với quan điểm của Kant trong Critique of Pure Reason ra sao?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Thuyết tương đối của Einstein nói gì về tranh luận Newton – Leibniz?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Làm sao giải thích mũi tên thời gian bằng khối bốn chiều mà không làm mất tính quy ước của cảm giác 'hiện tại luôn trôi'?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thời gian & Không gian**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tuyệt đối** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tương đối** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hiện tại luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khối bốn chiều** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mũi tên thời gian** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Isaac Newton**\n- **Gottfried Wilhelm Leibniz**\n- **Immanuel Kant**\n- **Henri Bergson**\n- **J.M.E. McTaggart**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kant — Critique of Pure Reason*\n- *Bergson — Time and Free Will*\n- *McTaggart — The Unreality of Time*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tuyệt đối, Tương đối, Hiện tại luận và Khối bốn chiều, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Siêu hình học, Triết học vật lý và Triết học lịch sử.\n\n## Điều cần ghi nhớ\n\n- **Thời gian & Không gian** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tuyệt đối, Tương đối và Hiện tại luận, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Siêu hình học, Triết học vật lý và Triết học lịch sử, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Siêu hình học\n- Triết học vật lý\n- Triết học lịch sử\n"
+    },
+    {
+      "id": "ban-the-luan",
+      "name": "Bản thể luận",
+      "en": "Substance Theory",
+      "summary": "Tranh luận về cái gì là nền tảng tồn tại của sự vật: bản thể độc lập, chùm thuộc tính, quá trình hay quan hệ.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Sự vật có một cốt lõi bất biến đằng sau các thuộc tính không?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Thế giới nên được hiểu bằng vật hay bằng quá trình?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Bản thể có thể là quan hệ thay vì thực thể không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Phân biệt bản thể thứ nhất và bản thể thứ hai trong Categories của Aristotle thay đổi gì cho câu hỏi về cái nền tảng của sự vật?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Spinoza trong Ethics xem tự nhiên là bản thể duy nhất, còn Locke xem tinh thần là bản thể riêng biệt — khác biệt ở quan hệ tâm trí – vật chất ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Nếu áp dụng mô hình chùm thuộc tính của Hume, ta sẽ nói khác đi thế nào về một con người cụ thể khi tranh luận về trách nhiệm đạo đức của họ?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Với quan hệ luận, thuộc tính của sự vật là quan hệ với sự vật khác — điều đó giải quyết được vấn đề đồng nhất của bản thể luận không, và đánh đổi bằng gì?"
+        }
+      ],
+      "concepts": [
+        "Bản thể",
+        "Thuộc tính",
+        "Chùm thuộc tính",
+        "Quá trình",
+        "Quan hệ luận"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Baruch Spinoza",
+        "John Locke",
+        "David Hume",
+        "Alfred North Whitehead"
+      ],
+      "texts": [
+        "Aristotle — Categories",
+        "Spinoza — Ethics",
+        "Whitehead — Process and Reality"
+      ],
+      "related": [
+        "ton-tai-hoc",
+        "tro-thanh-va-ton-tai",
+        "sieu-hinh-hoc"
+      ],
+      "content": "## Khái quát\n\nTranh luận về cái gì là nền tảng tồn tại của sự vật: bản thể độc lập, chùm thuộc tính, quá trình hay quan hệ.\n\n**Bản thể luận** (*Substance Theory*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Bản thể, Thuộc tính, Chùm thuộc tính, Quá trình và Quan hệ luận.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Baruch Spinoza, John Locke, David Hume và Alfred North Whitehead.\n**Tác phẩm/nguồn gợi ý:** Aristotle — Categories, Spinoza — Ethics và Whitehead — Process and Reality.\n**Chủ đề liên quan:** Tồn tại học, Trở thành & Tồn tại và Siêu hình học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Bản thể luận** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Sự vật có một cốt lõi bất biến đằng sau các thuộc tính không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Sự vật có một cốt lõi bất biến đằng sau các thuộc tính không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Phân biệt bản thể thứ nhất và bản thể thứ hai trong Categories của Aristotle thay đổi gì cho câu hỏi về cái nền tảng của sự vật?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Thế giới nên được hiểu bằng vật hay bằng quá trình?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Bản thể có thể là quan hệ thay vì thực thể không?\n- Với quan hệ luận, thuộc tính của sự vật là quan hệ với sự vật khác — điều đó giải quyết được vấn đề đồng nhất của bản thể luận không, và đánh đổi bằng gì?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Spinoza trong Ethics xem tự nhiên là bản thể duy nhất, còn Locke xem tinh thần là bản thể riêng biệt — khác biệt ở quan hệ tâm trí – vật chất ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Nếu áp dụng mô hình chùm thuộc tính của Hume, ta sẽ nói khác đi thế nào về một con người cụ thể khi tranh luận về trách nhiệm đạo đức của họ?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Bản thể luận**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Bản thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thuộc tính** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chùm thuộc tính** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quá trình** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quan hệ luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Baruch Spinoza**\n- **John Locke**\n- **David Hume**\n- **Alfred North Whitehead**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aristotle — Categories*\n- *Spinoza — Ethics*\n- *Whitehead — Process and Reality*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Bản thể, Thuộc tính, Chùm thuộc tính và Quá trình, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Tồn tại học, Trở thành & Tồn tại và Siêu hình học.\n\n## Điều cần ghi nhớ\n\n- **Bản thể luận** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Bản thể, Thuộc tính và Chùm thuộc tính, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Tồn tại học, Trở thành & Tồn tại và Siêu hình học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Tồn tại học\n- Trở thành & Tồn tại\n- Siêu hình học\n"
+    },
+    {
+      "id": "tro-thanh-va-ton-tai",
+      "name": "Trở thành & Tồn tại",
+      "en": "Becoming and Being",
+      "summary": "Cuộc tranh luận cổ điển giữa Heraclitus và Parmenides: thực tại là biến đổi không ngừng hay là tồn tại bất động.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Biến đổi có thực hay chỉ là chuỗi trạng thái tĩnh?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nếu mọi thứ đều trôi chảy, làm sao có tri thức ổn định?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Tư tưởng quá trình có thể thay thế bản thể luận truyền thống?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Hegel và Bergson đưa trở thành vào trung tâm theo hai cách khác nhau — điều đó thay đổi gì so với cuộc tranh luận Heraclitus – Parmenides ban đầu?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Khái niệm đồng nhất trong biến đổi giải quyết điều gì mà các mảnh vỡ của Heraclitus còn bỏ ngỏ khi mọi thứ trôi chảy?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Áp dụng tư tưởng tiến trình của Whitehead, ta giải thích một con người già đi khác với cách giải thích của bản thể luận ra sao?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Heraclitus nói không ai bước hai lần vào cùng một dòng sông, còn Parmenides phủ nhận mọi thay đổi — hai hướng này dựa trên hai tiêu chuẩn nào về cái thật?"
+        }
+      ],
+      "concepts": [
+        "Vô thường",
+        "Tồn tại",
+        "Biến dịch",
+        "Quá trình",
+        "Đồng nhất trong biến đổi"
+      ],
+      "thinkers": [
+        "Heraclitus",
+        "Parmenides",
+        "Hegel",
+        "Henri Bergson",
+        "Whitehead"
+      ],
+      "texts": [
+        "Heraclitus — Fragments",
+        "Parmenides — On Nature",
+        "Bergson — Creative Evolution"
+      ],
+      "related": [
+        "ban-the-luan",
+        "bien-chung-phap",
+        "phat-giao-triet-hoc"
+      ],
+      "content": "## Khái quát\n\nCuộc tranh luận cổ điển giữa Heraclitus và Parmenides: thực tại là biến đổi không ngừng hay là tồn tại bất động.\n\n**Trở thành & Tồn tại** (*Becoming and Being*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Vô thường, Tồn tại, Biến dịch, Quá trình và Đồng nhất trong biến đổi.\n**Triết gia/tác giả tiêu biểu:** Heraclitus, Parmenides, Hegel, Henri Bergson và Whitehead.\n**Tác phẩm/nguồn gợi ý:** Heraclitus — Fragments, Parmenides — On Nature và Bergson — Creative Evolution.\n**Chủ đề liên quan:** Bản thể luận, Biện chứng pháp và Triết học Phật giáo.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Trở thành & Tồn tại** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Biến đổi có thực hay chỉ là chuỗi trạng thái tĩnh?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Khái niệm đồng nhất trong biến đổi giải quyết điều gì mà các mảnh vỡ của Heraclitus còn bỏ ngỏ khi mọi thứ trôi chảy?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Hegel và Bergson đưa trở thành vào trung tâm theo hai cách khác nhau — điều đó thay đổi gì so với cuộc tranh luận Heraclitus – Parmenides ban đầu?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Biến đổi có thực hay chỉ là chuỗi trạng thái tĩnh?\n- Heraclitus nói không ai bước hai lần vào cùng một dòng sông, còn Parmenides phủ nhận mọi thay đổi — hai hướng này dựa trên hai tiêu chuẩn nào về cái thật?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nếu mọi thứ đều trôi chảy, làm sao có tri thức ổn định?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Tư tưởng quá trình có thể thay thế bản thể luận truyền thống?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Áp dụng tư tưởng tiến trình của Whitehead, ta giải thích một con người già đi khác với cách giải thích của bản thể luận ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Trở thành & Tồn tại**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Vô thường** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tồn tại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biến dịch** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quá trình** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đồng nhất trong biến đổi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Heraclitus**\n- **Parmenides**\n- **Hegel**\n- **Henri Bergson**\n- **Whitehead**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Heraclitus — Fragments*\n- *Parmenides — On Nature*\n- *Bergson — Creative Evolution*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Vô thường, Tồn tại, Biến dịch và Quá trình, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Bản thể luận, Biện chứng pháp và Triết học Phật giáo.\n\n## Điều cần ghi nhớ\n\n- **Trở thành & Tồn tại** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Vô thường, Tồn tại và Biến dịch, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Bản thể luận, Biện chứng pháp và Triết học Phật giáo, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Bản thể luận\n- Biện chứng pháp\n- Triết học Phật giáo\n"
+    },
+    {
+      "id": "thuyet-quyet-dinh",
+      "name": "Thuyết quyết định",
+      "en": "Determinism",
+      "summary": "Quan điểm rằng mọi sự kiện đều được quy định bởi các nguyên nhân trước đó hoặc quy luật tự nhiên, cùng những hệ quả cho tự do và trách nhiệm.",
+      "questions": [
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Nếu mọi thứ đều tất yếu, con người có thể chịu trách nhiệm đạo đức không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thuyết quyết định có bị vật lý lượng tử bác bỏ?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Thuyết tương thích (compatibilism) có thuyết phục không?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Strawson cho rằng các thảo luận về tự do đều quên mất tiền đề về phản ứng của chúng ta — điều đó định nghĩa lại tự do như thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Trong The Dilemma of Determinism, James tách 'mọi việc đã được quyết định' khỏi 'không có gì có thể khác đi' — từ đó tranh luận về tự do đi đâu?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Elbow Room của Dennett và cách đặt vấn đề của James trong The Dilemma of Determinism khác nhau thế nào về nguồn gốc của sự khác biệt giữa các lựa chọn?"
+        }
+      ],
+      "concepts": [
+        "Quyết định luận",
+        "Bất định",
+        "Tương thích luận",
+        "Trách nhiệm",
+        "Quy luật tự nhiên"
+      ],
+      "thinkers": [
+        "Pierre-Simon Laplace",
+        "William James",
+        "Peter Strawson",
+        "Daniel Dennett",
+        "Robert Kane"
+      ],
+      "texts": [
+        "Laplace — A Philosophical Essay on Probabilities",
+        "James — The Dilemma of Determinism",
+        "Dennett — Elbow Room"
+      ],
+      "related": [
+        "tu-do-y-chi",
+        "nhan-qua",
+        "tat-yeu-ngau-nhien"
+      ],
+      "content": "## Khái quát\n\nQuan điểm rằng mọi sự kiện đều được quy định bởi các nguyên nhân trước đó hoặc quy luật tự nhiên, cùng những hệ quả cho tự do và trách nhiệm.\n\n**Thuyết quyết định** (*Determinism*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Quyết định luận, Bất định, Tương thích luận, Trách nhiệm và Quy luật tự nhiên.\n**Triết gia/tác giả tiêu biểu:** Pierre-Simon Laplace, William James, Peter Strawson, Daniel Dennett và Robert Kane.\n**Tác phẩm/nguồn gợi ý:** Laplace — A Philosophical Essay on Probabilities, James — The Dilemma of Determinism và Dennett — Elbow Room.\n**Chủ đề liên quan:** Tự do ý chí, Nhân quả và Tất yếu & Ngẫu nhiên.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thuyết quyết định** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Nếu mọi thứ đều tất yếu, con người có thể chịu trách nhiệm đạo đức không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Strawson cho rằng các thảo luận về tự do đều quên mất tiền đề về phản ứng của chúng ta — điều đó định nghĩa lại tự do như thế nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Trong The Dilemma of Determinism, James tách 'mọi việc đã được quyết định' khỏi 'không có gì có thể khác đi' — từ đó tranh luận về tự do đi đâu?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Thuyết tương thích (compatibilism) có thuyết phục không?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thuyết quyết định có bị vật lý lượng tử bác bỏ?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Elbow Room của Dennett và cách đặt vấn đề của James trong The Dilemma of Determinism khác nhau thế nào về nguồn gốc của sự khác biệt giữa các lựa chọn?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Nếu mọi thứ đều tất yếu, con người có thể chịu trách nhiệm đạo đức không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thuyết quyết định**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Quyết định luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bất định** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tương thích luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trách nhiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy luật tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Pierre-Simon Laplace**\n- **William James**\n- **Peter Strawson**\n- **Daniel Dennett**\n- **Robert Kane**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Laplace — A Philosophical Essay on Probabilities*\n- *James — The Dilemma of Determinism*\n- *Dennett — Elbow Room*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Quyết định luận, Bất định, Tương thích luận và Trách nhiệm, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Tự do ý chí, Nhân quả và Tất yếu & Ngẫu nhiên.\n\n## Điều cần ghi nhớ\n\n- **Thuyết quyết định** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Quyết định luận, Bất định và Tương thích luận, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Tự do ý chí, Nhân quả và Tất yếu & Ngẫu nhiên, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Tự do ý chí\n- Nhân quả\n- Tất yếu & Ngẫu nhiên\n"
+    },
+    {
+      "id": "the-gioi-quan",
+      "name": "Thế giới quan",
+      "en": "Worldview",
+      "summary": "Tổng thể những niềm tin nền tảng của một người hay một nền văn hóa về thực tại, tri thức, giá trị và ý nghĩa cuộc sống.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Thế giới quan có thể được chứng minh hay chỉ được chọn?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khoa học có thể thay thế hoàn toàn thế giới quan triết học không?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Các thế giới quan khác nhau có thể cùng đúng ở những mức độ khác nhau?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khái niệm quan niệm về thế giới trong Introduction to the Human Sciences của Dilthey mở ra hướng lịch sử nào cho nghiên cứu thế giới quan?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Bản thể luận ngầm của một thế giới quan khác gì với hệ khái niệm tường minh, và vì sao nó khó bị nhận ra từ bên trong chính thế giới quan đó?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Những phán đoán tựa vào chỗ dựa trong On Certainty của Wittgenstein nên được dùng thế nào để kiểm tra tính nhất quán của một thế giới quan?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Có tiêu chí khách quan nào để phân biệt một thế giới quan giàu tính nhất quán với một tập niềm tin chỉ gom các mảnh rời không?"
+        }
+      ],
+      "concepts": [
+        "Thế giới quan",
+        "Hệ giá trị",
+        "Bản thể luận ngầm",
+        "Tính nhất quán",
+        "Chân trời văn hóa"
+      ],
+      "thinkers": [
+        "Wilhelm Dilthey",
+        "Karl Jaspers",
+        "Ludwig Wittgenstein",
+        "Charles Taylor",
+        "Thomas Kuhn"
+      ],
+      "texts": [
+        "Dilthey — Introduction to the Human Sciences",
+        "Wittgenstein — On Certainty",
+        "Taylor — A Secular Age"
+      ],
+      "related": [
+        "triet-hoc-la-gi",
+        "triet-hoc-van-hoa",
+        "nhan-thuc-luan"
+      ],
+      "content": "## Khái quát\n\nTổng thể những niềm tin nền tảng của một người hay một nền văn hóa về thực tại, tri thức, giá trị và ý nghĩa cuộc sống.\n\n**Thế giới quan** (*Worldview*) thuộc nhánh **Siêu hình học & Tồn tại học**.\nTrong bản đồ này, nhánh đó được hiểu là: Những câu hỏi về cái thực sự tồn tại, bản chất của thực tại, nhân quả, thời gian, tất yếu và tự do.\n\n**Trục khái niệm:** Thế giới quan, Hệ giá trị, Bản thể luận ngầm, Tính nhất quán và Chân trời văn hóa.\n**Triết gia/tác giả tiêu biểu:** Wilhelm Dilthey, Karl Jaspers, Ludwig Wittgenstein, Charles Taylor và Thomas Kuhn.\n**Tác phẩm/nguồn gợi ý:** Dilthey — Introduction to the Human Sciences, Wittgenstein — On Certainty và Taylor — A Secular Age.\n**Chủ đề liên quan:** Triết học là gì?, Triết học văn hóa và Nhận thức luận.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thế giới quan** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Thế giới quan có thể được chứng minh hay chỉ được chọn?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Thế giới quan có thể được chứng minh hay chỉ được chọn?\n- Bản thể luận ngầm của một thế giới quan khác gì với hệ khái niệm tường minh, và vì sao nó khó bị nhận ra từ bên trong chính thế giới quan đó?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khái niệm quan niệm về thế giới trong Introduction to the Human Sciences của Dilthey mở ra hướng lịch sử nào cho nghiên cứu thế giới quan?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Các thế giới quan khác nhau có thể cùng đúng ở những mức độ khác nhau?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Có tiêu chí khách quan nào để phân biệt một thế giới quan giàu tính nhất quán với một tập niềm tin chỉ gom các mảnh rời không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khoa học có thể thay thế hoàn toàn thế giới quan triết học không?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Những phán đoán tựa vào chỗ dựa trong On Certainty của Wittgenstein nên được dùng thế nào để kiểm tra tính nhất quán của một thế giới quan?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thế giới quan**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Thế giới quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hệ giá trị** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bản thể luận ngầm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính nhất quán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chân trời văn hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Wilhelm Dilthey**\n- **Karl Jaspers**\n- **Ludwig Wittgenstein**\n- **Charles Taylor**\n- **Thomas Kuhn**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Dilthey — Introduction to the Human Sciences*\n- *Wittgenstein — On Certainty*\n- *Taylor — A Secular Age*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Thế giới quan, Hệ giá trị, Bản thể luận ngầm và Tính nhất quán, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học là gì?, Triết học văn hóa và Nhận thức luận.\n\n## Điều cần ghi nhớ\n\n- **Thế giới quan** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Thế giới quan, Hệ giá trị và Bản thể luận ngầm, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học là gì?, Triết học văn hóa và Nhận thức luận, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học là gì?\n- Triết học văn hóa\n- Nhận thức luận\n"
+    }
+  ]
+}

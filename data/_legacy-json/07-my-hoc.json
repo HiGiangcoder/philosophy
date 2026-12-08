@@ -1,0 +1,540 @@
+{
+  "id": "my-hoc",
+  "order": 7,
+  "name": "Mỹ học & Nghệ thuật",
+  "en": "Aesthetics & Philosophy of Art",
+  "icon": "✦",
+  "description": "Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.",
+  "topics": [
+    {
+      "id": "my-hoc",
+      "name": "Mỹ học",
+      "en": "Aesthetics",
+      "summary": "Nghiên cứu bản chất của cái đẹp, trải nghiệm thẩm mỹ, phán đoán về nghệ thuật và giá trị của nó.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Cái đẹp là thuộc tính của sự vật hay của cảm giác chủ quan?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Phán đoán thẩm mỹ có thể đúng sai không?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Nghệ thuật có cần đẹp không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Mỹ học hình thành từ các tranh luận triết học Hy Lạp về mô phỏng, hay từ tranh luận thời Phục hưng về nghệ thuật?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Kant nói về 'mục đích không mục đích', còn Hegel xem nghệ thuật là 'hiện thân của ý thần': hai lập trường đối lập ra sao?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Dewey coi nghệ thuật là trải nghiệm liên tục, khác 'Trải nghiệm thẩm mỹ' ở chỗ nào khi tác phẩm chỉ là một phần của cuộc sống?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Theo Danto, bản chất tác phẩm nghệ thuật phụ thuộc vào diễn giải chứ không vào đặc điểm thị giác: khác 'mục đích không mục đích' của Kant ra sao?"
+        }
+      ],
+      "concepts": [
+        "Cái đẹp",
+        "Thẩm mỹ",
+        "Phán đoán",
+        "Trải nghiệm",
+        "Hình thức",
+        "Biểu đạt"
+      ],
+      "thinkers": [
+        "Plato",
+        "Immanuel Kant",
+        "G.W.F. Hegel",
+        "John Dewey",
+        "Arthur Danto"
+      ],
+      "texts": [
+        "Kant — Critique of Judgment",
+        "Hegel — Lectures on Aesthetics",
+        "Danto — The Transfiguration of the Commonplace"
+      ],
+      "related": [
+        "cai-dep",
+        "thuyet-mo-phong",
+        "trai-nghiem-tham-my"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất của cái đẹp, trải nghiệm thẩm mỹ, phán đoán về nghệ thuật và giá trị của nó.\n\n**Mỹ học** (*Aesthetics*) thuộc nhánh **Mỹ học & Nghệ thuật**.\nTrong bản đồ này, nhánh đó được hiểu là: Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.\n\n**Trục khái niệm:** Cái đẹp, Thẩm mỹ, Phán đoán, Trải nghiệm, Hình thức và Biểu đạt.\n**Triết gia/tác giả tiêu biểu:** Plato, Immanuel Kant, G.W.F. Hegel, John Dewey và Arthur Danto.\n**Tác phẩm/nguồn gợi ý:** Kant — Critique of Judgment, Hegel — Lectures on Aesthetics và Danto — The Transfiguration of the Commonplace.\n**Chủ đề liên quan:** Cái đẹp, Thuyết mô phỏng và Trải nghiệm thẩm mỹ.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Mỹ học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cái đẹp là thuộc tính của sự vật hay của cảm giác chủ quan?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Cái đẹp là thuộc tính của sự vật hay của cảm giác chủ quan?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Mỹ học hình thành từ các tranh luận triết học Hy Lạp về mô phỏng, hay từ tranh luận thời Phục hưng về nghệ thuật?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Kant nói về 'mục đích không mục đích', còn Hegel xem nghệ thuật là 'hiện thân của ý thần': hai lập trường đối lập ra sao?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Phán đoán thẩm mỹ có thể đúng sai không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Dewey coi nghệ thuật là trải nghiệm liên tục, khác 'Trải nghiệm thẩm mỹ' ở chỗ nào khi tác phẩm chỉ là một phần của cuộc sống?\n- Theo Danto, bản chất tác phẩm nghệ thuật phụ thuộc vào diễn giải chứ không vào đặc điểm thị giác: khác 'mục đích không mục đích' của Kant ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Nghệ thuật có cần đẹp không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Mỹ học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Cái đẹp** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thẩm mỹ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phán đoán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trải nghiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hình thức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biểu đạt** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plato**\n- **Immanuel Kant**\n- **G.W.F. Hegel**\n- **John Dewey**\n- **Arthur Danto**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kant — Critique of Judgment*\n- *Hegel — Lectures on Aesthetics*\n- *Danto — The Transfiguration of the Commonplace*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Cái đẹp, Thẩm mỹ, Phán đoán và Trải nghiệm, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Cái đẹp, Thuyết mô phỏng và Trải nghiệm thẩm mỹ.\n\n## Điều cần ghi nhớ\n\n- **Mỹ học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Cái đẹp, Thẩm mỹ và Phán đoán, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Cái đẹp, Thuyết mô phỏng và Trải nghiệm thẩm mỹ, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Cái đẹp\n- Thuyết mô phỏng\n- Trải nghiệm thẩm mỹ\n"
+    },
+    {
+      "id": "cai-dep",
+      "name": "Cái đẹp",
+      "en": "Beauty",
+      "summary": "Các quan niệm về cái đẹp từ hài hòa, tỷ lệ cổ điển đến cái đẹp siêu việt và cái đẹp trong nghệ thuật hiện đại.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Cái đẹp có tiêu chuẩn khách quan không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Cái đẹp và cái tốt có liên hệ nội tại?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Nghệ thuật hiện đại có làm phai mờ khái niệm cái đẹp?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Pythagoras gắn cái đẹp với tỷ lệ và số, còn Plotinus đưa nó lên 'cái đẹp siêu việt': bước chuyển này thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hài hòa và tỷ lệ của Pythagoras đối lập với 'hưởng thụ vô lợi' của Kant thế nào trong việc định nghĩa cái đẹp?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Trong Symposium, Plato nâng cái đẹp thành 'mẫu' (eidos), còn trong Enneads I.6, Plotinus tìm nó trong linh hồn: khác biệt ở đâu?"
+        }
+      ],
+      "concepts": [
+        "Hài hòa",
+        "Tỷ lệ",
+        "Siêu việt",
+        "Duy mỹ",
+        "Cao cả",
+        "Hấp dẫn"
+      ],
+      "thinkers": [
+        "Pythagoras",
+        "Plato",
+        "Plotinus",
+        "Immanuel Kant",
+        "Roger Scruton"
+      ],
+      "texts": [
+        "Plato — Symposium",
+        "Plotinus — Enneads I.6",
+        "Scruton — Beauty"
+      ],
+      "related": [
+        "my-hoc",
+        "thuyet-mo-phong",
+        "thuyet-hinh-thuc"
+      ],
+      "content": "## Khái quát\n\nCác quan niệm về cái đẹp từ hài hòa, tỷ lệ cổ điển đến cái đẹp siêu việt và cái đẹp trong nghệ thuật hiện đại.\n\n**Cái đẹp** (*Beauty*) thuộc nhánh **Mỹ học & Nghệ thuật**.\nTrong bản đồ này, nhánh đó được hiểu là: Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.\n\n**Trục khái niệm:** Hài hòa, Tỷ lệ, Siêu việt, Duy mỹ, Cao cả và Hấp dẫn.\n**Triết gia/tác giả tiêu biểu:** Pythagoras, Plato, Plotinus, Immanuel Kant và Roger Scruton.\n**Tác phẩm/nguồn gợi ý:** Plato — Symposium, Plotinus — Enneads I.6 và Scruton — Beauty.\n**Chủ đề liên quan:** Mỹ học, Thuyết mô phỏng và Thuyết hình thức.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Cái đẹp** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cái đẹp có tiêu chuẩn khách quan không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Cái đẹp có tiêu chuẩn khách quan không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Pythagoras gắn cái đẹp với tỷ lệ và số, còn Plotinus đưa nó lên 'cái đẹp siêu việt': bước chuyển này thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hài hòa và tỷ lệ của Pythagoras đối lập với 'hưởng thụ vô lợi' của Kant thế nào trong việc định nghĩa cái đẹp?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Cái đẹp và cái tốt có liên hệ nội tại?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Trong Symposium, Plato nâng cái đẹp thành 'mẫu' (eidos), còn trong Enneads I.6, Plotinus tìm nó trong linh hồn: khác biệt ở đâu?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Nghệ thuật hiện đại có làm phai mờ khái niệm cái đẹp?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Cái đẹp**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Hài hòa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tỷ lệ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Siêu việt** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Duy mỹ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cao cả** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hấp dẫn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Pythagoras**\n- **Plato**\n- **Plotinus**\n- **Immanuel Kant**\n- **Roger Scruton**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plato — Symposium*\n- *Plotinus — Enneads I.6*\n- *Scruton — Beauty*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Hài hòa, Tỷ lệ, Siêu việt và Duy mỹ, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Mỹ học, Thuyết mô phỏng và Thuyết hình thức.\n\n## Điều cần ghi nhớ\n\n- **Cái đẹp** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Hài hòa, Tỷ lệ và Siêu việt, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Mỹ học, Thuyết mô phỏng và Thuyết hình thức, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Mỹ học\n- Thuyết mô phỏng\n- Thuyết hình thức\n"
+    },
+    {
+      "id": "thuyet-mo-phong",
+      "name": "Thuyết mô phỏng",
+      "en": "Mimesis",
+      "summary": "Quan niệm nghệ thuật là mô phỏng tự nhiên và hành động con người, cùng những phê phán và biến đổi của nó.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Nghệ thuật mô phỏng thực tại hay tạo ra thực tại mới?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Mô phỏng có phải là bản chất của mọi nghệ thuật?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Nghệ thuật trừu tượng có còn là mô phỏng?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ nghi ngờ trong Republic X của Plato đến catharsis trong Poetics của Aristotle, khái niệm mô phỏng đã đổi nghĩa ra sao?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Plato xem mô phỏng là 'thứ thứ ba xa sự thật', còn Aristotle bảo vệ nó bằng tính quy luật: hai lập trường xung đột ở đâu?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Halliwell tách 'giống sự vật' khỏi 'giống hành động': điều đó có đe dọa lập trường của Aristotle về mô phỏng không?"
+        }
+      ],
+      "concepts": [
+        "Mimesis",
+        "Bắt chước",
+        "Đại diện",
+        "Thực tại",
+        "Ảo ảnh",
+        "Catharsis"
+      ],
+      "thinkers": [
+        "Plato",
+        "Aristotle",
+        "Erich Auerbach",
+        "Jacques Derrida",
+        "Stephen Halliwell"
+      ],
+      "texts": [
+        "Plato — Republic X",
+        "Aristotle — Poetics",
+        "Auerbach — Mimesis"
+      ],
+      "related": [
+        "my-hoc",
+        "cai-dep",
+        "thuyet-bieu-hien"
+      ],
+      "content": "## Khái quát\n\nQuan niệm nghệ thuật là mô phỏng tự nhiên và hành động con người, cùng những phê phán và biến đổi của nó.\n\n**Thuyết mô phỏng** (*Mimesis*) thuộc nhánh **Mỹ học & Nghệ thuật**.\nTrong bản đồ này, nhánh đó được hiểu là: Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.\n\n**Trục khái niệm:** Mimesis, Bắt chước, Đại diện, Thực tại, Ảo ảnh và Catharsis.\n**Triết gia/tác giả tiêu biểu:** Plato, Aristotle, Erich Auerbach, Jacques Derrida và Stephen Halliwell.\n**Tác phẩm/nguồn gợi ý:** Plato — Republic X, Aristotle — Poetics và Auerbach — Mimesis.\n**Chủ đề liên quan:** Mỹ học, Cái đẹp và Thuyết biểu hiện.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thuyết mô phỏng** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Nghệ thuật mô phỏng thực tại hay tạo ra thực tại mới?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Nghệ thuật mô phỏng thực tại hay tạo ra thực tại mới?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ nghi ngờ trong Republic X của Plato đến catharsis trong Poetics của Aristotle, khái niệm mô phỏng đã đổi nghĩa ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Plato xem mô phỏng là 'thứ thứ ba xa sự thật', còn Aristotle bảo vệ nó bằng tính quy luật: hai lập trường xung đột ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Mô phỏng có phải là bản chất của mọi nghệ thuật?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Halliwell tách 'giống sự vật' khỏi 'giống hành động': điều đó có đe dọa lập trường của Aristotle về mô phỏng không?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Nghệ thuật trừu tượng có còn là mô phỏng?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thuyết mô phỏng**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Mimesis** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bắt chước** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đại diện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thực tại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ảo ảnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Catharsis** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plato**\n- **Aristotle**\n- **Erich Auerbach**\n- **Jacques Derrida**\n- **Stephen Halliwell**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plato — Republic X*\n- *Aristotle — Poetics*\n- *Auerbach — Mimesis*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Mimesis, Bắt chước, Đại diện và Thực tại, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Mỹ học, Cái đẹp và Thuyết biểu hiện.\n\n## Điều cần ghi nhớ\n\n- **Thuyết mô phỏng** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Mimesis, Bắt chước và Đại diện, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Mỹ học, Cái đẹp và Thuyết biểu hiện, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Mỹ học\n- Cái đẹp\n- Thuyết biểu hiện\n"
+    },
+    {
+      "id": "thuyet-bieu-hien",
+      "name": "Thuyết biểu hiện",
+      "en": "Expressivism in Art",
+      "summary": "Quan niệm nghệ thuật là sự biểu hiện cảm xúc, đời sống nội tâm và tinh thần của nghệ sĩ hay cộng đồng.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Nghệ thuật biểu hiện cảm xúc của ai?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Cảm xúc trong nghệ thuật có cần được chia sẻ để có giá trị?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Biểu hiện có khác với bộc lộ thô?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Tolstoy định nghĩa nghệ thuật là sự 'lây nhiễm' cảm xúc sang người khác: ý tưởng đó ảnh hưởng thế nào tới các lý thuyết biểu hiện sau?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Croce xem nghệ thuật là biểu hiện của trực giác, còn Collingwood là biểu hiện của cảm xúc đã sống: khác biệt ở đâu?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Theo Charles Taylor, nghệ thuật mở ra những cách cảm xúc mới cho con người: ý đó có giá trị gì cho việc dùng nghệ thuật trong giáo dục?"
+        }
+      ],
+      "concepts": [
+        "Biểu hiện",
+        "Cảm xúc",
+        "Nội tâm",
+        "Đồng cảm",
+        "Sáng tạo",
+        "Chân thực"
+      ],
+      "thinkers": [
+        "Leo Tolstoy",
+        "Benedetto Croce",
+        "R.G. Collingwood",
+        "Susanne Langer",
+        "Charles Taylor"
+      ],
+      "texts": [
+        "Tolstoy — What Is Art?",
+        "Collingwood — The Principles of Art",
+        "Langer — Feeling and Form"
+      ],
+      "related": [
+        "my-hoc",
+        "thuyet-mo-phong",
+        "trai-nghiem-tham-my"
+      ],
+      "content": "## Khái quát\n\nQuan niệm nghệ thuật là sự biểu hiện cảm xúc, đời sống nội tâm và tinh thần của nghệ sĩ hay cộng đồng.\n\n**Thuyết biểu hiện** (*Expressivism in Art*) thuộc nhánh **Mỹ học & Nghệ thuật**.\nTrong bản đồ này, nhánh đó được hiểu là: Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.\n\n**Trục khái niệm:** Biểu hiện, Cảm xúc, Nội tâm, Đồng cảm, Sáng tạo và Chân thực.\n**Triết gia/tác giả tiêu biểu:** Leo Tolstoy, Benedetto Croce, R.G. Collingwood, Susanne Langer và Charles Taylor.\n**Tác phẩm/nguồn gợi ý:** Tolstoy — What Is Art?, Collingwood — The Principles of Art và Langer — Feeling and Form.\n**Chủ đề liên quan:** Mỹ học, Thuyết mô phỏng và Trải nghiệm thẩm mỹ.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thuyết biểu hiện** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Nghệ thuật biểu hiện cảm xúc của ai?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Nghệ thuật biểu hiện cảm xúc của ai?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Tolstoy định nghĩa nghệ thuật là sự 'lây nhiễm' cảm xúc sang người khác: ý tưởng đó ảnh hưởng thế nào tới các lý thuyết biểu hiện sau?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Croce xem nghệ thuật là biểu hiện của trực giác, còn Collingwood là biểu hiện của cảm xúc đã sống: khác biệt ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Cảm xúc trong nghệ thuật có cần được chia sẻ để có giá trị?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Biểu hiện có khác với bộc lộ thô?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Theo Charles Taylor, nghệ thuật mở ra những cách cảm xúc mới cho con người: ý đó có giá trị gì cho việc dùng nghệ thuật trong giáo dục?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thuyết biểu hiện**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Biểu hiện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cảm xúc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nội tâm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đồng cảm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Sáng tạo** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chân thực** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Leo Tolstoy**\n- **Benedetto Croce**\n- **R.G. Collingwood**\n- **Susanne Langer**\n- **Charles Taylor**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Tolstoy — What Is Art?*\n- *Collingwood — The Principles of Art*\n- *Langer — Feeling and Form*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Biểu hiện, Cảm xúc, Nội tâm và Đồng cảm, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Mỹ học, Thuyết mô phỏng và Trải nghiệm thẩm mỹ.\n\n## Điều cần ghi nhớ\n\n- **Thuyết biểu hiện** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Biểu hiện, Cảm xúc và Nội tâm, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Mỹ học, Thuyết mô phỏng và Trải nghiệm thẩm mỹ, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Mỹ học\n- Thuyết mô phỏng\n- Trải nghiệm thẩm mỹ\n"
+    },
+    {
+      "id": "thuyet-hinh-thuc",
+      "name": "Thuyết hình thức",
+      "en": "Formalism",
+      "summary": "Lập trường cho rằng giá trị nghệ thuật nằm ở hình thức, cấu trúc và quan hệ thẩm mỹ của tác phẩm, không ở nội dung hay cảm xúc.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Có thể thưởng thức nghệ thuật mà không cần hiểu nội dung?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Hình thức có tách rời được ý nghĩa văn hóa?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Thuyết hình thức có đủ để giải thích nghệ thuật đương đại?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ các triển lãm của Roger Fry ở London đầu thế kỷ XX đến bài viết của Clement Greenberg ở New York, mục tiêu của thuyết hình thức đã dịch chuyển thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Bell đặt giá trị vào 'hình thức có ý nghĩa', còn Greenberg bảo vệ tính phẳng và trung thực của bức tranh: hai hướng đối lập ở đâu?"
+        }
+      ],
+      "concepts": [
+        "Hình thức",
+        "Cấu trúc",
+        "Tính tự trị",
+        "Thiết kế",
+        "Đường nét",
+        "Bố cục"
+      ],
+      "thinkers": [
+        "Clive Bell",
+        "Roger Fry",
+        "Clement Greenberg",
+        "Immanuel Kant",
+        "Nick Zangwill"
+      ],
+      "texts": [
+        "Bell — Art",
+        "Greenberg — Art and Culture",
+        "Zangwill — The Metaphysics of Beauty"
+      ],
+      "related": [
+        "my-hoc",
+        "cai-dep",
+        "nghe-thuat-va-chan-ly"
+      ],
+      "content": "## Khái quát\n\nLập trường cho rằng giá trị nghệ thuật nằm ở hình thức, cấu trúc và quan hệ thẩm mỹ của tác phẩm, không ở nội dung hay cảm xúc.\n\n**Thuyết hình thức** (*Formalism*) thuộc nhánh **Mỹ học & Nghệ thuật**.\nTrong bản đồ này, nhánh đó được hiểu là: Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.\n\n**Trục khái niệm:** Hình thức, Cấu trúc, Tính tự trị, Thiết kế, Đường nét và Bố cục.\n**Triết gia/tác giả tiêu biểu:** Clive Bell, Roger Fry, Clement Greenberg, Immanuel Kant và Nick Zangwill.\n**Tác phẩm/nguồn gợi ý:** Bell — Art, Greenberg — Art and Culture và Zangwill — The Metaphysics of Beauty.\n**Chủ đề liên quan:** Mỹ học, Cái đẹp và Nghệ thuật & Chân lý.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thuyết hình thức** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Có thể thưởng thức nghệ thuật mà không cần hiểu nội dung?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **5 câu hỏi trọng tâm**, chia theo **5 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Có thể thưởng thức nghệ thuật mà không cần hiểu nội dung?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ các triển lãm của Roger Fry ở London đầu thế kỷ XX đến bài viết của Clement Greenberg ở New York, mục tiêu của thuyết hình thức đã dịch chuyển thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Bell đặt giá trị vào 'hình thức có ý nghĩa', còn Greenberg bảo vệ tính phẳng và trung thực của bức tranh: hai hướng đối lập ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Hình thức có tách rời được ý nghĩa văn hóa?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Thuyết hình thức có đủ để giải thích nghệ thuật đương đại?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thuyết hình thức**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Hình thức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cấu trúc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính tự trị** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thiết kế** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đường nét** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bố cục** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Clive Bell**\n- **Roger Fry**\n- **Clement Greenberg**\n- **Immanuel Kant**\n- **Nick Zangwill**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Bell — Art*\n- *Greenberg — Art and Culture*\n- *Zangwill — The Metaphysics of Beauty*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Hình thức, Cấu trúc, Tính tự trị và Thiết kế, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Mỹ học, Cái đẹp và Nghệ thuật & Chân lý.\n\n## Điều cần ghi nhớ\n\n- **Thuyết hình thức** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Hình thức, Cấu trúc và Tính tự trị, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Mỹ học, Cái đẹp và Nghệ thuật & Chân lý, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Mỹ học\n- Cái đẹp\n- Nghệ thuật & Chân lý\n"
+    },
+    {
+      "id": "trai-nghiem-tham-my",
+      "name": "Trải nghiệm thẩm mỹ",
+      "en": "Aesthetic Experience",
+      "summary": "Phân tích đặc trưng của trải nghiệm thẩm mỹ: vô vị lợi, tập trung vào hình thức, cảm xúc và ý nghĩa.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Trải nghiệm thẩm mỹ khác trải nghiệm thường ngày thế nào?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tính vô vị lợi có cần thiết cho thẩm mỹ?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Trải nghiệm nghệ thuật có thể mang lại tri thức?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Dewey trong Art as Experience chuyển thẩm mỹ từ phán đoán về cái đẹp sang trải nghiệm liên tục: bước chuyển đó đổi định nghĩa thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Kant tìm vô vị lợi trong phán đoán thẩm mỹ, còn Carroll bảo vệ vai trò của cảm xúc: hai hướng này xung đột ở đâu?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Dufrenne nói trải nghiệm thẩm mỹ là trải nghiệm 'biểu đạt' chứ không phải trải nghiệm cảm xúc: điều đó tách nó khỏi tâm lý học cảm xúc ra sao?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Ingarden tách tác phẩm nghệ thuật khỏi vật thể vật lý rồi nói về 'cấu trúc ý nghĩa' của nó: điều đó có ý nghĩa gì cho trải nghiệm thẩm mỹ?"
+        }
+      ],
+      "concepts": [
+        "Vô vị lợi",
+        "Chú ý",
+        "Cảm xúc thẩm mỹ",
+        "Khoái cảm",
+        "Ý nghĩa",
+        "Hiện tượng học"
+      ],
+      "thinkers": [
+        "Immanuel Kant",
+        "John Dewey",
+        "Roman Ingarden",
+        "Mikel Dufrenne",
+        "Noël Carroll"
+      ],
+      "texts": [
+        "Kant — Critique of Judgment",
+        "Dewey — Art as Experience",
+        "Carroll — Beyond Aesthetics"
+      ],
+      "related": [
+        "my-hoc",
+        "thuyet-bieu-hien",
+        "triet-hoc-tam-tri"
+      ],
+      "content": "## Khái quát\n\nPhân tích đặc trưng của trải nghiệm thẩm mỹ: vô vị lợi, tập trung vào hình thức, cảm xúc và ý nghĩa.\n\n**Trải nghiệm thẩm mỹ** (*Aesthetic Experience*) thuộc nhánh **Mỹ học & Nghệ thuật**.\nTrong bản đồ này, nhánh đó được hiểu là: Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.\n\n**Trục khái niệm:** Vô vị lợi, Chú ý, Cảm xúc thẩm mỹ, Khoái cảm, Ý nghĩa và Hiện tượng học.\n**Triết gia/tác giả tiêu biểu:** Immanuel Kant, John Dewey, Roman Ingarden, Mikel Dufrenne và Noël Carroll.\n**Tác phẩm/nguồn gợi ý:** Kant — Critique of Judgment, Dewey — Art as Experience và Carroll — Beyond Aesthetics.\n**Chủ đề liên quan:** Mỹ học, Thuyết biểu hiện và Triết học tâm trí.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Trải nghiệm thẩm mỹ** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Trải nghiệm thẩm mỹ khác trải nghiệm thường ngày thế nào?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Trải nghiệm thẩm mỹ khác trải nghiệm thường ngày thế nào?\n- Ingarden tách tác phẩm nghệ thuật khỏi vật thể vật lý rồi nói về 'cấu trúc ý nghĩa' của nó: điều đó có ý nghĩa gì cho trải nghiệm thẩm mỹ?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Dewey trong Art as Experience chuyển thẩm mỹ từ phán đoán về cái đẹp sang trải nghiệm liên tục: bước chuyển đó đổi định nghĩa thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Kant tìm vô vị lợi trong phán đoán thẩm mỹ, còn Carroll bảo vệ vai trò của cảm xúc: hai hướng này xung đột ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tính vô vị lợi có cần thiết cho thẩm mỹ?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Dufrenne nói trải nghiệm thẩm mỹ là trải nghiệm 'biểu đạt' chứ không phải trải nghiệm cảm xúc: điều đó tách nó khỏi tâm lý học cảm xúc ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Trải nghiệm nghệ thuật có thể mang lại tri thức?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Trải nghiệm thẩm mỹ**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Vô vị lợi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chú ý** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cảm xúc thẩm mỹ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khoái cảm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý nghĩa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hiện tượng học** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Immanuel Kant**\n- **John Dewey**\n- **Roman Ingarden**\n- **Mikel Dufrenne**\n- **Noël Carroll**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kant — Critique of Judgment*\n- *Dewey — Art as Experience*\n- *Carroll — Beyond Aesthetics*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Vô vị lợi, Chú ý, Cảm xúc thẩm mỹ và Khoái cảm, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Mỹ học, Thuyết biểu hiện và Triết học tâm trí.\n\n## Điều cần ghi nhớ\n\n- **Trải nghiệm thẩm mỹ** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Vô vị lợi, Chú ý và Cảm xúc thẩm mỹ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Mỹ học, Thuyết biểu hiện và Triết học tâm trí, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Mỹ học\n- Thuyết biểu hiện\n- Triết học tâm trí\n"
+    },
+    {
+      "id": "nghe-thuat-va-chan-ly",
+      "name": "Nghệ thuật & Chân lý",
+      "en": "Art and Truth",
+      "summary": "Tranh luận về khả năng nghệ thuật đem lại tri thức, phơi bày chân lý và phê phán xã hội.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Nghệ thuật có thể nói sự thật theo cách khoa học không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tác phẩm nghệ thuật có thể sai về mặt nhận thức?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Phê phán xã hội có làm giảm giá trị thẩm mỹ?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Heidegger thấy trong tác phẩm nghệ thuật sự mở ra chân lý (aletheia), còn Benjamin nói về 'aura' bị sao chép phá hủy: khác nhau thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Rancière coi nghệ thuật là phân bổ lại cái thấy được, còn Adorno xem đó là lời phủ nhận cái sai: hai hướng đối lập ở đâu?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Nussbaum dùng tiểu thuyết để kiểm nghiệm phán đoán đạo đức: cách đó khác gì với việc khoa học kiểm chứng một mệnh đề?"
+        }
+      ],
+      "concepts": [
+        "Chân lý nghệ thuật",
+        "Biểu tượng",
+        "Phê phán",
+        "Giải phóng",
+        "Ảo ảnh",
+        "Trình hiện"
+      ],
+      "thinkers": [
+        "Martin Heidegger",
+        "Theodor Adorno",
+        "Walter Benjamin",
+        "Jacques Rancière",
+        "Martha Nussbaum"
+      ],
+      "texts": [
+        "Heidegger — The Origin of the Work of Art",
+        "Adorno — Aesthetic Theory",
+        "Rancière — The Politics of Aesthetics"
+      ],
+      "related": [
+        "my-hoc",
+        "ly-thuyet-phe-phan",
+        "thuyet-hinh-thuc"
+      ],
+      "content": "## Khái quát\n\nTranh luận về khả năng nghệ thuật đem lại tri thức, phơi bày chân lý và phê phán xã hội.\n\n**Nghệ thuật & Chân lý** (*Art and Truth*) thuộc nhánh **Mỹ học & Nghệ thuật**.\nTrong bản đồ này, nhánh đó được hiểu là: Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.\n\n**Trục khái niệm:** Chân lý nghệ thuật, Biểu tượng, Phê phán, Giải phóng, Ảo ảnh và Trình hiện.\n**Triết gia/tác giả tiêu biểu:** Martin Heidegger, Theodor Adorno, Walter Benjamin, Jacques Rancière và Martha Nussbaum.\n**Tác phẩm/nguồn gợi ý:** Heidegger — The Origin of the Work of Art, Adorno — Aesthetic Theory và Rancière — The Politics of Aesthetics.\n**Chủ đề liên quan:** Mỹ học, Lý thuyết phê phán và Thuyết hình thức.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Nghệ thuật & Chân lý** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Nghệ thuật có thể nói sự thật theo cách khoa học không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Nghệ thuật có thể nói sự thật theo cách khoa học không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Heidegger thấy trong tác phẩm nghệ thuật sự mở ra chân lý (aletheia), còn Benjamin nói về 'aura' bị sao chép phá hủy: khác nhau thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Rancière coi nghệ thuật là phân bổ lại cái thấy được, còn Adorno xem đó là lời phủ nhận cái sai: hai hướng đối lập ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tác phẩm nghệ thuật có thể sai về mặt nhận thức?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Nussbaum dùng tiểu thuyết để kiểm nghiệm phán đoán đạo đức: cách đó khác gì với việc khoa học kiểm chứng một mệnh đề?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Phê phán xã hội có làm giảm giá trị thẩm mỹ?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Nghệ thuật & Chân lý**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Chân lý nghệ thuật** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biểu tượng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phê phán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giải phóng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ảo ảnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trình hiện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Martin Heidegger**\n- **Theodor Adorno**\n- **Walter Benjamin**\n- **Jacques Rancière**\n- **Martha Nussbaum**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Heidegger — The Origin of the Work of Art*\n- *Adorno — Aesthetic Theory*\n- *Rancière — The Politics of Aesthetics*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Chân lý nghệ thuật, Biểu tượng, Phê phán và Giải phóng, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Mỹ học, Lý thuyết phê phán và Thuyết hình thức.\n\n## Điều cần ghi nhớ\n\n- **Nghệ thuật & Chân lý** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Chân lý nghệ thuật, Biểu tượng và Phê phán, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Mỹ học, Lý thuyết phê phán và Thuyết hình thức, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Mỹ học\n- Lý thuyết phê phán\n- Thuyết hình thức\n"
+    },
+    {
+      "id": "my-hoc-phuong-dong",
+      "name": "Mỹ học phương Đông",
+      "en": "Eastern Aesthetics",
+      "summary": "Các quan niệm thẩm mỹ Ấn Độ, Trung Quốc, Nhật Bản: hòa hợp, không gian trống, wabi-sabi, rasa và thiền.",
+      "questions": [
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Cái đẹp phương Đông có tiêu chuẩn khác phương Tây?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Không gian trống trong nghệ thuật Đông Á có ý nghĩa gì?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Wabi-sabi có phải là một triết học về cái không hoàn hảo?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Trong Abhinavabharati, Abhinavagupta hệ thống hóa thuyết rasa cổ truyền: ông bổ sung điều gì ngoài chín rasa quen thuộc?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Sân khấu của Zeami tôn trọng nghi lễ và quy củ, còn trà đạo của Sen no Rikyū ca ngợi sự bình dân: hai lập trường này đối lập ở đâu?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Triết lý Thiền và 'tính tạm thời' (mujō) có thể vận dụng thế nào vào cách trình bày và xem nghệ thuật Đông Á hôm nay?"
+        }
+      ],
+      "concepts": [
+        "Rasa",
+        "Wabi-sabi",
+        "Không gian trống",
+        "Thiền",
+        "Hòa hợp",
+        "Tính tạm thời"
+      ],
+      "thinkers": [
+        "Abhinavagupta",
+        "Zeami",
+        "Sen no Rikyū",
+        "Okakura Kakuzō",
+        "Kuki Shūzō"
+      ],
+      "texts": [
+        "Abhinavagupta — Abhinavabharati",
+        "Okakura — The Book of Tea",
+        "Kuki — The Structure of Iki"
+      ],
+      "related": [
+        "my-hoc",
+        "thien",
+        "dao-giao"
+      ],
+      "content": "## Khái quát\n\nCác quan niệm thẩm mỹ Ấn Độ, Trung Quốc, Nhật Bản: hòa hợp, không gian trống, wabi-sabi, rasa và thiền.\n\n**Mỹ học phương Đông** (*Eastern Aesthetics*) thuộc nhánh **Mỹ học & Nghệ thuật**.\nTrong bản đồ này, nhánh đó được hiểu là: Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.\n\n**Trục khái niệm:** Rasa, Wabi-sabi, Không gian trống, Thiền, Hòa hợp và Tính tạm thời.\n**Triết gia/tác giả tiêu biểu:** Abhinavagupta, Zeami, Sen no Rikyū, Okakura Kakuzō và Kuki Shūzō.\n**Tác phẩm/nguồn gợi ý:** Abhinavagupta — Abhinavabharati, Okakura — The Book of Tea và Kuki — The Structure of Iki.\n**Chủ đề liên quan:** Mỹ học, Thiền và Lão giáo & Đạo giáo.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Mỹ học phương Đông** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cái đẹp phương Đông có tiêu chuẩn khác phương Tây?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Không gian trống trong nghệ thuật Đông Á có ý nghĩa gì?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Trong Abhinavabharati, Abhinavagupta hệ thống hóa thuyết rasa cổ truyền: ông bổ sung điều gì ngoài chín rasa quen thuộc?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Sân khấu của Zeami tôn trọng nghi lễ và quy củ, còn trà đạo của Sen no Rikyū ca ngợi sự bình dân: hai lập trường này đối lập ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Wabi-sabi có phải là một triết học về cái không hoàn hảo?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Cái đẹp phương Đông có tiêu chuẩn khác phương Tây?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Triết lý Thiền và 'tính tạm thời' (mujō) có thể vận dụng thế nào vào cách trình bày và xem nghệ thuật Đông Á hôm nay?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Mỹ học phương Đông**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Rasa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Wabi-sabi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Không gian trống** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thiền** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hòa hợp** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính tạm thời** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Abhinavagupta**\n- **Zeami**\n- **Sen no Rikyū**\n- **Okakura Kakuzō**\n- **Kuki Shūzō**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Abhinavagupta — Abhinavabharati*\n- *Okakura — The Book of Tea*\n- *Kuki — The Structure of Iki*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Rasa, Wabi-sabi, Không gian trống và Thiền, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Mỹ học, Thiền và Lão giáo & Đạo giáo.\n\n## Điều cần ghi nhớ\n\n- **Mỹ học phương Đông** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Rasa, Wabi-sabi và Không gian trống, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Mỹ học, Thiền và Lão giáo & Đạo giáo, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Mỹ học\n- Thiền\n- Lão giáo & Đạo giáo\n"
+    },
+    {
+      "id": "van-hoa-va-ky-hieu-hoc",
+      "name": "Văn hóa & Ký hiệu học",
+      "en": "Culture and Semiotics",
+      "summary": "Nghiên cứu hệ thống dấu hiệu, biểu tượng và ý nghĩa trong văn hóa, ngôn ngữ và nghệ thuật.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Ý nghĩa nằm trong dấu hiệu hay trong người diễn giải?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Văn hóa có thể được đọc như một văn bản?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Ký hiệu học có giúp giải mã quyền lực văn hóa?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Lotman xem văn bản là hệ dấu hiệu tự tham chiếu, còn Barthes xem huyền thoại là hệ ký hiệu bậc hai: khác biệt ở đâu?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Theo Barthes, 'huyền thoại' là hệ ký hiệu bậc hai biến lịch sử thành điều tự nhiên: ý nghĩa của khái niệm này là gì?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Saussure lập ký hiệu học cấu trúc, Barthes đưa nó sang văn hóa đại chúng, Eco mở rộng sang 'giải mã': diễn biến lịch sử này thế nào?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nếu mọi thứ đều là dấu hiệu, ký hiệu học còn phân biệt được 'nghĩa' với 'ý tưởng' hay chỉ tái phát lại sự quy ước?"
+        }
+      ],
+      "concepts": [
+        "Dấu hiệu",
+        "Biểu tượng",
+        "Mã văn hóa",
+        "Nghĩa",
+        "Diễn ngôn",
+        "Huyền thoại"
+      ],
+      "thinkers": [
+        "Ferdinand de Saussure",
+        "Charles Sanders Peirce",
+        "Roland Barthes",
+        "Umberto Eco",
+        "Yuri Lotman"
+      ],
+      "texts": [
+        "Saussure — Course in General Linguistics",
+        "Barthes — Mythologies",
+        "Eco — A Theory of Semiotics"
+      ],
+      "related": [
+        "thuyet-cau-truc",
+        "triet-hoc-ngon-ngu",
+        "triet-hoc-van-hoa"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu hệ thống dấu hiệu, biểu tượng và ý nghĩa trong văn hóa, ngôn ngữ và nghệ thuật.\n\n**Văn hóa & Ký hiệu học** (*Culture and Semiotics*) thuộc nhánh **Mỹ học & Nghệ thuật**.\nTrong bản đồ này, nhánh đó được hiểu là: Cái đẹp, trải nghiệm thẩm mỹ, bản chất nghệ thuật và các lý thuyết về ký hiệu, văn hóa.\n\n**Trục khái niệm:** Dấu hiệu, Biểu tượng, Mã văn hóa, Nghĩa, Diễn ngôn và Huyền thoại.\n**Triết gia/tác giả tiêu biểu:** Ferdinand de Saussure, Charles Sanders Peirce, Roland Barthes, Umberto Eco và Yuri Lotman.\n**Tác phẩm/nguồn gợi ý:** Saussure — Course in General Linguistics, Barthes — Mythologies và Eco — A Theory of Semiotics.\n**Chủ đề liên quan:** Thuyết cấu trúc, Triết học ngôn ngữ và Triết học văn hóa.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Văn hóa & Ký hiệu học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Ý nghĩa nằm trong dấu hiệu hay trong người diễn giải?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Theo Barthes, 'huyền thoại' là hệ ký hiệu bậc hai biến lịch sử thành điều tự nhiên: ý nghĩa của khái niệm này là gì?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Saussure lập ký hiệu học cấu trúc, Barthes đưa nó sang văn hóa đại chúng, Eco mở rộng sang 'giải mã': diễn biến lịch sử này thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Ý nghĩa nằm trong dấu hiệu hay trong người diễn giải?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nếu mọi thứ đều là dấu hiệu, ký hiệu học còn phân biệt được 'nghĩa' với 'ý tưởng' hay chỉ tái phát lại sự quy ước?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Văn hóa có thể được đọc như một văn bản?\n- Lotman xem văn bản là hệ dấu hiệu tự tham chiếu, còn Barthes xem huyền thoại là hệ ký hiệu bậc hai: khác biệt ở đâu?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Ký hiệu học có giúp giải mã quyền lực văn hóa?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Văn hóa & Ký hiệu học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Dấu hiệu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biểu tượng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mã văn hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nghĩa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Diễn ngôn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Huyền thoại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Ferdinand de Saussure**\n- **Charles Sanders Peirce**\n- **Roland Barthes**\n- **Umberto Eco**\n- **Yuri Lotman**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Saussure — Course in General Linguistics*\n- *Barthes — Mythologies*\n- *Eco — A Theory of Semiotics*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Dấu hiệu, Biểu tượng, Mã văn hóa và Nghĩa, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Thuyết cấu trúc, Triết học ngôn ngữ và Triết học văn hóa.\n\n## Điều cần ghi nhớ\n\n- **Văn hóa & Ký hiệu học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Dấu hiệu, Biểu tượng và Mã văn hóa, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Thuyết cấu trúc, Triết học ngôn ngữ và Triết học văn hóa, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Thuyết cấu trúc\n- Triết học ngôn ngữ\n- Triết học văn hóa\n"
+    }
+  ]
+}

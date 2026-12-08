@@ -1,0 +1,25 @@
+services:
+  atlas:
+    build: .
+    image: philosophy-atlas:latest
+    container_name: philosophy-atlas
+    network_mode: host
+    volumes:
+      # Cho phép sửa markdown/static trên máy host mà không cần build lại image.
+      - ./data:/app/data:ro
+      - ./static:/app/static:ro
+    environment:
+      PORT: ${PORT:-8787}
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import os,urllib.request;urllib.request.urlopen('http://127.0.0.1:'+os.environ.get('PORT','8787')+'/api/health',timeout=3)",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

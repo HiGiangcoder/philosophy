@@ -1,0 +1,763 @@
+{
+  "id": "ngon-ngu-khoa-hoc",
+  "order": 8,
+  "name": "Logic, Ngôn ngữ & Khoa học",
+  "en": "Logic, Language & Science",
+  "icon": "⌘",
+  "description": "Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.",
+  "topics": [
+    {
+      "id": "logic-hinh-thuc",
+      "name": "Logic hình thức",
+      "en": "Formal Logic",
+      "summary": "Nghiên cứu hệ thống các quy tắc suy luận bằng ký hiệu, từ logic mệnh đề, logic vị từ đến logic tình thái.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Hệ hình thức có thể nắm bắt toàn bộ suy luận đúng?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Logic tình thái mở rộng logic cổ điển thế nào?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Định lý bất toàn của Gödel có ý nghĩa triết học gì?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao logic hình thức hiện đại ra đời từ ký hiệu của Frege và Russell chứ không phải từ thiên niên luận của Aristotle?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Logic cổ điển của Frege và Russell bất đồng với logic trực giác của Brouwer ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Sự phát triển của máy tính và trí tuệ nhân tạo có làm thay đổi ý nghĩa của hệ tiên đề và tính hợp lệ không?"
+        }
+      ],
+      "concepts": [
+        "Mệnh đề",
+        "Lượng từ",
+        "Tính hợp lệ",
+        "Hệ tiên đề",
+        "Tính đầy đủ",
+        "Tính bất toàn"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Gottlob Frege",
+        "Bertrand Russell",
+        "Kurt Gödel",
+        "Saul Kripke"
+      ],
+      "texts": [
+        "Aristotle — Prior Analytics",
+        "Frege — Begriffsschrift",
+        "Gödel — On Formally Undecidable Propositions"
+      ],
+      "related": [
+        "logic-hoc",
+        "triet-hoc-toan-hoc",
+        "triet-hoc-ngon-ngu"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu hệ thống các quy tắc suy luận bằng ký hiệu, từ logic mệnh đề, logic vị từ đến logic tình thái.\n\n**Logic hình thức** (*Formal Logic*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Mệnh đề, Lượng từ, Tính hợp lệ, Hệ tiên đề, Tính đầy đủ và Tính bất toàn.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Gottlob Frege, Bertrand Russell, Kurt Gödel và Saul Kripke.\n**Tác phẩm/nguồn gợi ý:** Aristotle — Prior Analytics, Frege — Begriffsschrift và Gödel — On Formally Undecidable Propositions.\n**Chủ đề liên quan:** Logic học, Triết học toán học và Triết học ngôn ngữ.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Logic hình thức** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Hệ hình thức có thể nắm bắt toàn bộ suy luận đúng?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Hệ hình thức có thể nắm bắt toàn bộ suy luận đúng?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao logic hình thức hiện đại ra đời từ ký hiệu của Frege và Russell chứ không phải từ thiên niên luận của Aristotle?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Logic cổ điển của Frege và Russell bất đồng với logic trực giác của Brouwer ở điểm nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Định lý bất toàn của Gödel có ý nghĩa triết học gì?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Logic tình thái mở rộng logic cổ điển thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Sự phát triển của máy tính và trí tuệ nhân tạo có làm thay đổi ý nghĩa của hệ tiên đề và tính hợp lệ không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Logic hình thức**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Mệnh đề** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lượng từ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính hợp lệ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hệ tiên đề** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính đầy đủ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính bất toàn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Gottlob Frege**\n- **Bertrand Russell**\n- **Kurt Gödel**\n- **Saul Kripke**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aristotle — Prior Analytics*\n- *Frege — Begriffsschrift*\n- *Gödel — On Formally Undecidable Propositions*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Mệnh đề, Lượng từ, Tính hợp lệ và Hệ tiên đề, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Logic học, Triết học toán học và Triết học ngôn ngữ.\n\n## Điều cần ghi nhớ\n\n- **Logic hình thức** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Mệnh đề, Lượng từ và Tính hợp lệ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Logic học, Triết học toán học và Triết học ngôn ngữ, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Logic học\n- Triết học toán học\n- Triết học ngôn ngữ\n"
+    },
+    {
+      "id": "triet-hoc-ngon-ngu",
+      "name": "Triết học ngôn ngữ",
+      "en": "Philosophy of Language",
+      "summary": "Nghiên cứu bản chất của ý nghĩa, sự chỉ chiếu, chân lý và quan hệ giữa ngôn ngữ với tư duy và thế giới.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Ý nghĩa của một từ là gì?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Ngôn ngữ có định hình cách ta nhận thức thế giới?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Có thể có tư duy mà không có ngôn ngữ?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Triết học ngôn ngữ đã chuyển từ ngôn ngữ hình thức của Frege sang cách nhìn ngôn ngữ như hành động của Wittgenstein thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Ý nghĩa là nội dung tư tưởng theo Frege khác gì với ý nghĩa là cách dùng theo Wittgenstein?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Triết học ngôn ngữ giúp gì cho việc phân biệt ý nghĩa, sử dụng và ngữ cảnh khi đọc hiểu văn bản?"
+        }
+      ],
+      "concepts": [
+        "Ý nghĩa",
+        "Chỉ chiếu",
+        "Sử dụng",
+        "Ngữ cảnh",
+        "Mệnh đề",
+        "Quy ước"
+      ],
+      "thinkers": [
+        "Gottlob Frege",
+        "Bertrand Russell",
+        "Ludwig Wittgenstein",
+        "W.V.O. Quine",
+        "Saul Kripke"
+      ],
+      "texts": [
+        "Frege — On Sense and Reference",
+        "Wittgenstein — Philosophical Investigations",
+        "Kripke — Naming and Necessity"
+      ],
+      "related": [
+        "ngu-nghia-ngu-dung",
+        "thuyet-chi-chieu",
+        "triet-hoc-phan-tich"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất của ý nghĩa, sự chỉ chiếu, chân lý và quan hệ giữa ngôn ngữ với tư duy và thế giới.\n\n**Triết học ngôn ngữ** (*Philosophy of Language*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Ý nghĩa, Chỉ chiếu, Sử dụng, Ngữ cảnh, Mệnh đề và Quy ước.\n**Triết gia/tác giả tiêu biểu:** Gottlob Frege, Bertrand Russell, Ludwig Wittgenstein, W.V.O. Quine và Saul Kripke.\n**Tác phẩm/nguồn gợi ý:** Frege — On Sense and Reference, Wittgenstein — Philosophical Investigations và Kripke — Naming and Necessity.\n**Chủ đề liên quan:** Ngữ nghĩa & Ngữ dụng, Thuyết chỉ chiếu và Triết học phân tích.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học ngôn ngữ** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Ý nghĩa của một từ là gì?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Ý nghĩa của một từ là gì?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Triết học ngôn ngữ đã chuyển từ ngôn ngữ hình thức của Frege sang cách nhìn ngôn ngữ như hành động của Wittgenstein thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Có thể có tư duy mà không có ngôn ngữ?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Ngôn ngữ có định hình cách ta nhận thức thế giới?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Ý nghĩa là nội dung tư tưởng theo Frege khác gì với ý nghĩa là cách dùng theo Wittgenstein?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Triết học ngôn ngữ giúp gì cho việc phân biệt ý nghĩa, sử dụng và ngữ cảnh khi đọc hiểu văn bản?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học ngôn ngữ**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ý nghĩa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chỉ chiếu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Sử dụng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ngữ cảnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mệnh đề** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy ước** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Gottlob Frege**\n- **Bertrand Russell**\n- **Ludwig Wittgenstein**\n- **W.V.O. Quine**\n- **Saul Kripke**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Frege — On Sense and Reference*\n- *Wittgenstein — Philosophical Investigations*\n- *Kripke — Naming and Necessity*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ý nghĩa, Chỉ chiếu, Sử dụng và Ngữ cảnh, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Ngữ nghĩa & Ngữ dụng, Thuyết chỉ chiếu và Triết học phân tích.\n\n## Điều cần ghi nhớ\n\n- **Triết học ngôn ngữ** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ý nghĩa, Chỉ chiếu và Sử dụng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Ngữ nghĩa & Ngữ dụng, Thuyết chỉ chiếu và Triết học phân tích, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Ngữ nghĩa & Ngữ dụng\n- Thuyết chỉ chiếu\n- Triết học phân tích\n"
+    },
+    {
+      "id": "ngu-nghia-ngu-dung",
+      "name": "Ngữ nghĩa & Ngữ dụng",
+      "en": "Semantics and Pragmatics",
+      "summary": "Phân biệt ý nghĩa của câu với ý định của người nói trong ngữ cảnh, cùng các hành vi ngôn ngữ và hàm ý.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Ngữ cảnh ảnh hưởng đến chân trị của câu thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hàm ý hội thoại có quy tắc không?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Lời nói có thể là hành động theo nghĩa nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khái niệm hành động ngôn ngữ của Austin được Searle mở rộng và chỉnh sửa như thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Hàm ý hội thoại của Grice khác hàm ý quy ước (như 'nhưng') ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Vì sao lời hứa, lời xin lỗi hay lời cảnh báo có ràng buộc pháp lý và đạo đức theo lý thuyết hành động ngôn ngữ?"
+        }
+      ],
+      "concepts": [
+        "Ngữ nghĩa",
+        "Ngữ dụng",
+        "Hàm ý",
+        "Hành vi ngôn ngữ",
+        "Tiền giả định",
+        "Chỉ dẫn"
+      ],
+      "thinkers": [
+        "Paul Grice",
+        "John Austin",
+        "John Searle",
+        "Donald Davidson",
+        "Robert Stalnaker"
+      ],
+      "texts": [
+        "Grice — Studies in the Way of Words",
+        "Austin — How to Do Things with Words",
+        "Searle — Speech Acts"
+      ],
+      "related": [
+        "triet-hoc-ngon-ngu",
+        "thuyet-chi-chieu",
+        "van-hoa-va-ky-hieu-hoc"
+      ],
+      "content": "## Khái quát\n\nPhân biệt ý nghĩa của câu với ý định của người nói trong ngữ cảnh, cùng các hành vi ngôn ngữ và hàm ý.\n\n**Ngữ nghĩa & Ngữ dụng** (*Semantics and Pragmatics*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Ngữ nghĩa, Ngữ dụng, Hàm ý, Hành vi ngôn ngữ, Tiền giả định và Chỉ dẫn.\n**Triết gia/tác giả tiêu biểu:** Paul Grice, John Austin, John Searle, Donald Davidson và Robert Stalnaker.\n**Tác phẩm/nguồn gợi ý:** Grice — Studies in the Way of Words, Austin — How to Do Things with Words và Searle — Speech Acts.\n**Chủ đề liên quan:** Triết học ngôn ngữ, Thuyết chỉ chiếu và Văn hóa & Ký hiệu học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Ngữ nghĩa & Ngữ dụng** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Ngữ cảnh ảnh hưởng đến chân trị của câu thế nào?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Lời nói có thể là hành động theo nghĩa nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khái niệm hành động ngôn ngữ của Austin được Searle mở rộng và chỉnh sửa như thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hàm ý hội thoại có quy tắc không?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Ngữ cảnh ảnh hưởng đến chân trị của câu thế nào?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Hàm ý hội thoại của Grice khác hàm ý quy ước (như 'nhưng') ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Vì sao lời hứa, lời xin lỗi hay lời cảnh báo có ràng buộc pháp lý và đạo đức theo lý thuyết hành động ngôn ngữ?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Ngữ nghĩa & Ngữ dụng**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ngữ nghĩa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ngữ dụng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hàm ý** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hành vi ngôn ngữ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tiền giả định** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chỉ dẫn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Paul Grice**\n- **John Austin**\n- **John Searle**\n- **Donald Davidson**\n- **Robert Stalnaker**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Grice — Studies in the Way of Words*\n- *Austin — How to Do Things with Words*\n- *Searle — Speech Acts*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ngữ nghĩa, Ngữ dụng, Hàm ý và Hành vi ngôn ngữ, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học ngôn ngữ, Thuyết chỉ chiếu và Văn hóa & Ký hiệu học.\n\n## Điều cần ghi nhớ\n\n- **Ngữ nghĩa & Ngữ dụng** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ngữ nghĩa, Ngữ dụng và Hàm ý, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học ngôn ngữ, Thuyết chỉ chiếu và Văn hóa & Ký hiệu học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học ngôn ngữ\n- Thuyết chỉ chiếu\n- Văn hóa & Ký hiệu học\n"
+    },
+    {
+      "id": "thuyet-chi-chieu",
+      "name": "Thuyết chỉ chiếu",
+      "en": "Theories of Reference",
+      "summary": "Các lý thuyết giải thích cách từ ngữ chỉ tới sự vật: mô tả, nhân quả, trực tiếp và chỉ chiếu tình thái.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Tên riêng chỉ tới sự vật bằng mô tả hay bằng quan hệ nhân quả?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nếu niềm tin về một vật thay đổi, từ chỉ nó có thay đổi?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Chỉ chiếu có thể tách khỏi ý nghĩa?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ 'On Denoting' của Russell đến 'Naming and Necessity' của Kripke, lý thuyết chỉ chiếu đã thay đổi thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Mô tả xác định của Russell và tên riêng của Kripke khác nhau thế nào về điều kiện chỉ chiếu thành công?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Câu hỏi về bản sắc trong toán học phụ thuộc vào cách ta chỉ chiếu các đối tượng như thế nào?"
+        }
+      ],
+      "concepts": [
+        "Chỉ chiếu",
+        "Ý nghĩa",
+        "Mô tả xác định",
+        "Chuỗi nhân quả",
+        "Tên riêng",
+        "Tình thái"
+      ],
+      "thinkers": [
+        "Bertrand Russell",
+        "Gottlob Frege",
+        "Saul Kripke",
+        "Hilary Putnam",
+        "Gareth Evans"
+      ],
+      "texts": [
+        "Russell — On Denoting",
+        "Kripke — Naming and Necessity",
+        "Putnam — The Meaning of 'Meaning'"
+      ],
+      "related": [
+        "triet-hoc-ngon-ngu",
+        "ngu-nghia-ngu-dung",
+        "sieu-hinh-hoc"
+      ],
+      "content": "## Khái quát\n\nCác lý thuyết giải thích cách từ ngữ chỉ tới sự vật: mô tả, nhân quả, trực tiếp và chỉ chiếu tình thái.\n\n**Thuyết chỉ chiếu** (*Theories of Reference*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Chỉ chiếu, Ý nghĩa, Mô tả xác định, Chuỗi nhân quả, Tên riêng và Tình thái.\n**Triết gia/tác giả tiêu biểu:** Bertrand Russell, Gottlob Frege, Saul Kripke, Hilary Putnam và Gareth Evans.\n**Tác phẩm/nguồn gợi ý:** Russell — On Denoting, Kripke — Naming and Necessity và Putnam — The Meaning of 'Meaning'.\n**Chủ đề liên quan:** Triết học ngôn ngữ, Ngữ nghĩa & Ngữ dụng và Siêu hình học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thuyết chỉ chiếu** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Tên riêng chỉ tới sự vật bằng mô tả hay bằng quan hệ nhân quả?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Chỉ chiếu có thể tách khỏi ý nghĩa?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ 'On Denoting' của Russell đến 'Naming and Necessity' của Kripke, lý thuyết chỉ chiếu đã thay đổi thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Tên riêng chỉ tới sự vật bằng mô tả hay bằng quan hệ nhân quả?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nếu niềm tin về một vật thay đổi, từ chỉ nó có thay đổi?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Mô tả xác định của Russell và tên riêng của Kripke khác nhau thế nào về điều kiện chỉ chiếu thành công?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Câu hỏi về bản sắc trong toán học phụ thuộc vào cách ta chỉ chiếu các đối tượng như thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thuyết chỉ chiếu**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Chỉ chiếu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý nghĩa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mô tả xác định** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chuỗi nhân quả** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tên riêng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tình thái** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Bertrand Russell**\n- **Gottlob Frege**\n- **Saul Kripke**\n- **Hilary Putnam**\n- **Gareth Evans**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Russell — On Denoting*\n- *Kripke — Naming and Necessity*\n- *Putnam — The Meaning of 'Meaning'*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Chỉ chiếu, Ý nghĩa, Mô tả xác định và Chuỗi nhân quả, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học ngôn ngữ, Ngữ nghĩa & Ngữ dụng và Siêu hình học.\n\n## Điều cần ghi nhớ\n\n- **Thuyết chỉ chiếu** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Chỉ chiếu, Ý nghĩa và Mô tả xác định, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học ngôn ngữ, Ngữ nghĩa & Ngữ dụng và Siêu hình học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học ngôn ngữ\n- Ngữ nghĩa & Ngữ dụng\n- Siêu hình học\n"
+    },
+    {
+      "id": "triet-hoc-khoa-hoc",
+      "name": "Triết học khoa học",
+      "en": "Philosophy of Science",
+      "summary": "Nghiên cứu bản chất của phương pháp, lý thuyết, giải thích và tiến bộ khoa học, cùng quan hệ giữa khoa học và thực tại.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Điều gì phân biệt khoa học với giả khoa học?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Các cuộc cách mạng khoa học có hợp lý không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khoa học có mô tả thực tại hay chỉ dự đoán hiện tượng?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Bacon đến Kuhn, quan niệm về tiến bộ khoa học đã thay đổi thế nào?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Vì sao tiêu chuẩn khả phi chứng của Popper không đủ để phân biệt khoa học với tâm lý học?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Trong dịch bệnh COVID, tốc độ đổi dữ liệu và mô hình cho thấy điều gì về tiến bộ khoa học?"
+        }
+      ],
+      "concepts": [
+        "Phương pháp",
+        "Lý thuyết",
+        "Giải thích",
+        "Tiến bộ",
+        "Mô hình",
+        "Hiện thực luận"
+      ],
+      "thinkers": [
+        "Karl Popper",
+        "Thomas Kuhn",
+        "Imre Lakatos",
+        "Bas van Fraassen",
+        "Larry Laudan"
+      ],
+      "texts": [
+        "Popper — Conjectures and Refutations",
+        "Kuhn — The Structure of Scientific Revolutions",
+        "van Fraassen — The Scientific Image"
+      ],
+      "related": [
+        "phuong-phap-luan-khoa-hoc",
+        "thuyet-kha-phi-chung",
+        "mo-hinh-va-thuc-tai"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất của phương pháp, lý thuyết, giải thích và tiến bộ khoa học, cùng quan hệ giữa khoa học và thực tại.\n\n**Triết học khoa học** (*Philosophy of Science*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Phương pháp, Lý thuyết, Giải thích, Tiến bộ, Mô hình và Hiện thực luận.\n**Triết gia/tác giả tiêu biểu:** Karl Popper, Thomas Kuhn, Imre Lakatos, Bas van Fraassen và Larry Laudan.\n**Tác phẩm/nguồn gợi ý:** Popper — Conjectures and Refutations, Kuhn — The Structure of Scientific Revolutions và van Fraassen — The Scientific Image.\n**Chủ đề liên quan:** Phương pháp luận khoa học, Thuyết khả phi chứng và Mô hình & Thực tại.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học khoa học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Điều gì phân biệt khoa học với giả khoa học?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Điều gì phân biệt khoa học với giả khoa học?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Bacon đến Kuhn, quan niệm về tiến bộ khoa học đã thay đổi thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Các cuộc cách mạng khoa học có hợp lý không?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Vì sao tiêu chuẩn khả phi chứng của Popper không đủ để phân biệt khoa học với tâm lý học?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khoa học có mô tả thực tại hay chỉ dự đoán hiện tượng?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Trong dịch bệnh COVID, tốc độ đổi dữ liệu và mô hình cho thấy điều gì về tiến bộ khoa học?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học khoa học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Phương pháp** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lý thuyết** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giải thích** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tiến bộ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mô hình** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hiện thực luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Karl Popper**\n- **Thomas Kuhn**\n- **Imre Lakatos**\n- **Bas van Fraassen**\n- **Larry Laudan**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Popper — Conjectures and Refutations*\n- *Kuhn — The Structure of Scientific Revolutions*\n- *van Fraassen — The Scientific Image*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Phương pháp, Lý thuyết, Giải thích và Tiến bộ, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Phương pháp luận khoa học, Thuyết khả phi chứng và Mô hình & Thực tại.\n\n## Điều cần ghi nhớ\n\n- **Triết học khoa học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Phương pháp, Lý thuyết và Giải thích, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Phương pháp luận khoa học, Thuyết khả phi chứng và Mô hình & Thực tại, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Phương pháp luận khoa học\n- Thuyết khả phi chứng\n- Mô hình & Thực tại\n"
+    },
+    {
+      "id": "phuong-phap-luan-khoa-hoc",
+      "name": "Phương pháp luận khoa học",
+      "en": "Scientific Methodology",
+      "summary": "Các mô hình về cách khoa học xây dựng và kiểm nghiệm tri thức: quy nạp, giả thuyết – diễn dịch, khả phi chứng và chương trình nghiên cứu.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Phương pháp khoa học có duy nhất một mô hình?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Dữ liệu có thể quyết định giữa các lý thuyết cạnh tranh?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Các yếu tố xã hội có vai trò gì trong kiểm nghiệm?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Phương pháp khoa học thay đổi thế nào từ quy nạp của Bacon đến chương trình nghiên cứu của Lakatos?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Chương trình nghiên cứu của Lakatos khác cách kiểm nghiệm của Kuhn ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Tiêu chí đối thoại phản biện của Longino được vận dụng thế nào khi đánh giá một nghiên cứu thực nghiệm?"
+        }
+      ],
+      "concepts": [
+        "Quy nạp",
+        "Giả thuyết – diễn dịch",
+        "Khả phi chứng",
+        "Chương trình nghiên cứu",
+        "Tính khách quan"
+      ],
+      "thinkers": [
+        "Francis Bacon",
+        "Karl Popper",
+        "Imre Lakatos",
+        "Paul Feyerabend",
+        "Helen Longino"
+      ],
+      "texts": [
+        "Bacon — Novum Organum",
+        "Popper — The Logic of Scientific Discovery",
+        "Feyerabend — Against Method"
+      ],
+      "related": [
+        "triet-hoc-khoa-hoc",
+        "quy-nap",
+        "thuyet-kha-phi-chung"
+      ],
+      "content": "## Khái quát\n\nCác mô hình về cách khoa học xây dựng và kiểm nghiệm tri thức: quy nạp, giả thuyết – diễn dịch, khả phi chứng và chương trình nghiên cứu.\n\n**Phương pháp luận khoa học** (*Scientific Methodology*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Quy nạp, Giả thuyết – diễn dịch, Khả phi chứng, Chương trình nghiên cứu và Tính khách quan.\n**Triết gia/tác giả tiêu biểu:** Francis Bacon, Karl Popper, Imre Lakatos, Paul Feyerabend và Helen Longino.\n**Tác phẩm/nguồn gợi ý:** Bacon — Novum Organum, Popper — The Logic of Scientific Discovery và Feyerabend — Against Method.\n**Chủ đề liên quan:** Triết học khoa học, Quy nạp và Thuyết khả phi chứng.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Phương pháp luận khoa học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Phương pháp khoa học có duy nhất một mô hình?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Các yếu tố xã hội có vai trò gì trong kiểm nghiệm?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Phương pháp khoa học thay đổi thế nào từ quy nạp của Bacon đến chương trình nghiên cứu của Lakatos?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Phương pháp khoa học có duy nhất một mô hình?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Dữ liệu có thể quyết định giữa các lý thuyết cạnh tranh?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Chương trình nghiên cứu của Lakatos khác cách kiểm nghiệm của Kuhn ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Tiêu chí đối thoại phản biện của Longino được vận dụng thế nào khi đánh giá một nghiên cứu thực nghiệm?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Phương pháp luận khoa học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Quy nạp** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giả thuyết – diễn dịch** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khả phi chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chương trình nghiên cứu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính khách quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Francis Bacon**\n- **Karl Popper**\n- **Imre Lakatos**\n- **Paul Feyerabend**\n- **Helen Longino**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Bacon — Novum Organum*\n- *Popper — The Logic of Scientific Discovery*\n- *Feyerabend — Against Method*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Quy nạp, Giả thuyết – diễn dịch, Khả phi chứng và Chương trình nghiên cứu, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học khoa học, Quy nạp và Thuyết khả phi chứng.\n\n## Điều cần ghi nhớ\n\n- **Phương pháp luận khoa học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Quy nạp, Giả thuyết – diễn dịch và Khả phi chứng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học khoa học, Quy nạp và Thuyết khả phi chứng, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học khoa học\n- Quy nạp\n- Thuyết khả phi chứng\n"
+    },
+    {
+      "id": "quy-nap",
+      "name": "Quy nạp",
+      "en": "Induction",
+      "summary": "Suy luận từ các trường hợp riêng đến kết luận tổng quát, cùng vấn đề nền tảng do Hume nêu ra.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Quy nạp có thể được biện minh mà không vòng tròn?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khoa học có thể hoạt động mà không cần quy nạp?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Xác suất có giải quyết được vấn đề quy nạp?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vấn đề quy nạp của Hume đã được Mill, Carnap và Goodman xử lý khác nhau thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hoài nghi của Hume về quy nạp đối lập với xác suất khách quan của Carnap ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Mô hình xác suất của Goodman cho thấy dự đoán nào đáng tin khi dữ liệu quá hiếm để kiểm chứng?"
+        }
+      ],
+      "concepts": [
+        "Quy nạp",
+        "Diễn dịch",
+        "Vấn đề Hume",
+        "Xác suất",
+        "Khái quát hóa",
+        "Biện minh"
+      ],
+      "thinkers": [
+        "David Hume",
+        "John Stuart Mill",
+        "Rudolf Carnap",
+        "Nelson Goodman",
+        "David Lewis"
+      ],
+      "texts": [
+        "Hume — An Enquiry Concerning Human Understanding",
+        "Goodman — Fact, Fiction, and Forecast",
+        "Carnap — Logical Foundations of Probability"
+      ],
+      "related": [
+        "duy-nghiem-luan",
+        "triet-hoc-khoa-hoc",
+        "nhan-qua"
+      ],
+      "content": "## Khái quát\n\nSuy luận từ các trường hợp riêng đến kết luận tổng quát, cùng vấn đề nền tảng do Hume nêu ra.\n\n**Quy nạp** (*Induction*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Quy nạp, Diễn dịch, Vấn đề Hume, Xác suất, Khái quát hóa và Biện minh.\n**Triết gia/tác giả tiêu biểu:** David Hume, John Stuart Mill, Rudolf Carnap, Nelson Goodman và David Lewis.\n**Tác phẩm/nguồn gợi ý:** Hume — An Enquiry Concerning Human Understanding, Goodman — Fact, Fiction, and Forecast và Carnap — Logical Foundations of Probability.\n**Chủ đề liên quan:** Duy nghiệm luận, Triết học khoa học và Nhân quả.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Quy nạp** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Quy nạp có thể được biện minh mà không vòng tròn?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Quy nạp có thể được biện minh mà không vòng tròn?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vấn đề quy nạp của Hume đã được Mill, Carnap và Goodman xử lý khác nhau thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hoài nghi của Hume về quy nạp đối lập với xác suất khách quan của Carnap ra sao?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Xác suất có giải quyết được vấn đề quy nạp?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khoa học có thể hoạt động mà không cần quy nạp?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Mô hình xác suất của Goodman cho thấy dự đoán nào đáng tin khi dữ liệu quá hiếm để kiểm chứng?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Quy nạp**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Quy nạp** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Diễn dịch** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vấn đề Hume** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Xác suất** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khái quát hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biện minh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **David Hume**\n- **John Stuart Mill**\n- **Rudolf Carnap**\n- **Nelson Goodman**\n- **David Lewis**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Hume — An Enquiry Concerning Human Understanding*\n- *Goodman — Fact, Fiction, and Forecast*\n- *Carnap — Logical Foundations of Probability*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Quy nạp, Diễn dịch, Vấn đề Hume và Xác suất, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Duy nghiệm luận, Triết học khoa học và Nhân quả.\n\n## Điều cần ghi nhớ\n\n- **Quy nạp** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Quy nạp, Diễn dịch và Vấn đề Hume, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Duy nghiệm luận, Triết học khoa học và Nhân quả, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Duy nghiệm luận\n- Triết học khoa học\n- Nhân quả\n"
+    },
+    {
+      "id": "thuyet-kha-phi-chung",
+      "name": "Thuyết khả phi chứng",
+      "en": "Falsificationism",
+      "summary": "Quan điểm của Popper rằng một lý thuyết khoa học phải có thể bị bác bỏ bằng quan sát, thay vì chỉ được xác nhận.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Một lý thuyết không thể bị bác bỏ có còn là khoa học?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Khả phi chứng có đủ để phân định khoa học?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Thực hành khoa học có thực sự tuân theo khả phi chứng?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Lakatos đã điều chỉnh khả phi chứng của Popper thành chương trình nghiên cứu như thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khả phi chứng của Popper khác tiêu chuẩn mô hình của Kuhn ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Áp dụng khả phi chứng vào tâm lý học hay trí tuệ nhân tạo gặp khó khăn gì?"
+        }
+      ],
+      "concepts": [
+        "Khả phi chứng",
+        "Giả thuyết",
+        "Phản chứng",
+        "Phân định",
+        "Tiến bộ",
+        "Phỏng đoán"
+      ],
+      "thinkers": [
+        "Karl Popper",
+        "Imre Lakatos",
+        "Thomas Kuhn",
+        "Paul Feyerabend",
+        "Alan Chalmers"
+      ],
+      "texts": [
+        "Popper — The Logic of Scientific Discovery",
+        "Popper — Conjectures and Refutations",
+        "Chalmers — What Is This Thing Called Science?"
+      ],
+      "related": [
+        "triet-hoc-khoa-hoc",
+        "phuong-phap-luan-khoa-hoc",
+        "quy-nap"
+      ],
+      "content": "## Khái quát\n\nQuan điểm của Popper rằng một lý thuyết khoa học phải có thể bị bác bỏ bằng quan sát, thay vì chỉ được xác nhận.\n\n**Thuyết khả phi chứng** (*Falsificationism*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Khả phi chứng, Giả thuyết, Phản chứng, Phân định, Tiến bộ và Phỏng đoán.\n**Triết gia/tác giả tiêu biểu:** Karl Popper, Imre Lakatos, Thomas Kuhn, Paul Feyerabend và Alan Chalmers.\n**Tác phẩm/nguồn gợi ý:** Popper — The Logic of Scientific Discovery, Popper — Conjectures and Refutations và Chalmers — What Is This Thing Called Science?.\n**Chủ đề liên quan:** Triết học khoa học, Phương pháp luận khoa học và Quy nạp.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thuyết khả phi chứng** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Một lý thuyết không thể bị bác bỏ có còn là khoa học?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Khả phi chứng có đủ để phân định khoa học?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Lakatos đã điều chỉnh khả phi chứng của Popper thành chương trình nghiên cứu như thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Thực hành khoa học có thực sự tuân theo khả phi chứng?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Một lý thuyết không thể bị bác bỏ có còn là khoa học?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khả phi chứng của Popper khác tiêu chuẩn mô hình của Kuhn ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Áp dụng khả phi chứng vào tâm lý học hay trí tuệ nhân tạo gặp khó khăn gì?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thuyết khả phi chứng**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Khả phi chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giả thuyết** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phản chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phân định** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tiến bộ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phỏng đoán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Karl Popper**\n- **Imre Lakatos**\n- **Thomas Kuhn**\n- **Paul Feyerabend**\n- **Alan Chalmers**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Popper — The Logic of Scientific Discovery*\n- *Popper — Conjectures and Refutations*\n- *Chalmers — What Is This Thing Called Science?*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Khả phi chứng, Giả thuyết, Phản chứng và Phân định, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học khoa học, Phương pháp luận khoa học và Quy nạp.\n\n## Điều cần ghi nhớ\n\n- **Thuyết khả phi chứng** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Khả phi chứng, Giả thuyết và Phản chứng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học khoa học, Phương pháp luận khoa học và Quy nạp, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học khoa học\n- Phương pháp luận khoa học\n- Quy nạp\n"
+    },
+    {
+      "id": "mo-hinh-va-thuc-tai",
+      "name": "Mô hình & Thực tại",
+      "en": "Models and Reality",
+      "summary": "Tranh luận hiện thực luận – phản hiện thực luận về việc lý thuyết khoa học có mô tả thực tại hay chỉ là công cụ dự đoán.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Các thực thể không quan sát được như electron có thực?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thành công của khoa học có chứng minh hiện thực luận?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Mô hình khoa học có phải là bản sao của thế giới?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Tranh luận về thực thể không quan sát được đã thay đổi thế nào từ van Fraassen đến Hacking và Putnam?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Mô hình theo Giere khác với quan niệm mô hình như hư cấu của van Fraassen ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khi các mô hình khí hậu cho kết quả khác nhau, 'tương đương kinh nghiệm' gợi ý ta nên chọn mô hình nào?"
+        }
+      ],
+      "concepts": [
+        "Hiện thực luận",
+        "Phản hiện thực luận",
+        "Không quan sát được",
+        "Mô hình",
+        "Tính đầy đủ",
+        "Tương đương kinh nghiệm"
+      ],
+      "thinkers": [
+        "Bas van Fraassen",
+        "Ian Hacking",
+        "Hilary Putnam",
+        "Nancy Cartwright",
+        "Ronald Giere"
+      ],
+      "texts": [
+        "van Fraassen — The Scientific Image",
+        "Hacking — Representing and Intervening",
+        "Cartwright — How the Laws of Physics Lie"
+      ],
+      "related": [
+        "triet-hoc-khoa-hoc",
+        "triet-hoc-vat-ly",
+        "sieu-hinh-hoc"
+      ],
+      "content": "## Khái quát\n\nTranh luận hiện thực luận – phản hiện thực luận về việc lý thuyết khoa học có mô tả thực tại hay chỉ là công cụ dự đoán.\n\n**Mô hình & Thực tại** (*Models and Reality*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Hiện thực luận, Phản hiện thực luận, Không quan sát được, Mô hình, Tính đầy đủ và Tương đương kinh nghiệm.\n**Triết gia/tác giả tiêu biểu:** Bas van Fraassen, Ian Hacking, Hilary Putnam, Nancy Cartwright và Ronald Giere.\n**Tác phẩm/nguồn gợi ý:** van Fraassen — The Scientific Image, Hacking — Representing and Intervening và Cartwright — How the Laws of Physics Lie.\n**Chủ đề liên quan:** Triết học khoa học, Triết học vật lý và Siêu hình học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Mô hình & Thực tại** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Các thực thể không quan sát được như electron có thực?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Mô hình khoa học có phải là bản sao của thế giới?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Tranh luận về thực thể không quan sát được đã thay đổi thế nào từ van Fraassen đến Hacking và Putnam?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Các thực thể không quan sát được như electron có thực?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thành công của khoa học có chứng minh hiện thực luận?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Mô hình theo Giere khác với quan niệm mô hình như hư cấu của van Fraassen ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khi các mô hình khí hậu cho kết quả khác nhau, 'tương đương kinh nghiệm' gợi ý ta nên chọn mô hình nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Mô hình & Thực tại**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Hiện thực luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phản hiện thực luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Không quan sát được** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mô hình** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính đầy đủ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tương đương kinh nghiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Bas van Fraassen**\n- **Ian Hacking**\n- **Hilary Putnam**\n- **Nancy Cartwright**\n- **Ronald Giere**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *van Fraassen — The Scientific Image*\n- *Hacking — Representing and Intervening*\n- *Cartwright — How the Laws of Physics Lie*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Hiện thực luận, Phản hiện thực luận, Không quan sát được và Mô hình, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học khoa học, Triết học vật lý và Siêu hình học.\n\n## Điều cần ghi nhớ\n\n- **Mô hình & Thực tại** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Hiện thực luận, Phản hiện thực luận và Không quan sát được, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học khoa học, Triết học vật lý và Siêu hình học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học khoa học\n- Triết học vật lý\n- Siêu hình học\n"
+    },
+    {
+      "id": "triet-hoc-toan-hoc",
+      "name": "Triết học toán học",
+      "en": "Philosophy of Mathematics",
+      "summary": "Các lập trường về bản chất của đối tượng toán học: logic luận, hình thức luận, trực giác luận và cấu trúc luận.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Số có tồn tại độc lập với tâm trí?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Toán học được khám phá hay được sáng tạo?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Định lý bất toàn ảnh hưởng đến nền tảng toán học thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Frege đến Russell và Brouwer, các nền tảng toán học đã được dựng lại thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Logic luận, hình thức luận và trực giác luận khác nhau ở điểm nào về bản chất đối tượng toán học?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Áp dụng logic hình thức vào kiểm chứng máy tính và lý luận tập hợp cho thấy điều gì về nền tảng toán học?"
+        }
+      ],
+      "concepts": [
+        "Đối tượng trừu tượng",
+        "Logic luận",
+        "Hình thức luận",
+        "Trực giác luận",
+        "Cấu trúc luận",
+        "Tiên đề"
+      ],
+      "thinkers": [
+        "Plato",
+        "Gottlob Frege",
+        "Bertrand Russell",
+        "L.E.J. Brouwer",
+        "Penelope Maddy"
+      ],
+      "texts": [
+        "Frege — Foundations of Arithmetic",
+        "Russell — Introduction to Mathematical Philosophy",
+        "Benacerraf & Putnam — Philosophy of Mathematics"
+      ],
+      "related": [
+        "logic-hinh-thuc",
+        "tien-nghiem-hau-nghiem",
+        "ton-tai-hoc"
+      ],
+      "content": "## Khái quát\n\nCác lập trường về bản chất của đối tượng toán học: logic luận, hình thức luận, trực giác luận và cấu trúc luận.\n\n**Triết học toán học** (*Philosophy of Mathematics*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Đối tượng trừu tượng, Logic luận, Hình thức luận, Trực giác luận, Cấu trúc luận và Tiên đề.\n**Triết gia/tác giả tiêu biểu:** Plato, Gottlob Frege, Bertrand Russell, L.E.J. Brouwer và Penelope Maddy.\n**Tác phẩm/nguồn gợi ý:** Frege — Foundations of Arithmetic, Russell — Introduction to Mathematical Philosophy và Benacerraf & Putnam — Philosophy of Mathematics.\n**Chủ đề liên quan:** Logic hình thức, Tiên nghiệm & Hậu nghiệm và Tồn tại học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học toán học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Số có tồn tại độc lập với tâm trí?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Số có tồn tại độc lập với tâm trí?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Frege đến Russell và Brouwer, các nền tảng toán học đã được dựng lại thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Toán học được khám phá hay được sáng tạo?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Định lý bất toàn ảnh hưởng đến nền tảng toán học thế nào?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Logic luận, hình thức luận và trực giác luận khác nhau ở điểm nào về bản chất đối tượng toán học?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Áp dụng logic hình thức vào kiểm chứng máy tính và lý luận tập hợp cho thấy điều gì về nền tảng toán học?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học toán học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Đối tượng trừu tượng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Logic luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hình thức luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trực giác luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Cấu trúc luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tiên đề** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plato**\n- **Gottlob Frege**\n- **Bertrand Russell**\n- **L.E.J. Brouwer**\n- **Penelope Maddy**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Frege — Foundations of Arithmetic*\n- *Russell — Introduction to Mathematical Philosophy*\n- *Benacerraf & Putnam — Philosophy of Mathematics*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Đối tượng trừu tượng, Logic luận, Hình thức luận và Trực giác luận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Logic hình thức, Tiên nghiệm & Hậu nghiệm và Tồn tại học.\n\n## Điều cần ghi nhớ\n\n- **Triết học toán học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Đối tượng trừu tượng, Logic luận và Hình thức luận, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Logic hình thức, Tiên nghiệm & Hậu nghiệm và Tồn tại học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Logic hình thức\n- Tiên nghiệm & Hậu nghiệm\n- Tồn tại học\n"
+    },
+    {
+      "id": "triet-hoc-vat-ly",
+      "name": "Triết học vật lý",
+      "en": "Philosophy of Physics",
+      "summary": "Các vấn đề triết học trong vật lý hiện đại: thời gian, không gian, nhân quả, lượng tử và vũ trụ học.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Cơ học lượng tử có bác bỏ quyết định luận?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Thời gian có tồn tại độc lập với vũ trụ?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Các hằng số vật lý có giải thích được sự sống?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ cơ học Newton đến thuyết tương đối và cơ học lượng tử, khung khái niệm về vật lý đổi ra sao?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nguyên lý bất định của Heisenberg chỉ giới hạn nhận thức hay bản thân hiện tượng?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Không – thời gian của Einstein khác với cách Rovelli tái cấu trúc trong 'The Order of Time' thế nào?"
+        }
+      ],
+      "concepts": [
+        "Không – thời gian",
+        "Lượng tử",
+        "Bất định",
+        "Tương đối",
+        "Vũ trụ",
+        "Quan sát"
+      ],
+      "thinkers": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Niels Bohr",
+        "Werner Heisenberg",
+        "Carlo Rovelli"
+      ],
+      "texts": [
+        "Einstein — Relativity",
+        "Heisenberg — Physics and Philosophy",
+        "Rovelli — The Order of Time"
+      ],
+      "related": [
+        "thoi-gian-khong-gian",
+        "thuyet-quyet-dinh",
+        "triet-hoc-khoa-hoc"
+      ],
+      "content": "## Khái quát\n\nCác vấn đề triết học trong vật lý hiện đại: thời gian, không gian, nhân quả, lượng tử và vũ trụ học.\n\n**Triết học vật lý** (*Philosophy of Physics*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Không – thời gian, Lượng tử, Bất định, Tương đối, Vũ trụ và Quan sát.\n**Triết gia/tác giả tiêu biểu:** Isaac Newton, Albert Einstein, Niels Bohr, Werner Heisenberg và Carlo Rovelli.\n**Tác phẩm/nguồn gợi ý:** Einstein — Relativity, Heisenberg — Physics and Philosophy và Rovelli — The Order of Time.\n**Chủ đề liên quan:** Thời gian & Không gian, Thuyết quyết định và Triết học khoa học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học vật lý** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cơ học lượng tử có bác bỏ quyết định luận?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Thời gian có tồn tại độc lập với vũ trụ?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ cơ học Newton đến thuyết tương đối và cơ học lượng tử, khung khái niệm về vật lý đổi ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Cơ học lượng tử có bác bỏ quyết định luận?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nguyên lý bất định của Heisenberg chỉ giới hạn nhận thức hay bản thân hiện tượng?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Không – thời gian của Einstein khác với cách Rovelli tái cấu trúc trong 'The Order of Time' thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Các hằng số vật lý có giải thích được sự sống?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học vật lý**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Không – thời gian** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lượng tử** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bất định** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tương đối** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vũ trụ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quan sát** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Isaac Newton**\n- **Albert Einstein**\n- **Niels Bohr**\n- **Werner Heisenberg**\n- **Carlo Rovelli**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Einstein — Relativity*\n- *Heisenberg — Physics and Philosophy*\n- *Rovelli — The Order of Time*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Không – thời gian, Lượng tử, Bất định và Tương đối, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Thời gian & Không gian, Thuyết quyết định và Triết học khoa học.\n\n## Điều cần ghi nhớ\n\n- **Triết học vật lý** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Không – thời gian, Lượng tử và Bất định, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Thời gian & Không gian, Thuyết quyết định và Triết học khoa học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Thời gian & Không gian\n- Thuyết quyết định\n- Triết học khoa học\n"
+    },
+    {
+      "id": "triet-hoc-sinh-hoc",
+      "name": "Triết học sinh học",
+      "en": "Philosophy of Biology",
+      "summary": "Các câu hỏi về khái niệm loài, tiến hóa, chức năng sinh học, gen và mối quan hệ giữa sinh học với xã hội.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Loài là một phạm trù tự nhiên hay quy ước?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Chọn lọc tự nhiên có mục đích không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Giải thích chức năng sinh học khác giải thích nhân quả thế nào?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Khái niệm gen trong 'The Selfish Gene' khác với cách di truyền học hiện đại hiểu gen như thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ chọn lọc tự nhiên của Darwin đến tranh luận tiến hóa từng bước của Gould, lịch sử tiến hóa đã đổi ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Chọn lọc tự nhiên có được dùng để giải thích hành vi xã hội của con người không?"
+        }
+      ],
+      "concepts": [
+        "Loài",
+        "Chọn lọc tự nhiên",
+        "Chức năng",
+        "Gen",
+        "Tiến hóa",
+        "Quy giản"
+      ],
+      "thinkers": [
+        "Charles Darwin",
+        "Ernst Mayr",
+        "Richard Dawkins",
+        "Stephen Jay Gould",
+        "Elliott Sober"
+      ],
+      "texts": [
+        "Darwin — On the Origin of Species",
+        "Dawkins — The Selfish Gene",
+        "Sober — Philosophy of Biology"
+      ],
+      "related": [
+        "triet-hoc-khoa-hoc",
+        "van-de-tam-than",
+        "dao-duc-sinh-hoc"
+      ],
+      "content": "## Khái quát\n\nCác câu hỏi về khái niệm loài, tiến hóa, chức năng sinh học, gen và mối quan hệ giữa sinh học với xã hội.\n\n**Triết học sinh học** (*Philosophy of Biology*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Loài, Chọn lọc tự nhiên, Chức năng, Gen, Tiến hóa và Quy giản.\n**Triết gia/tác giả tiêu biểu:** Charles Darwin, Ernst Mayr, Richard Dawkins, Stephen Jay Gould và Elliott Sober.\n**Tác phẩm/nguồn gợi ý:** Darwin — On the Origin of Species, Dawkins — The Selfish Gene và Sober — Philosophy of Biology.\n**Chủ đề liên quan:** Triết học khoa học, Vấn đề tâm – thân và Đạo đức sinh học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học sinh học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Loài là một phạm trù tự nhiên hay quy ước?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Khái niệm gen trong 'The Selfish Gene' khác với cách di truyền học hiện đại hiểu gen như thế nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ chọn lọc tự nhiên của Darwin đến tranh luận tiến hóa từng bước của Gould, lịch sử tiến hóa đã đổi ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Loài là một phạm trù tự nhiên hay quy ước?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Chọn lọc tự nhiên có mục đích không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Giải thích chức năng sinh học khác giải thích nhân quả thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Chọn lọc tự nhiên có được dùng để giải thích hành vi xã hội của con người không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học sinh học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Loài** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chọn lọc tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chức năng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Gen** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tiến hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy giản** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Charles Darwin**\n- **Ernst Mayr**\n- **Richard Dawkins**\n- **Stephen Jay Gould**\n- **Elliott Sober**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Darwin — On the Origin of Species*\n- *Dawkins — The Selfish Gene*\n- *Sober — Philosophy of Biology*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Loài, Chọn lọc tự nhiên, Chức năng và Gen, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học khoa học, Vấn đề tâm – thân và Đạo đức sinh học.\n\n## Điều cần ghi nhớ\n\n- **Triết học sinh học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Loài, Chọn lọc tự nhiên và Chức năng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học khoa học, Vấn đề tâm – thân và Đạo đức sinh học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học khoa học\n- Vấn đề tâm – thân\n- Đạo đức sinh học\n"
+    },
+    {
+      "id": "triet-hoc-cong-nghe",
+      "name": "Triết học công nghệ",
+      "en": "Philosophy of Technology",
+      "summary": "Nghiên cứu bản chất của công nghệ, quan hệ giữa con người và máy móc, cùng những biến đổi xã hội do công nghệ gây ra.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Công nghệ có trung lập về giá trị?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Công nghệ định hình con người và xã hội thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Tự động hóa có đe dọa phẩm giá và ý nghĩa lao động?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Heidegger đến Feenberg, cách hiểu bản chất công nghệ đã chuyển dịch thế nào?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Khái niệm 'khung lồng' (Gestell) của Heidegger có còn giải thích được công nghệ số không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Quan niệm 'nhân – máy' khác với lý thuyết phê phán của Feenberg về công nghệ ở điểm nào?"
+        }
+      ],
+      "concepts": [
+        "Công nghệ",
+        "Trung lập",
+        "Quyết định luận công nghệ",
+        "Nhân – máy",
+        "Tự động hóa",
+        "Đổi mới"
+      ],
+      "thinkers": [
+        "Martin Heidegger",
+        "Jacques Ellul",
+        "Langdon Winner",
+        "Don Ihde",
+        "Andrew Feenberg"
+      ],
+      "texts": [
+        "Heidegger — The Question Concerning Technology",
+        "Ellul — The Technological Society",
+        "Ihde — Technology and the Lifeworld"
+      ],
+      "related": [
+        "dao-duc-ai-cong-nghe",
+        "tri-tue-nhan-tao-va-tam-tri",
+        "triet-hoc-van-hoa"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất của công nghệ, quan hệ giữa con người và máy móc, cùng những biến đổi xã hội do công nghệ gây ra.\n\n**Triết học công nghệ** (*Philosophy of Technology*) thuộc nhánh **Logic, Ngôn ngữ & Khoa học**.\nTrong bản đồ này, nhánh đó được hiểu là: Cấu trúc của lập luận, ý nghĩa ngôn ngữ và nền tảng triết học của khoa học, toán học, công nghệ.\n\n**Trục khái niệm:** Công nghệ, Trung lập, Quyết định luận công nghệ, Nhân – máy, Tự động hóa và Đổi mới.\n**Triết gia/tác giả tiêu biểu:** Martin Heidegger, Jacques Ellul, Langdon Winner, Don Ihde và Andrew Feenberg.\n**Tác phẩm/nguồn gợi ý:** Heidegger — The Question Concerning Technology, Ellul — The Technological Society và Ihde — Technology and the Lifeworld.\n**Chủ đề liên quan:** Đạo đức AI & Công nghệ, Trí tuệ nhân tạo & Tâm trí và Triết học văn hóa.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học công nghệ** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Công nghệ có trung lập về giá trị?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Công nghệ định hình con người và xã hội thế nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Heidegger đến Feenberg, cách hiểu bản chất công nghệ đã chuyển dịch thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Công nghệ có trung lập về giá trị?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Khái niệm 'khung lồng' (Gestell) của Heidegger có còn giải thích được công nghệ số không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Quan niệm 'nhân – máy' khác với lý thuyết phê phán của Feenberg về công nghệ ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Tự động hóa có đe dọa phẩm giá và ý nghĩa lao động?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học công nghệ**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Công nghệ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trung lập** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quyết định luận công nghệ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân – máy** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự động hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đổi mới** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Martin Heidegger**\n- **Jacques Ellul**\n- **Langdon Winner**\n- **Don Ihde**\n- **Andrew Feenberg**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Heidegger — The Question Concerning Technology*\n- *Ellul — The Technological Society*\n- *Ihde — Technology and the Lifeworld*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Công nghệ, Trung lập, Quyết định luận công nghệ và Nhân – máy, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Đạo đức AI & Công nghệ, Trí tuệ nhân tạo & Tâm trí và Triết học văn hóa.\n\n## Điều cần ghi nhớ\n\n- **Triết học công nghệ** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Công nghệ, Trung lập và Quyết định luận công nghệ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Đạo đức AI & Công nghệ, Trí tuệ nhân tạo & Tâm trí và Triết học văn hóa, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Đạo đức AI & Công nghệ\n- Trí tuệ nhân tạo & Tâm trí\n- Triết học văn hóa\n"
+    }
+  ]
+}

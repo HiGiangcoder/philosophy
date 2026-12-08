@@ -1,0 +1,109 @@
+#!/usr/bin/env bash
+# ---------------------------------------------------------------------------
+# Atlas Triết học — build & chạy bằng Docker
+#
+#   bash run              # build + chạy nền, in địa chỉ
+#   bash run logs         # xem log
+#   bash run restart      # build lại + khởi động lại
+#   bash run down         # dừng và xóa container
+#   bash run status       # trạng thái container
+# ---------------------------------------------------------------------------
+set -euo pipefail
+cd "$(dirname "$0")"
+
+env_file_value() {
+  [ -f .env ] || return 0
+  grep -E "^${1}=" .env | head -n 1 | cut -d= -f2- | tr -d "\"'" | tr -d '\r' || true
+}
+
+PORT="${PORT:-$(env_file_value PORT)}"
+PORT="${PORT:-8787}"
+
+ACTION="${1:-up}"
+
+if ! command -v docker >/dev/null 2>&1; then
+  echo "✖ Không tìm thấy docker. Hãy cài Docker trước." >&2
+  exit 1
+fi
+
+if docker compose version >/dev/null 2>&1; then
+  COMPOSE=(docker compose)
+elif command -v docker-compose >/dev/null 2>&1; then
+  COMPOSE=(docker-compose)
+else
+  echo "✖ Không tìm thấy Docker Compose (plugin hoặc docker-compose)." >&2
+  exit 1
+fi
+
+compose() {
+  "${COMPOSE[@]}" "$@"
+}
+
+port_busy() {
+  if command -v ss >/dev/null 2>&1; then
+    ss -ltn 2>/dev/null | grep -Eq "[:.]${PORT}[[:space:]]"
+  else
+    (exec 3<>"/dev/tcp/127.0.0.1/${PORT}") >/dev/null 2>&1 && return 0 || return 1
+  fi
+}
+
+wait_health() {
+  local tries=60
+  while [ "$tries" -gt 0 ]; do
+    if curl -fsS --max-time 2 "http://127.0.0.1:${PORT}/api/health" >/dev/null 2>&1; then
+      return 0
+    fi
+    tries=$((tries - 1))
+    sleep 1
+  done
+  return 1
+}
+
+case "$ACTION" in
+  up|start)
+    if [ -z "$(compose ps --status running -q 2>/dev/null || true)" ] && port_busy; then
+      echo "✖ Cổng ${PORT} đang được dùng. Đặt cổng khác, ví dụ: PORT=8788 bash run" >&2
+      exit 1
+    fi
+
+    echo "Φ Đang build Atlas Triết học (lần đầu có thể mất vài phút)…"
+    compose up -d --build
+
+    echo "Φ Đang chờ web khởi động…"
+    if ! wait_health; then
+      echo "✖ Web chưa phản hồi. Xem log: bash run logs" >&2
+      compose ps || true
+      exit 1
+    fi
+
+    echo
+    echo "  Φ Atlas Triết học đã sẵn sàng"
+    echo "  → Web:   http://localhost:${PORT}"
+    echo "  → Chế độ: đọc (không cần API key)"
+    echo
+    echo "  Xem log: bash run logs   ·   Dừng: bash run down"
+    ;;
+
+  down|stop)
+    compose down
+    echo "Φ Đã dừng Atlas Triết học."
+    ;;
+
+  restart)
+    compose down
+    bash "$0" up
+    ;;
+
+  logs)
+    compose logs -f --tail=200
+    ;;
+
+  status|ps)
+    compose ps
+    ;;
+
+  *)
+    echo "Dùng: bash run [up|down|restart|logs|status]" >&2
+    exit 1
+    ;;
+esac

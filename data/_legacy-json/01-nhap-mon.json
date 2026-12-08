@@ -1,0 +1,599 @@
+{
+  "id": "nhap-mon",
+  "order": 1,
+  "name": "Nhập môn & Phương pháp",
+  "en": "Foundations & Method",
+  "icon": "◈",
+  "description": "Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.",
+  "topics": [
+    {
+      "id": "triet-hoc-la-gi",
+      "name": "Triết học là gì?",
+      "en": "What is Philosophy?",
+      "summary": "Triết học là hoạt động tư duy phê phán về những câu hỏi nền tảng nhất của tồn tại, tri thức, giá trị và ý nghĩa — những câu hỏi mà khoa học thực nghiệm không thể tự mình trả lời trọn vẹn.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Điều gì phân biệt câu hỏi triết học với câu hỏi khoa học hay tôn giáo?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Triết học có tiến bộ không, và tiến bộ của nó khác tiến bộ khoa học thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Vì sao con người vẫn cần triết học trong thời đại chuyên môn hóa?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ thaumazein của Socrates đến tự phản tỉnh trong Metaphysics I của Aristotle, triết học đã tự định nghĩa lại ra sao?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Jaspers xem triết học là hiểu các ranh giới tồn tại, còn Heidegger đặt câu hỏi về chính nghĩa của 'triết học' — hai cách hiểu này khác nhau thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Triết học phân tích và triết học lục địa cùng trả lời một câu hỏi siêu hình nhưng đi theo những hướng khác nhau thế nào?"
+        }
+      ],
+      "concepts": [
+        "Ngạc nhiên (thaumazein)",
+        "Phê phán",
+        "Tính nền tảng",
+        "Tự phản tỉnh",
+        "Tính phổ quát"
+      ],
+      "thinkers": [
+        "Socrates",
+        "Plato",
+        "Aristotle",
+        "Karl Jaspers",
+        "Martin Heidegger"
+      ],
+      "texts": [
+        "Plato — Apology",
+        "Aristotle — Metaphysics I",
+        "Karl Jaspers — Way to Wisdom"
+      ],
+      "related": [
+        "phuong-phap-triet-hoc",
+        "sieu-hinh-hoc",
+        "nhan-thuc-luan"
+      ],
+      "content": "## Khái quát\n\nTriết học là hoạt động tư duy phê phán về những câu hỏi nền tảng nhất của tồn tại, tri thức, giá trị và ý nghĩa — những câu hỏi mà khoa học thực nghiệm không thể tự mình trả lời trọn vẹn.\n\n**Triết học là gì?** (*What is Philosophy?*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Ngạc nhiên (thaumazein), Phê phán, Tính nền tảng, Tự phản tỉnh và Tính phổ quát.\n**Triết gia/tác giả tiêu biểu:** Socrates, Plato, Aristotle, Karl Jaspers và Martin Heidegger.\n**Tác phẩm/nguồn gợi ý:** Plato — Apology, Aristotle — Metaphysics I và Karl Jaspers — Way to Wisdom.\n**Chủ đề liên quan:** Phương pháp triết học, Siêu hình học và Nhận thức luận.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học là gì?** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Điều gì phân biệt câu hỏi triết học với câu hỏi khoa học hay tôn giáo?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Điều gì phân biệt câu hỏi triết học với câu hỏi khoa học hay tôn giáo?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ thaumazein của Socrates đến tự phản tỉnh trong Metaphysics I của Aristotle, triết học đã tự định nghĩa lại ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Jaspers xem triết học là hiểu các ranh giới tồn tại, còn Heidegger đặt câu hỏi về chính nghĩa của 'triết học' — hai cách hiểu này khác nhau thế nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Triết học có tiến bộ không, và tiến bộ của nó khác tiến bộ khoa học thế nào?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Triết học phân tích và triết học lục địa cùng trả lời một câu hỏi siêu hình nhưng đi theo những hướng khác nhau thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Vì sao con người vẫn cần triết học trong thời đại chuyên môn hóa?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học là gì?**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ngạc nhiên (thaumazein)** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phê phán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính nền tảng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự phản tỉnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính phổ quát** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Socrates**\n- **Plato**\n- **Aristotle**\n- **Karl Jaspers**\n- **Martin Heidegger**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plato — Apology*\n- *Aristotle — Metaphysics I*\n- *Karl Jaspers — Way to Wisdom*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ngạc nhiên (thaumazein), Phê phán, Tính nền tảng và Tự phản tỉnh, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Phương pháp triết học, Siêu hình học và Nhận thức luận.\n\n## Điều cần ghi nhớ\n\n- **Triết học là gì?** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ngạc nhiên (thaumazein), Phê phán và Tính nền tảng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Phương pháp triết học, Siêu hình học và Nhận thức luận, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Phương pháp triết học\n- Siêu hình học\n- Nhận thức luận\n"
+    },
+    {
+      "id": "phuong-phap-triet-hoc",
+      "name": "Phương pháp triết học",
+      "en": "Philosophical Method",
+      "summary": "Các cách tiếp cận có kỷ luật để làm triết học: phân tích khái niệm, lập luận hình thức, hiện tượng học, thông diễn học, biện chứng và tư duy so sánh.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Phân tích khái niệm khác gì với định nghĩa từ điển?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khi nào nên dùng phương pháp phân tích, khi nào dùng phương pháp hiện tượng học?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Có một phương pháp triết học duy nhất đúng không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Discourse on Method của Descartes đến Philosophical Investigations của Wittgenstein, tiêu chuẩn 'rõ ràng và chắc chắn' đã đổi thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Aristotle xây lập luận bằng tranh biện có cấu trúc, còn Wittgenstein phủ nhận phép lập luận theo tiền đề — hai lập trường này đối lập thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Descartes trong Discourse on Method và Wittgenstein trong Philosophical Investigations định nghĩa 'phương pháp' khác nhau ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Một câu hỏi về nghĩa vụ luân lý sẽ được phân tích khái niệm, thông diễn và biện chứng giải quyết khác nhau ra sao?"
+        }
+      ],
+      "concepts": [
+        "Phân tích khái niệm",
+        "Lập luận",
+        "Epoché",
+        "Thông diễn",
+        "Biện chứng",
+        "Suy luận mẫu mực"
+      ],
+      "thinkers": [
+        "Socrates",
+        "Aristotle",
+        "René Descartes",
+        "Edmund Husserl",
+        "Ludwig Wittgenstein"
+      ],
+      "texts": [
+        "Descartes — Discourse on Method",
+        "Wittgenstein — Philosophical Investigations",
+        "Husserl — Cartesian Meditations"
+      ],
+      "related": [
+        "logic-hoc",
+        "hien-tuong-hoc",
+        "thong-dien-hoc",
+        "bien-chung-phap"
+      ],
+      "content": "## Khái quát\n\nCác cách tiếp cận có kỷ luật để làm triết học: phân tích khái niệm, lập luận hình thức, hiện tượng học, thông diễn học, biện chứng và tư duy so sánh.\n\n**Phương pháp triết học** (*Philosophical Method*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Phân tích khái niệm, Lập luận, Epoché, Thông diễn, Biện chứng và Suy luận mẫu mực.\n**Triết gia/tác giả tiêu biểu:** Socrates, Aristotle, René Descartes, Edmund Husserl và Ludwig Wittgenstein.\n**Tác phẩm/nguồn gợi ý:** Descartes — Discourse on Method, Wittgenstein — Philosophical Investigations và Husserl — Cartesian Meditations.\n**Chủ đề liên quan:** Logic học, Hiện tượng học, Thông diễn học và Biện chứng pháp.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Phương pháp triết học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Phân tích khái niệm khác gì với định nghĩa từ điển?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Phân tích khái niệm khác gì với định nghĩa từ điển?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Discourse on Method của Descartes đến Philosophical Investigations của Wittgenstein, tiêu chuẩn 'rõ ràng và chắc chắn' đã đổi thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Aristotle xây lập luận bằng tranh biện có cấu trúc, còn Wittgenstein phủ nhận phép lập luận theo tiền đề — hai lập trường này đối lập thế nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Có một phương pháp triết học duy nhất đúng không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khi nào nên dùng phương pháp phân tích, khi nào dùng phương pháp hiện tượng học?\n- Descartes trong Discourse on Method và Wittgenstein trong Philosophical Investigations định nghĩa 'phương pháp' khác nhau ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Một câu hỏi về nghĩa vụ luân lý sẽ được phân tích khái niệm, thông diễn và biện chứng giải quyết khác nhau ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Phương pháp triết học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Phân tích khái niệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lập luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Epoché** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thông diễn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biện chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Suy luận mẫu mực** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Socrates**\n- **Aristotle**\n- **René Descartes**\n- **Edmund Husserl**\n- **Ludwig Wittgenstein**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Descartes — Discourse on Method*\n- *Wittgenstein — Philosophical Investigations*\n- *Husserl — Cartesian Meditations*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Phân tích khái niệm, Lập luận, Epoché và Thông diễn, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Logic học, Hiện tượng học, Thông diễn học và Biện chứng pháp.\n\n## Điều cần ghi nhớ\n\n- **Phương pháp triết học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Phân tích khái niệm, Lập luận và Epoché, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Logic học, Hiện tượng học và Thông diễn học, ..., nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Logic học\n- Hiện tượng học\n- Thông diễn học\n- Biện chứng pháp\n"
+    },
+    {
+      "id": "logic-hoc",
+      "name": "Logic học",
+      "en": "Logic",
+      "summary": "Nghiên cứu các nguyên tắc của lập luận đúng: cấu trúc của suy luận, tính hợp lệ, tính đúng đắn và các lỗi ngụy biện.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Sự khác nhau giữa suy luận hợp lệ và suy luận có kết luận đúng là gì?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Logic hình thức có thể mô tả toàn bộ tư duy con người không?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Logic có phải là quy luật của thế giới hay chỉ là quy ước của ngôn ngữ?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ tam đoạn luận trong Prior Analytics của Aristotle đến các nguyên lý bất toàn của Gödel, biên giới lập luận hình thức đã dịch chuyển thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Logic hình thức xử lý một lập luận ngụy biện khác gì so với cách phân tích thực nghiệm của tư duy phản biện?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khi kiểm tra một lập luận về chính sách công bằng, tính hợp lệ, tính đúng đắn và hệ tiền đề được dùng ra sao?"
+        }
+      ],
+      "concepts": [
+        "Mệnh đề",
+        "Tam đoạn luận",
+        "Tính hợp lệ",
+        "Tính đúng đắn",
+        "Ngụy biện",
+        "Hệ tiên đề"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Gottlob Frege",
+        "Bertrand Russell",
+        "Kurt Gödel",
+        "Susan Haack"
+      ],
+      "texts": [
+        "Aristotle — Prior Analytics",
+        "Frege — Begriffsschrift",
+        "Russell & Whitehead — Principia Mathematica"
+      ],
+      "related": [
+        "logic-hinh-thuc",
+        "triet-hoc-ngon-ngu",
+        "tu-duy-phan-bien"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu các nguyên tắc của lập luận đúng: cấu trúc của suy luận, tính hợp lệ, tính đúng đắn và các lỗi ngụy biện.\n\n**Logic học** (*Logic*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Mệnh đề, Tam đoạn luận, Tính hợp lệ, Tính đúng đắn, Ngụy biện và Hệ tiên đề.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Gottlob Frege, Bertrand Russell, Kurt Gödel và Susan Haack.\n**Tác phẩm/nguồn gợi ý:** Aristotle — Prior Analytics, Frege — Begriffsschrift và Russell & Whitehead — Principia Mathematica.\n**Chủ đề liên quan:** Logic hình thức, Triết học ngôn ngữ và Tư duy phản biện.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Logic học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Sự khác nhau giữa suy luận hợp lệ và suy luận có kết luận đúng là gì?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Sự khác nhau giữa suy luận hợp lệ và suy luận có kết luận đúng là gì?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ tam đoạn luận trong Prior Analytics của Aristotle đến các nguyên lý bất toàn của Gödel, biên giới lập luận hình thức đã dịch chuyển thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Logic có phải là quy luật của thế giới hay chỉ là quy ước của ngôn ngữ?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Logic hình thức có thể mô tả toàn bộ tư duy con người không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Logic hình thức xử lý một lập luận ngụy biện khác gì so với cách phân tích thực nghiệm của tư duy phản biện?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khi kiểm tra một lập luận về chính sách công bằng, tính hợp lệ, tính đúng đắn và hệ tiền đề được dùng ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Logic học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Mệnh đề** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tam đoạn luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính hợp lệ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính đúng đắn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ngụy biện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hệ tiên đề** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Gottlob Frege**\n- **Bertrand Russell**\n- **Kurt Gödel**\n- **Susan Haack**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aristotle — Prior Analytics*\n- *Frege — Begriffsschrift*\n- *Russell & Whitehead — Principia Mathematica*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Mệnh đề, Tam đoạn luận, Tính hợp lệ và Tính đúng đắn, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Logic hình thức, Triết học ngôn ngữ và Tư duy phản biện.\n\n## Điều cần ghi nhớ\n\n- **Logic học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Mệnh đề, Tam đoạn luận và Tính hợp lệ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Logic hình thức, Triết học ngôn ngữ và Tư duy phản biện, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Logic hình thức\n- Triết học ngôn ngữ\n- Tư duy phản biện\n"
+    },
+    {
+      "id": "bien-chung-phap",
+      "name": "Biện chứng pháp",
+      "en": "Dialectics",
+      "summary": "Phương pháp tư duy qua mâu thuẫn và đối lập: từ đối thoại Socrate đến biện chứng Hegel và chủ nghĩa duy vật biện chứng Marx.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Mâu thuẫn biện chứng có vi phạm logic hình thức không?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Biện chứng Hegel là phương pháp, bản thể học hay cả hai?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Phép biện chứng duy vật khác biện chứng duy tâm ở điểm nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Heraclitus qua Hegel đến Marx và Lenin, mô hình chính đề – phản đề – hợp đề được vận dụng vào những đối tượng khác nhau ra sao?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Biện chứng của Adorno trong Negative Dialectics khác biện chứng Hegel ở chỗ nào khi cả hai đều lấy mâu thuẫn làm động lực?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khi dùng biện chứng để phân tích một xung đột xã hội cụ thể, vai trò của tổng thể và lịch sử buộc người phân tích phải theo dõi điều gì?"
+        }
+      ],
+      "concepts": [
+        "Chính đề – phản đề – hợp đề",
+        "Phủ định của phủ định",
+        "Mâu thuẫn",
+        "Tổng thể",
+        "Lịch sử"
+      ],
+      "thinkers": [
+        "Heraclitus",
+        "G.W.F. Hegel",
+        "Karl Marx",
+        "Theodor Adorno",
+        "Vladimir Lenin"
+      ],
+      "texts": [
+        "Hegel — Phenomenology of Spirit",
+        "Marx — Capital (afterword)",
+        "Adorno — Negative Dialectics"
+      ],
+      "related": [
+        "hegel-bien-chung",
+        "chu-nghia-marx",
+        "ly-thuyet-phe-phan"
+      ],
+      "content": "## Khái quát\n\nPhương pháp tư duy qua mâu thuẫn và đối lập: từ đối thoại Socrate đến biện chứng Hegel và chủ nghĩa duy vật biện chứng Marx.\n\n**Biện chứng pháp** (*Dialectics*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Chính đề – phản đề – hợp đề, Phủ định của phủ định, Mâu thuẫn, Tổng thể và Lịch sử.\n**Triết gia/tác giả tiêu biểu:** Heraclitus, G.W.F. Hegel, Karl Marx, Theodor Adorno và Vladimir Lenin.\n**Tác phẩm/nguồn gợi ý:** Hegel — Phenomenology of Spirit, Marx — Capital (afterword) và Adorno — Negative Dialectics.\n**Chủ đề liên quan:** Hegel & Biện chứng, Chủ nghĩa Marx và Lý thuyết phê phán.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Biện chứng pháp** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Mâu thuẫn biện chứng có vi phạm logic hình thức không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Biện chứng Hegel là phương pháp, bản thể học hay cả hai?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Heraclitus qua Hegel đến Marx và Lenin, mô hình chính đề – phản đề – hợp đề được vận dụng vào những đối tượng khác nhau ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Phép biện chứng duy vật khác biện chứng duy tâm ở điểm nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Mâu thuẫn biện chứng có vi phạm logic hình thức không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Biện chứng của Adorno trong Negative Dialectics khác biện chứng Hegel ở chỗ nào khi cả hai đều lấy mâu thuẫn làm động lực?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khi dùng biện chứng để phân tích một xung đột xã hội cụ thể, vai trò của tổng thể và lịch sử buộc người phân tích phải theo dõi điều gì?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Biện chứng pháp**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Chính đề – phản đề – hợp đề** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phủ định của phủ định** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mâu thuẫn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tổng thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lịch sử** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Heraclitus**\n- **G.W.F. Hegel**\n- **Karl Marx**\n- **Theodor Adorno**\n- **Vladimir Lenin**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Hegel — Phenomenology of Spirit*\n- *Marx — Capital (afterword)*\n- *Adorno — Negative Dialectics*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Chính đề – phản đề – hợp đề, Phủ định của phủ định, Mâu thuẫn và Tổng thể, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Hegel & Biện chứng, Chủ nghĩa Marx và Lý thuyết phê phán.\n\n## Điều cần ghi nhớ\n\n- **Biện chứng pháp** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Chính đề – phản đề – hợp đề, Phủ định của phủ định và Mâu thuẫn, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Hegel & Biện chứng, Chủ nghĩa Marx và Lý thuyết phê phán, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Hegel & Biện chứng\n- Chủ nghĩa Marx\n- Lý thuyết phê phán\n"
+    },
+    {
+      "id": "thong-dien-hoc",
+      "name": "Thông diễn học",
+      "en": "Hermeneutics",
+      "summary": "Triết học về sự hiểu và diễn giải văn bản, hành động, truyền thống và chính sự tồn tại của con người.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Có thể hiểu một văn bản độc lập với bối cảnh lịch sử của nó không?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Vòng tròn thông diễn có phải là một lỗi logic hay là điều kiện của sự hiểu?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hiểu một người khác có đòi hỏi sự đồng cảm hay chỉ cần phương pháp?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Schleiermacher và Dilthey đến Gadamer trong Truth and Method, khái niệm 'chân trời' đã đổi nghĩa qua các thế hệ thế nào?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Vòng tròn thông diễn có nguy cơ trở thành cái cớ bảo vệ ý kiến sẵn có của người đọc không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Sáp nhập chân trời của Gadamer khác epoché của Husserl ở điểm nào: hai cách xử lý ý nghĩa có đối lập không?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khi đọc một bài phê bình văn hóa hiện đại, tiền kiến và ý nghĩa ứng dụng chi phối việc hiểu như thế nào?"
+        }
+      ],
+      "concepts": [
+        "Vòng tròn thông diễn",
+        "Chân trời",
+        "Tiền kiến",
+        "Sáp nhập chân trời",
+        "Ý nghĩa và ứng dụng"
+      ],
+      "thinkers": [
+        "Friedrich Schleiermacher",
+        "Wilhelm Dilthey",
+        "Hans-Georg Gadamer",
+        "Paul Ricoeur",
+        "Martin Heidegger"
+      ],
+      "texts": [
+        "Gadamer — Truth and Method",
+        "Ricoeur — Hermeneutics and the Human Sciences",
+        "Dilthey — Selected Writings"
+      ],
+      "related": [
+        "hien-tuong-hoc",
+        "triet-hoc-ngon-ngu",
+        "triet-hoc-lich-su"
+      ],
+      "content": "## Khái quát\n\nTriết học về sự hiểu và diễn giải văn bản, hành động, truyền thống và chính sự tồn tại của con người.\n\n**Thông diễn học** (*Hermeneutics*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Vòng tròn thông diễn, Chân trời, Tiền kiến, Sáp nhập chân trời và Ý nghĩa và ứng dụng.\n**Triết gia/tác giả tiêu biểu:** Friedrich Schleiermacher, Wilhelm Dilthey, Hans-Georg Gadamer, Paul Ricoeur và Martin Heidegger.\n**Tác phẩm/nguồn gợi ý:** Gadamer — Truth and Method, Ricoeur — Hermeneutics and the Human Sciences và Dilthey — Selected Writings.\n**Chủ đề liên quan:** Hiện tượng học, Triết học ngôn ngữ và Triết học lịch sử.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thông diễn học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Có thể hiểu một văn bản độc lập với bối cảnh lịch sử của nó không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Vòng tròn thông diễn có phải là một lỗi logic hay là điều kiện của sự hiểu?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Schleiermacher và Dilthey đến Gadamer trong Truth and Method, khái niệm 'chân trời' đã đổi nghĩa qua các thế hệ thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hiểu một người khác có đòi hỏi sự đồng cảm hay chỉ cần phương pháp?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Có thể hiểu một văn bản độc lập với bối cảnh lịch sử của nó không?\n- Vòng tròn thông diễn có nguy cơ trở thành cái cớ bảo vệ ý kiến sẵn có của người đọc không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Sáp nhập chân trời của Gadamer khác epoché của Husserl ở điểm nào: hai cách xử lý ý nghĩa có đối lập không?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khi đọc một bài phê bình văn hóa hiện đại, tiền kiến và ý nghĩa ứng dụng chi phối việc hiểu như thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thông diễn học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Vòng tròn thông diễn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chân trời** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tiền kiến** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Sáp nhập chân trời** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý nghĩa và ứng dụng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Friedrich Schleiermacher**\n- **Wilhelm Dilthey**\n- **Hans-Georg Gadamer**\n- **Paul Ricoeur**\n- **Martin Heidegger**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Gadamer — Truth and Method*\n- *Ricoeur — Hermeneutics and the Human Sciences*\n- *Dilthey — Selected Writings*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Vòng tròn thông diễn, Chân trời, Tiền kiến và Sáp nhập chân trời, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Hiện tượng học, Triết học ngôn ngữ và Triết học lịch sử.\n\n## Điều cần ghi nhớ\n\n- **Thông diễn học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Vòng tròn thông diễn, Chân trời và Tiền kiến, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Hiện tượng học, Triết học ngôn ngữ và Triết học lịch sử, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Hiện tượng học\n- Triết học ngôn ngữ\n- Triết học lịch sử\n"
+    },
+    {
+      "id": "hien-tuong-hoc",
+      "name": "Hiện tượng học",
+      "en": "Phenomenology",
+      "summary": "Trường phái mô tả cấu trúc của kinh nghiệm như nó tự hiện ra với ý thức, đặt trong ngoặc giả định về thế giới khách quan.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Epoché (đặt trong ngoặc) có thể thực hiện trọn vẹn không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Mô tả hiện tượng học khác gì mô tả tâm lý học?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Hiện tượng học có đem lại tri thức khách quan không?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Husserl xem hiện tượng học là khoa học nguyên lý, còn Heidegger và Sartre đưa nó về tồn tại — hai cách đó cho kết quả khác nhau ra sao?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Ideas I của Husserl đến Being and Time và Phenomenology of Perception, hiện tượng học chuyển từ mô tả thuần túy sang điều kiện sống thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Phân tích trải nghiệm thường ngày như gặp một người lạ, thân thể sống và lifeworld giúp làm rõ điều gì?"
+        }
+      ],
+      "concepts": [
+        "Ý hướng",
+        "Epoché",
+        "Noema – noesis",
+        "Thân thể sống",
+        "Lifeworld (Lebenswelt)"
+      ],
+      "thinkers": [
+        "Edmund Husserl",
+        "Martin Heidegger",
+        "Maurice Merleau-Ponty",
+        "Jean-Paul Sartre",
+        "Edith Stein"
+      ],
+      "texts": [
+        "Husserl — Ideas I",
+        "Heidegger — Being and Time",
+        "Merleau-Ponty — Phenomenology of Perception"
+      ],
+      "related": [
+        "hien-sinh",
+        "triet-hoc-tam-tri",
+        "phuong-phap-triet-hoc"
+      ],
+      "content": "## Khái quát\n\nTrường phái mô tả cấu trúc của kinh nghiệm như nó tự hiện ra với ý thức, đặt trong ngoặc giả định về thế giới khách quan.\n\n**Hiện tượng học** (*Phenomenology*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Ý hướng, Epoché, Noema – noesis, Thân thể sống và Lifeworld (Lebenswelt).\n**Triết gia/tác giả tiêu biểu:** Edmund Husserl, Martin Heidegger, Maurice Merleau-Ponty, Jean-Paul Sartre và Edith Stein.\n**Tác phẩm/nguồn gợi ý:** Husserl — Ideas I, Heidegger — Being and Time và Merleau-Ponty — Phenomenology of Perception.\n**Chủ đề liên quan:** Chủ nghĩa hiện sinh, Triết học tâm trí và Phương pháp triết học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Hiện tượng học** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Epoché (đặt trong ngoặc) có thể thực hiện trọn vẹn không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Hiện tượng học có đem lại tri thức khách quan không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Ideas I của Husserl đến Being and Time và Phenomenology of Perception, hiện tượng học chuyển từ mô tả thuần túy sang điều kiện sống thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Husserl xem hiện tượng học là khoa học nguyên lý, còn Heidegger và Sartre đưa nó về tồn tại — hai cách đó cho kết quả khác nhau ra sao?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Epoché (đặt trong ngoặc) có thể thực hiện trọn vẹn không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Mô tả hiện tượng học khác gì mô tả tâm lý học?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Phân tích trải nghiệm thường ngày như gặp một người lạ, thân thể sống và lifeworld giúp làm rõ điều gì?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Hiện tượng học**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ý hướng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Epoché** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Noema – noesis** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thân thể sống** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lifeworld (Lebenswelt)** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Edmund Husserl**\n- **Martin Heidegger**\n- **Maurice Merleau-Ponty**\n- **Jean-Paul Sartre**\n- **Edith Stein**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Husserl — Ideas I*\n- *Heidegger — Being and Time*\n- *Merleau-Ponty — Phenomenology of Perception*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ý hướng, Epoché, Noema – noesis và Thân thể sống, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa hiện sinh, Triết học tâm trí và Phương pháp triết học.\n\n## Điều cần ghi nhớ\n\n- **Hiện tượng học** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ý hướng, Epoché và Noema – noesis, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa hiện sinh, Triết học tâm trí và Phương pháp triết học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa hiện sinh\n- Triết học tâm trí\n- Phương pháp triết học\n"
+    },
+    {
+      "id": "triet-hoc-phan-tich",
+      "name": "Triết học phân tích",
+      "en": "Analytic Philosophy",
+      "summary": "Truyền thống chú trọng phân tích ngôn ngữ, lập luận rõ ràng và các vấn đề chuyên biệt, thống trị triết học Anglo-Saxon từ đầu thế kỷ XX.",
+      "questions": [
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Triết học phân tích có thực sự 'không có lịch sử' như lời chỉ trích?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Phân tích ngôn ngữ có giải quyết được các vấn đề siêu hình không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Ranh giới giữa triết học phân tích và lục địa có còn ý nghĩa?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Bước ngoặt ngôn ngữ của Frege và Russell định nghĩa lại một câu hỏi triết học như thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Quine bác bỏ chủ nghĩa tự nhiên trong From a Logical Point of View, còn Moore bảo vệ trực giác thường ngày — hai lập trường này đối đầu thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Chủ nghĩa tự nhiên và triết học ngôn ngữ thông thường giải thích một từ đang tranh luận trong đời thường khác nhau ra sao?"
+        }
+      ],
+      "concepts": [
+        "Bước ngoặt ngôn ngữ",
+        "Phân tích khái niệm",
+        "Chủ nghĩa tự nhiên",
+        "Triết học ngôn ngữ thông thường",
+        "Lập luận rõ ràng"
+      ],
+      "thinkers": [
+        "Gottlob Frege",
+        "Bertrand Russell",
+        "G.E. Moore",
+        "Ludwig Wittgenstein",
+        "W.V.O. Quine"
+      ],
+      "texts": [
+        "Russell — The Problems of Philosophy",
+        "Wittgenstein — Tractatus Logico-Philosophicus",
+        "Quine — From a Logical Point of View"
+      ],
+      "related": [
+        "triet-hoc-luc-dia",
+        "triet-hoc-ngon-ngu",
+        "logic-hinh-thuc"
+      ],
+      "content": "## Khái quát\n\nTruyền thống chú trọng phân tích ngôn ngữ, lập luận rõ ràng và các vấn đề chuyên biệt, thống trị triết học Anglo-Saxon từ đầu thế kỷ XX.\n\n**Triết học phân tích** (*Analytic Philosophy*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Bước ngoặt ngôn ngữ, Phân tích khái niệm, Chủ nghĩa tự nhiên, Triết học ngôn ngữ thông thường và Lập luận rõ ràng.\n**Triết gia/tác giả tiêu biểu:** Gottlob Frege, Bertrand Russell, G.E. Moore, Ludwig Wittgenstein và W.V.O. Quine.\n**Tác phẩm/nguồn gợi ý:** Russell — The Problems of Philosophy, Wittgenstein — Tractatus Logico-Philosophicus và Quine — From a Logical Point of View.\n**Chủ đề liên quan:** Triết học lục địa, Triết học ngôn ngữ và Logic hình thức.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học phân tích** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Triết học phân tích có thực sự 'không có lịch sử' như lời chỉ trích?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Bước ngoặt ngôn ngữ của Frege và Russell định nghĩa lại một câu hỏi triết học như thế nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Triết học phân tích có thực sự 'không có lịch sử' như lời chỉ trích?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Quine bác bỏ chủ nghĩa tự nhiên trong From a Logical Point of View, còn Moore bảo vệ trực giác thường ngày — hai lập trường này đối đầu thế nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Phân tích ngôn ngữ có giải quyết được các vấn đề siêu hình không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Ranh giới giữa triết học phân tích và lục địa có còn ý nghĩa?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Chủ nghĩa tự nhiên và triết học ngôn ngữ thông thường giải thích một từ đang tranh luận trong đời thường khác nhau ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học phân tích**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Bước ngoặt ngôn ngữ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phân tích khái niệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chủ nghĩa tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Triết học ngôn ngữ thông thường** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lập luận rõ ràng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Gottlob Frege**\n- **Bertrand Russell**\n- **G.E. Moore**\n- **Ludwig Wittgenstein**\n- **W.V.O. Quine**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Russell — The Problems of Philosophy*\n- *Wittgenstein — Tractatus Logico-Philosophicus*\n- *Quine — From a Logical Point of View*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Bước ngoặt ngôn ngữ, Phân tích khái niệm, Chủ nghĩa tự nhiên và Triết học ngôn ngữ thông thường, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học lục địa, Triết học ngôn ngữ và Logic hình thức.\n\n## Điều cần ghi nhớ\n\n- **Triết học phân tích** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Bước ngoặt ngôn ngữ, Phân tích khái niệm và Chủ nghĩa tự nhiên, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học lục địa, Triết học ngôn ngữ và Logic hình thức, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học lục địa\n- Triết học ngôn ngữ\n- Logic hình thức\n"
+    },
+    {
+      "id": "triet-hoc-luc-dia",
+      "name": "Triết học lục địa",
+      "en": "Continental Philosophy",
+      "summary": "Dòng tư tưởng châu Âu chú trọng lịch sử, kinh nghiệm sống, ngôn ngữ, quyền lực và phê phán văn hóa, từ Kant đến hậu cấu trúc.",
+      "questions": [
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Vì sao triết học lục địa quan tâm đến lịch sử hơn triết học phân tích?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Phê phán văn hóa có thể vừa học thuật vừa chính trị không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Có thể hợp nhất hai truyền thống phân tích và lục địa không?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Lịch sử tính trong triết học lục địa khác lịch sử khách quan của khoa lịch sử như thế nào khi cả hai đều nói về quá khứ?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Letter on Humanism của Heidegger đến Of Grammatology của Derrida, phê phán chủ nghĩa nhân văn đi từ khái niệm hữu hình sang phân giải thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Nietzsche trong Genealogy of Morality, Heidegger và Derrida đưa ra ba cách chống lại chủ nghĩa nhân văn khác nhau — khác biệt căn bản nằm ở đâu?"
+        }
+      ],
+      "concepts": [
+        "Lịch sử tính",
+        "Kinh nghiệm sống",
+        "Quyền lực",
+        "Giải cấu trúc",
+        "Phê phán"
+      ],
+      "thinkers": [
+        "Immanuel Kant",
+        "G.W.F. Hegel",
+        "Friedrich Nietzsche",
+        "Martin Heidegger",
+        "Jacques Derrida"
+      ],
+      "texts": [
+        "Nietzsche — Genealogy of Morality",
+        "Heidegger — Letter on Humanism",
+        "Derrida — Of Grammatology"
+      ],
+      "related": [
+        "triet-hoc-phan-tich",
+        "hau-cau-truc",
+        "hien-tuong-hoc"
+      ],
+      "content": "## Khái quát\n\nDòng tư tưởng châu Âu chú trọng lịch sử, kinh nghiệm sống, ngôn ngữ, quyền lực và phê phán văn hóa, từ Kant đến hậu cấu trúc.\n\n**Triết học lục địa** (*Continental Philosophy*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Lịch sử tính, Kinh nghiệm sống, Quyền lực, Giải cấu trúc và Phê phán.\n**Triết gia/tác giả tiêu biểu:** Immanuel Kant, G.W.F. Hegel, Friedrich Nietzsche, Martin Heidegger và Jacques Derrida.\n**Tác phẩm/nguồn gợi ý:** Nietzsche — Genealogy of Morality, Heidegger — Letter on Humanism và Derrida — Of Grammatology.\n**Chủ đề liên quan:** Triết học phân tích, Hậu cấu trúc và Hiện tượng học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học lục địa** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Vì sao triết học lục địa quan tâm đến lịch sử hơn triết học phân tích?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Lịch sử tính trong triết học lục địa khác lịch sử khách quan của khoa lịch sử như thế nào khi cả hai đều nói về quá khứ?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Letter on Humanism của Heidegger đến Of Grammatology của Derrida, phê phán chủ nghĩa nhân văn đi từ khái niệm hữu hình sang phân giải thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Nietzsche trong Genealogy of Morality, Heidegger và Derrida đưa ra ba cách chống lại chủ nghĩa nhân văn khác nhau — khác biệt căn bản nằm ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Có thể hợp nhất hai truyền thống phân tích và lục địa không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Vì sao triết học lục địa quan tâm đến lịch sử hơn triết học phân tích?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Phê phán văn hóa có thể vừa học thuật vừa chính trị không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học lục địa**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Lịch sử tính** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Kinh nghiệm sống** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quyền lực** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giải cấu trúc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phê phán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Immanuel Kant**\n- **G.W.F. Hegel**\n- **Friedrich Nietzsche**\n- **Martin Heidegger**\n- **Jacques Derrida**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Nietzsche — Genealogy of Morality*\n- *Heidegger — Letter on Humanism*\n- *Derrida — Of Grammatology*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Lịch sử tính, Kinh nghiệm sống, Quyền lực và Giải cấu trúc, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học phân tích, Hậu cấu trúc và Hiện tượng học.\n\n## Điều cần ghi nhớ\n\n- **Triết học lục địa** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Lịch sử tính, Kinh nghiệm sống và Quyền lực, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học phân tích, Hậu cấu trúc và Hiện tượng học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học phân tích\n- Hậu cấu trúc\n- Hiện tượng học\n"
+    },
+    {
+      "id": "tu-duy-phan-bien",
+      "name": "Tư duy phản biện",
+      "en": "Critical Thinking",
+      "summary": "Năng lực đánh giá lập luận, nhận diện thiên kiến và ngụy biện, cân nhắc bằng chứng trước khi đưa ra kết luận.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tư duy phản biện có thể dạy được không hay chỉ là phẩm chất cá nhân?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Làm sao phân biệt hoài nghi lành mạnh với hoài nghi luận cực đoan?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Thiên kiến nhận thức ảnh hưởng đến lập luận triết học thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Mô hình lý tưởng của Mill và Richard Paul — lập luận chặt chẽ loại bỏ thiên kiến — đối lập với cách giải thích trực giác của Kahneman ở đâu?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ chất hỏi của Socrates qua Novum Organum của Bacon đến On Liberty của Mill, lý trí phê phán đã gắn với tự do như thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Tiêu chuẩn 'bằng chứng' và 'tính khả tín' của tư duy phản biện khác tính hợp lệ và hệ tiền đề của logic học ra sao?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tính khả tín của một lập luận triết học được đo bằng tiêu chuẩn nào khi không thể kiểm chứng bằng thực nghiệm?"
+        }
+      ],
+      "concepts": [
+        "Ngụy biện",
+        "Thiên kiến xác nhận",
+        "Bằng chứng",
+        "Lập luận",
+        "Tính khả tín"
+      ],
+      "thinkers": [
+        "Socrates",
+        "Francis Bacon",
+        "John Stuart Mill",
+        "Daniel Kahneman",
+        "Richard Paul"
+      ],
+      "texts": [
+        "Bacon — Novum Organum",
+        "Mill — On Liberty",
+        "Kahneman — Thinking, Fast and Slow"
+      ],
+      "related": [
+        "logic-hoc",
+        "nhan-thuc-luan",
+        "hoai-nghi-luan"
+      ],
+      "content": "## Khái quát\n\nNăng lực đánh giá lập luận, nhận diện thiên kiến và ngụy biện, cân nhắc bằng chứng trước khi đưa ra kết luận.\n\n**Tư duy phản biện** (*Critical Thinking*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Ngụy biện, Thiên kiến xác nhận, Bằng chứng, Lập luận và Tính khả tín.\n**Triết gia/tác giả tiêu biểu:** Socrates, Francis Bacon, John Stuart Mill, Daniel Kahneman và Richard Paul.\n**Tác phẩm/nguồn gợi ý:** Bacon — Novum Organum, Mill — On Liberty và Kahneman — Thinking, Fast and Slow.\n**Chủ đề liên quan:** Logic học, Nhận thức luận và Hoài nghi luận.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tư duy phản biện** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Tư duy phản biện có thể dạy được không hay chỉ là phẩm chất cá nhân?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Làm sao phân biệt hoài nghi lành mạnh với hoài nghi luận cực đoan?\n- Tính khả tín của một lập luận triết học được đo bằng tiêu chuẩn nào khi không thể kiểm chứng bằng thực nghiệm?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ chất hỏi của Socrates qua Novum Organum của Bacon đến On Liberty của Mill, lý trí phê phán đã gắn với tự do như thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Mô hình lý tưởng của Mill và Richard Paul — lập luận chặt chẽ loại bỏ thiên kiến — đối lập với cách giải thích trực giác của Kahneman ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tư duy phản biện có thể dạy được không hay chỉ là phẩm chất cá nhân?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Tiêu chuẩn 'bằng chứng' và 'tính khả tín' của tư duy phản biện khác tính hợp lệ và hệ tiền đề của logic học ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Thiên kiến nhận thức ảnh hưởng đến lập luận triết học thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tư duy phản biện**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ngụy biện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thiên kiến xác nhận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bằng chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lập luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính khả tín** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Socrates**\n- **Francis Bacon**\n- **John Stuart Mill**\n- **Daniel Kahneman**\n- **Richard Paul**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Bacon — Novum Organum*\n- *Mill — On Liberty*\n- *Kahneman — Thinking, Fast and Slow*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ngụy biện, Thiên kiến xác nhận, Bằng chứng và Lập luận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Logic học, Nhận thức luận và Hoài nghi luận.\n\n## Điều cần ghi nhớ\n\n- **Tư duy phản biện** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ngụy biện, Thiên kiến xác nhận và Bằng chứng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Logic học, Nhận thức luận và Hoài nghi luận, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Logic học\n- Nhận thức luận\n- Hoài nghi luận\n"
+    },
+    {
+      "id": "triet-hoc-so-sanh",
+      "name": "Triết học so sánh",
+      "en": "Comparative Philosophy",
+      "summary": "Đối thoại giữa các truyền thống triết học khác nhau nhằm tìm điểm tương đồng, khác biệt và những giới hạn của khung khái niệm phương Tây.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Có thể so sánh các truyền thống mà không áp đặt khái niệm phương Tây không?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Triết học so sánh có tạo ra một triết học toàn cầu mới không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Những khái niệm nào thực sự không thể dịch giữa các nền văn hóa?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Jay Garfield kỳ vọng một triết học toàn cầu mới trong Engaging Buddhism, còn Wimmer và Mohanty nhấn mạnh giải trung tâm phương Tây — khác biệt ở đâu?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ India and Europe của Halbfass đến dự án Interkulturelle Philosophie của Wimmer, cách đặt vấn đề đối thoại liên văn hóa đã dịch chuyển thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khi so sánh triết học Ấn Độ với triết học Trung Hoa, nên bắt đầu từ 'tương đương khái niệm' hay từ 'đối thoại liên văn hóa'?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Dịch một khái niệm của Mou Zongsan sang tiếng Việt rồi sang tiếng Trung có làm mất tầng nghĩa nào không?"
+        }
+      ],
+      "concepts": [
+        "Đối thoại liên văn hóa",
+        "Tương đương khái niệm",
+        "Đa nguyên triết học",
+        "Bản sắc",
+        "Dịch thuật"
+      ],
+      "thinkers": [
+        "Wilhelm Halbfass",
+        "Jitendra Nath Mohanty",
+        "Mou Zongsan",
+        "Franz Wimmer",
+        "Jay Garfield"
+      ],
+      "texts": [
+        "Halbfass — India and Europe",
+        "Garfield — Engaging Buddhism",
+        "Wimmer — Interkulturelle Philosophie"
+      ],
+      "related": [
+        "triet-hoc-an-do",
+        "triet-hoc-trung-quoc",
+        "triet-hoc-chau-phi"
+      ],
+      "content": "## Khái quát\n\nĐối thoại giữa các truyền thống triết học khác nhau nhằm tìm điểm tương đồng, khác biệt và những giới hạn của khung khái niệm phương Tây.\n\n**Triết học so sánh** (*Comparative Philosophy*) thuộc nhánh **Nhập môn & Phương pháp**.\nTrong bản đồ này, nhánh đó được hiểu là: Triết học là gì, các cách đặt câu hỏi, các phương pháp phân tích và những lối đi lớn của tư tưởng.\n\n**Trục khái niệm:** Đối thoại liên văn hóa, Tương đương khái niệm, Đa nguyên triết học, Bản sắc và Dịch thuật.\n**Triết gia/tác giả tiêu biểu:** Wilhelm Halbfass, Jitendra Nath Mohanty, Mou Zongsan, Franz Wimmer và Jay Garfield.\n**Tác phẩm/nguồn gợi ý:** Halbfass — India and Europe, Garfield — Engaging Buddhism và Wimmer — Interkulturelle Philosophie.\n**Chủ đề liên quan:** Triết học Ấn Độ, Triết học Trung Quốc và Triết học châu Phi.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học so sánh** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Có thể so sánh các truyền thống mà không áp đặt khái niệm phương Tây không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Triết học so sánh có tạo ra một triết học toàn cầu mới không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ India and Europe của Halbfass đến dự án Interkulturelle Philosophie của Wimmer, cách đặt vấn đề đối thoại liên văn hóa đã dịch chuyển thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Jay Garfield kỳ vọng một triết học toàn cầu mới trong Engaging Buddhism, còn Wimmer và Mohanty nhấn mạnh giải trung tâm phương Tây — khác biệt ở đâu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Có thể so sánh các truyền thống mà không áp đặt khái niệm phương Tây không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Những khái niệm nào thực sự không thể dịch giữa các nền văn hóa?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khi so sánh triết học Ấn Độ với triết học Trung Hoa, nên bắt đầu từ 'tương đương khái niệm' hay từ 'đối thoại liên văn hóa'?\n- Dịch một khái niệm của Mou Zongsan sang tiếng Việt rồi sang tiếng Trung có làm mất tầng nghĩa nào không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học so sánh**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Đối thoại liên văn hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tương đương khái niệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đa nguyên triết học** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bản sắc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Dịch thuật** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Wilhelm Halbfass**\n- **Jitendra Nath Mohanty**\n- **Mou Zongsan**\n- **Franz Wimmer**\n- **Jay Garfield**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Halbfass — India and Europe*\n- *Garfield — Engaging Buddhism*\n- *Wimmer — Interkulturelle Philosophie*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Đối thoại liên văn hóa, Tương đương khái niệm, Đa nguyên triết học và Bản sắc, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học Ấn Độ, Triết học Trung Quốc và Triết học châu Phi.\n\n## Điều cần ghi nhớ\n\n- **Triết học so sánh** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Đối thoại liên văn hóa, Tương đương khái niệm và Đa nguyên triết học, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học Ấn Độ, Triết học Trung Quốc và Triết học châu Phi, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học Ấn Độ\n- Triết học Trung Quốc\n- Triết học châu Phi\n"
+    }
+  ]
+}

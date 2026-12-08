@@ -1,0 +1,1507 @@
+{
+  "id": "phuong-tay",
+  "order": 11,
+  "name": "Truyền thống phương Tây",
+  "en": "Western Traditions",
+  "icon": "🏛",
+  "description": "Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.",
+  "topics": [
+    {
+      "id": "tien-socrates",
+      "name": "Triết học tiền Socrates",
+      "en": "Pre-Socratic Philosophy",
+      "summary": "Những nhà tư tưởng đầu tiên tìm nguyên lý (archē) của vạn vật bằng lý trí thay vì huyền thoại: Thales, Anaximander, Heraclitus, Parmenides, Democritus.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Các nhà tiền Socrates có phải là nhà khoa học đầu tiên?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Cuộc tranh luận Heraclitus – Parmenides về biến đổi có ý nghĩa gì?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Nguyên tử luận cổ đại khác gì nguyên tử luận hiện đại?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Archē của Thales, Anaximander và Heraclitus mang ý nghĩa khác nhau ra sao?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao các mảnh vỡ của Heraclitus và On Nature của Parmenides được các triết gia đời sau diễn giải khác nhau?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Quan niệm vũ trụ luận của Anaximander còn dùng được trong thiên văn học và sinh học hiện đại không?"
+        }
+      ],
+      "concepts": [
+        "Archē",
+        "Logos",
+        "Vô thường",
+        "Tồn tại",
+        "Nguyên tử",
+        "Vũ trụ luận"
+      ],
+      "thinkers": [
+        "Thales",
+        "Anaximander",
+        "Heraclitus",
+        "Parmenides",
+        "Democritus"
+      ],
+      "texts": [
+        "Heraclitus — Fragments",
+        "Parmenides — On Nature",
+        "Kirk, Raven & Schofield — The Presocratic Philosophers"
+      ],
+      "related": [
+        "tro-thanh-va-ton-tai",
+        "plato",
+        "aristotle"
+      ],
+      "content": "## Khái quát\n\nNhững nhà tư tưởng đầu tiên tìm nguyên lý (archē) của vạn vật bằng lý trí thay vì huyền thoại: Thales, Anaximander, Heraclitus, Parmenides, Democritus.\n\n**Triết học tiền Socrates** (*Pre-Socratic Philosophy*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Archē, Logos, Vô thường, Tồn tại, Nguyên tử và Vũ trụ luận.\n**Triết gia/tác giả tiêu biểu:** Thales, Anaximander, Heraclitus, Parmenides và Democritus.\n**Tác phẩm/nguồn gợi ý:** Heraclitus — Fragments, Parmenides — On Nature và Kirk, Raven & Schofield — The Presocratic Philosophers.\n**Chủ đề liên quan:** Trở thành & Tồn tại, Plato & Thuyết ý niệm và Aristotle & Chủ nghĩa Aristotle.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học tiền Socrates** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Các nhà tiền Socrates có phải là nhà khoa học đầu tiên?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Archē của Thales, Anaximander và Heraclitus mang ý nghĩa khác nhau ra sao?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao các mảnh vỡ của Heraclitus và On Nature của Parmenides được các triết gia đời sau diễn giải khác nhau?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Cuộc tranh luận Heraclitus – Parmenides về biến đổi có ý nghĩa gì?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Các nhà tiền Socrates có phải là nhà khoa học đầu tiên?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Nguyên tử luận cổ đại khác gì nguyên tử luận hiện đại?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Quan niệm vũ trụ luận của Anaximander còn dùng được trong thiên văn học và sinh học hiện đại không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học tiền Socrates**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Archē** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Logos** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vô thường** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tồn tại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nguyên tử** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vũ trụ luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Thales**\n- **Anaximander**\n- **Heraclitus**\n- **Parmenides**\n- **Democritus**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Heraclitus — Fragments*\n- *Parmenides — On Nature*\n- *Kirk, Raven & Schofield — The Presocratic Philosophers*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Archē, Logos, Vô thường và Tồn tại, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Trở thành & Tồn tại, Plato & Thuyết ý niệm và Aristotle & Chủ nghĩa Aristotle.\n\n## Điều cần ghi nhớ\n\n- **Triết học tiền Socrates** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Archē, Logos và Vô thường, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Trở thành & Tồn tại, Plato & Thuyết ý niệm và Aristotle & Chủ nghĩa Aristotle, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Trở thành & Tồn tại\n- Plato & Thuyết ý niệm\n- Aristotle & Chủ nghĩa Aristotle\n"
+    },
+    {
+      "id": "plato",
+      "name": "Plato & Thuyết ý niệm",
+      "en": "Plato and Platonism",
+      "summary": "Triết học của Plato về thế giới ý niệm, linh hồn, tri thức, công lý và nhà nước lý tưởng, ảnh hưởng sâu rộng đến toàn bộ truyền thống phương Tây.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Thế giới ý niệm có tồn tại độc lập với thế giới cảm giác?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Tri thức là hồi tưởng (anamnesis) hay là xây dựng?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Mô hình nhà nước lý tưởng của Plato có độc tài không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao các tác phẩm của Plato đều viết dưới hình thức đối thoại với Socrates, và điều đó ảnh hưởng thế nào tới cách hiểu thế giới ý niệm?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Thế giới ý niệm của Plato khác quan niệm về ý niệm của Whitehead ở điểm nào, khi cả hai đều coi thực tại là mang tính lý trí?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Thí dụ quyền bị giới hạn trong Republic áp dụng cho tranh luận về quyền lực và bầu cử hiện đại ra sao?"
+        }
+      ],
+      "concepts": [
+        "Ý niệm",
+        "Tham dự",
+        "Anamnesis",
+        "Linh hồn",
+        "Công lý",
+        "Hang động"
+      ],
+      "thinkers": [
+        "Plato",
+        "Socrates",
+        "Plotinus",
+        "Alfred North Whitehead",
+        "Iris Murdoch"
+      ],
+      "texts": [
+        "Plato — Republic",
+        "Plato — Phaedo",
+        "Plato — Symposium"
+      ],
+      "related": [
+        "aristotle",
+        "tan-plato",
+        "ton-tai-hoc"
+      ],
+      "content": "## Khái quát\n\nTriết học của Plato về thế giới ý niệm, linh hồn, tri thức, công lý và nhà nước lý tưởng, ảnh hưởng sâu rộng đến toàn bộ truyền thống phương Tây.\n\n**Plato & Thuyết ý niệm** (*Plato and Platonism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Ý niệm, Tham dự, Anamnesis, Linh hồn, Công lý và Hang động.\n**Triết gia/tác giả tiêu biểu:** Plato, Socrates, Plotinus, Alfred North Whitehead và Iris Murdoch.\n**Tác phẩm/nguồn gợi ý:** Plato — Republic, Plato — Phaedo và Plato — Symposium.\n**Chủ đề liên quan:** Aristotle & Chủ nghĩa Aristotle, Tân Plato và Tồn tại học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Plato & Thuyết ý niệm** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Thế giới ý niệm có tồn tại độc lập với thế giới cảm giác?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Thế giới ý niệm có tồn tại độc lập với thế giới cảm giác?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao các tác phẩm của Plato đều viết dưới hình thức đối thoại với Socrates, và điều đó ảnh hưởng thế nào tới cách hiểu thế giới ý niệm?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Tri thức là hồi tưởng (anamnesis) hay là xây dựng?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Mô hình nhà nước lý tưởng của Plato có độc tài không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Thế giới ý niệm của Plato khác quan niệm về ý niệm của Whitehead ở điểm nào, khi cả hai đều coi thực tại là mang tính lý trí?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Thí dụ quyền bị giới hạn trong Republic áp dụng cho tranh luận về quyền lực và bầu cử hiện đại ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Plato & Thuyết ý niệm**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ý niệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tham dự** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Anamnesis** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Linh hồn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Công lý** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hang động** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plato**\n- **Socrates**\n- **Plotinus**\n- **Alfred North Whitehead**\n- **Iris Murdoch**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plato — Republic*\n- *Plato — Phaedo*\n- *Plato — Symposium*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ý niệm, Tham dự, Anamnesis và Linh hồn, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Aristotle & Chủ nghĩa Aristotle, Tân Plato và Tồn tại học.\n\n## Điều cần ghi nhớ\n\n- **Plato & Thuyết ý niệm** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ý niệm, Tham dự và Anamnesis, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Aristotle & Chủ nghĩa Aristotle, Tân Plato và Tồn tại học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Aristotle & Chủ nghĩa Aristotle\n- Tân Plato\n- Tồn tại học\n"
+    },
+    {
+      "id": "aristotle",
+      "name": "Aristotle & Chủ nghĩa Aristotle",
+      "en": "Aristotle and Aristotelianism",
+      "summary": "Hệ thống triết học của Aristotle về bản thể, nhân quả, logic, đạo đức, chính trị và sinh học, nền tảng của nhiều truyền thống sau này.",
+      "questions": [
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Bốn nguyên nhân của Aristotle còn giá trị trong khoa học hiện đại?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Đức hạnh luận của Aristotle có thể áp dụng cho xã hội hiện đại?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Aristotle khác Plato ở quan niệm về tri thức thế nào?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Bản thể trong Metaphysics là gì và vì sao Aristotle xem nó là nguyên lý đầu tiên của mọi tri thức?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "MacIntyre, Nussbaum và Foot khai thác lại đức hạnh luận của Aristotle theo những hướng khác nhau nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Aquinas và các triết gia Công giáo sau đó đọc lại bản thể, hình thức và mục đích luận của Aristotle như thế nào khi đưa chúng vào thần học?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Mục đích luận (telos) của Aristotle có thể dùng để đánh giá công nghệ sinh học và trí tuệ nhân tạo không?"
+        }
+      ],
+      "concepts": [
+        "Bản thể",
+        "Bốn nguyên nhân",
+        "Entelechy",
+        "Phronesis",
+        "Trung dung",
+        "Mục đích luận"
+      ],
+      "thinkers": [
+        "Aristotle",
+        "Thomas Aquinas",
+        "Alasdair MacIntyre",
+        "Martha Nussbaum",
+        "Philippa Foot"
+      ],
+      "texts": [
+        "Aristotle — Metaphysics",
+        "Aristotle — Nicomachean Ethics",
+        "Aristotle — Politics"
+      ],
+      "related": [
+        "plato",
+        "duc-hanh-luan",
+        "logic-hoc"
+      ],
+      "content": "## Khái quát\n\nHệ thống triết học của Aristotle về bản thể, nhân quả, logic, đạo đức, chính trị và sinh học, nền tảng của nhiều truyền thống sau này.\n\n**Aristotle & Chủ nghĩa Aristotle** (*Aristotle and Aristotelianism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Bản thể, Bốn nguyên nhân, Entelechy, Phronesis, Trung dung và Mục đích luận.\n**Triết gia/tác giả tiêu biểu:** Aristotle, Thomas Aquinas, Alasdair MacIntyre, Martha Nussbaum và Philippa Foot.\n**Tác phẩm/nguồn gợi ý:** Aristotle — Metaphysics, Aristotle — Nicomachean Ethics và Aristotle — Politics.\n**Chủ đề liên quan:** Plato & Thuyết ý niệm, Đức hạnh luận và Logic học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Aristotle & Chủ nghĩa Aristotle** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Bốn nguyên nhân của Aristotle còn giá trị trong khoa học hiện đại?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Bản thể trong Metaphysics là gì và vì sao Aristotle xem nó là nguyên lý đầu tiên của mọi tri thức?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Aquinas và các triết gia Công giáo sau đó đọc lại bản thể, hình thức và mục đích luận của Aristotle như thế nào khi đưa chúng vào thần học?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- MacIntyre, Nussbaum và Foot khai thác lại đức hạnh luận của Aristotle theo những hướng khác nhau nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Đức hạnh luận của Aristotle có thể áp dụng cho xã hội hiện đại?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Aristotle khác Plato ở quan niệm về tri thức thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Bốn nguyên nhân của Aristotle còn giá trị trong khoa học hiện đại?\n- Mục đích luận (telos) của Aristotle có thể dùng để đánh giá công nghệ sinh học và trí tuệ nhân tạo không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Aristotle & Chủ nghĩa Aristotle**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Bản thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bốn nguyên nhân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Entelechy** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phronesis** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trung dung** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mục đích luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Aristotle**\n- **Thomas Aquinas**\n- **Alasdair MacIntyre**\n- **Martha Nussbaum**\n- **Philippa Foot**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aristotle — Metaphysics*\n- *Aristotle — Nicomachean Ethics*\n- *Aristotle — Politics*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Bản thể, Bốn nguyên nhân, Entelechy và Phronesis, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Plato & Thuyết ý niệm, Đức hạnh luận và Logic học.\n\n## Điều cần ghi nhớ\n\n- **Aristotle & Chủ nghĩa Aristotle** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Bản thể, Bốn nguyên nhân và Entelechy, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Plato & Thuyết ý niệm, Đức hạnh luận và Logic học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Plato & Thuyết ý niệm\n- Đức hạnh luận\n- Logic học\n"
+    },
+    {
+      "id": "stoicism",
+      "name": "Chủ nghĩa khắc kỷ",
+      "en": "Stoicism",
+      "summary": "Trường phái Hy Lạp – La Mã dạy sống theo lý trí và tự nhiên, kiểm soát phán đoán của mình, chấp nhận điều ngoài tầm kiểm soát.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Khắc kỷ có phải là cam chịu và dửng dưng?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tự do nội tâm có thể tồn tại trong điều kiện nô lệ?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khắc kỷ hiện đại có làm mất đi chiều sâu cảm xúc?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khắc kỷ mọc lên từ các mảnh vỡ của Heraclitus và Parmenides ra sao, và Seneca đóng vai trò gì trong việc đưa khắc kỷ sang La Mã?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Khắc kỷ của Zeno, chủ nghĩa Epicurus và chủ nghĩa Cynic — ba trường phái Hellenistic cùng chống lại quy ước xã hội — bất đồng thực sự ở điểm nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Logos của khắc kỷ khác logos của Heraclitus ở điểm nào, khi cả hai đều nói về quy luật của vũ trụ?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Kỹ thuật tách phán đoán khỏi hành động của Epictetus có dùng được trong quản lý cảm xúc và tự điều chỉnh trước tin tức tiêu cực không?"
+        }
+      ],
+      "concepts": [
+        "Logos",
+        "Ataraxia",
+        "Amor fati",
+        "Đức hạnh",
+        "Điều trong tầm kiểm soát",
+        "Vũ trụ công dân"
+      ],
+      "thinkers": [
+        "Zeno thành Citium",
+        "Epictetus",
+        "Seneca",
+        "Marcus Aurelius",
+        "Musonius Rufus"
+      ],
+      "texts": [
+        "Epictetus — Enchiridion",
+        "Seneca — Letters to Lucilius",
+        "Marcus Aurelius — Meditations"
+      ],
+      "related": [
+        "epicurus",
+        "hoai-nghi-co-dai",
+        "triet-hoc-hanh-phuc"
+      ],
+      "content": "## Khái quát\n\nTrường phái Hy Lạp – La Mã dạy sống theo lý trí và tự nhiên, kiểm soát phán đoán của mình, chấp nhận điều ngoài tầm kiểm soát.\n\n**Chủ nghĩa khắc kỷ** (*Stoicism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Logos, Ataraxia, Amor fati, Đức hạnh, Điều trong tầm kiểm soát và Vũ trụ công dân.\n**Triết gia/tác giả tiêu biểu:** Zeno thành Citium, Epictetus, Seneca, Marcus Aurelius và Musonius Rufus.\n**Tác phẩm/nguồn gợi ý:** Epictetus — Enchiridion, Seneca — Letters to Lucilius và Marcus Aurelius — Meditations.\n**Chủ đề liên quan:** Chủ nghĩa Epicurus, Hoài nghi luận cổ đại và Triết học hạnh phúc.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa khắc kỷ** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Khắc kỷ có phải là cam chịu và dửng dưng?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Khắc kỷ có phải là cam chịu và dửng dưng?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khắc kỷ mọc lên từ các mảnh vỡ của Heraclitus và Parmenides ra sao, và Seneca đóng vai trò gì trong việc đưa khắc kỷ sang La Mã?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Khắc kỷ của Zeno, chủ nghĩa Epicurus và chủ nghĩa Cynic — ba trường phái Hellenistic cùng chống lại quy ước xã hội — bất đồng thực sự ở điểm nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tự do nội tâm có thể tồn tại trong điều kiện nô lệ?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Logos của khắc kỷ khác logos của Heraclitus ở điểm nào, khi cả hai đều nói về quy luật của vũ trụ?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khắc kỷ hiện đại có làm mất đi chiều sâu cảm xúc?\n- Kỹ thuật tách phán đoán khỏi hành động của Epictetus có dùng được trong quản lý cảm xúc và tự điều chỉnh trước tin tức tiêu cực không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa khắc kỷ**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Logos** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ataraxia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Amor fati** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đức hạnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Điều trong tầm kiểm soát** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vũ trụ công dân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Zeno thành Citium**\n- **Epictetus**\n- **Seneca**\n- **Marcus Aurelius**\n- **Musonius Rufus**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Epictetus — Enchiridion*\n- *Seneca — Letters to Lucilius*\n- *Marcus Aurelius — Meditations*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Logos, Ataraxia, Amor fati và Đức hạnh, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa Epicurus, Hoài nghi luận cổ đại và Triết học hạnh phúc.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa khắc kỷ** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Logos, Ataraxia và Amor fati, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa Epicurus, Hoài nghi luận cổ đại và Triết học hạnh phúc, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa Epicurus\n- Hoài nghi luận cổ đại\n- Triết học hạnh phúc\n"
+    },
+    {
+      "id": "epicurus",
+      "name": "Chủ nghĩa Epicurus",
+      "en": "Epicureanism",
+      "summary": "Triết học tìm hạnh phúc qua khoái lạc thanh cao, tình bạn, sự thanh thản và giải phóng khỏi sợ hãi thần linh cùng cái chết.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Khoái lạc của Epicurus có phải là buông thả?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nếu cái chết không là gì với ta, tại sao vẫn sợ chết?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tình bạn có vai trò gì trong hạnh phúc?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Epicurus dùng nguyên tử luận của Democritus để giải thích hiện tượng ra sao, và vì sao Lucretius lại viết On the Nature of Things bằng thơ?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Khắc kỷ của Zeno và chủ nghĩa Epicurus — hai trường phái cùng theo đuổi ataraxia — bất đồng ở điểm nào về hạnh phúc và vai trò của nỗi lo âu?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Ataraxia của Epicurus khác ataraxia mà Pyrrho và hoài nghi luận cổ đại theo đuổi ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Luận điểm của Epicurus về tình bạn và về nỗi sợ thần linh có thể áp dụng thế nào để xử lý cô đơn và tâm lý sợ hãi hiện nay?"
+        }
+      ],
+      "concepts": [
+        "Ataraxia",
+        "Aponia",
+        "Khoái lạc thanh cao",
+        "Tình bạn",
+        "Nguyên tử luận",
+        "Giải phóng khỏi sợ"
+      ],
+      "thinkers": [
+        "Epicurus",
+        "Lucretius",
+        "Philodemus",
+        "Gassendi",
+        "Michel Onfray"
+      ],
+      "texts": [
+        "Epicurus — Letter to Menoeceus",
+        "Lucretius — On the Nature of Things",
+        "Epicurus — Principal Doctrines"
+      ],
+      "related": [
+        "stoicism",
+        "chu-nghia-khoai-lac",
+        "triet-hoc-ve-cai-chet"
+      ],
+      "content": "## Khái quát\n\nTriết học tìm hạnh phúc qua khoái lạc thanh cao, tình bạn, sự thanh thản và giải phóng khỏi sợ hãi thần linh cùng cái chết.\n\n**Chủ nghĩa Epicurus** (*Epicureanism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Ataraxia, Aponia, Khoái lạc thanh cao, Tình bạn, Nguyên tử luận và Giải phóng khỏi sợ.\n**Triết gia/tác giả tiêu biểu:** Epicurus, Lucretius, Philodemus, Gassendi và Michel Onfray.\n**Tác phẩm/nguồn gợi ý:** Epicurus — Letter to Menoeceus, Lucretius — On the Nature of Things và Epicurus — Principal Doctrines.\n**Chủ đề liên quan:** Chủ nghĩa khắc kỷ, Chủ nghĩa khoái lạc và Triết học về cái chết.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa Epicurus** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Khoái lạc của Epicurus có phải là buông thả?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Khoái lạc của Epicurus có phải là buông thả?\n- Tình bạn có vai trò gì trong hạnh phúc?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Epicurus dùng nguyên tử luận của Democritus để giải thích hiện tượng ra sao, và vì sao Lucretius lại viết On the Nature of Things bằng thơ?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Khắc kỷ của Zeno và chủ nghĩa Epicurus — hai trường phái cùng theo đuổi ataraxia — bất đồng ở điểm nào về hạnh phúc và vai trò của nỗi lo âu?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nếu cái chết không là gì với ta, tại sao vẫn sợ chết?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Ataraxia của Epicurus khác ataraxia mà Pyrrho và hoài nghi luận cổ đại theo đuổi ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Luận điểm của Epicurus về tình bạn và về nỗi sợ thần linh có thể áp dụng thế nào để xử lý cô đơn và tâm lý sợ hãi hiện nay?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa Epicurus**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ataraxia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Aponia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khoái lạc thanh cao** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tình bạn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nguyên tử luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giải phóng khỏi sợ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Epicurus**\n- **Lucretius**\n- **Philodemus**\n- **Gassendi**\n- **Michel Onfray**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Epicurus — Letter to Menoeceus*\n- *Lucretius — On the Nature of Things*\n- *Epicurus — Principal Doctrines*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ataraxia, Aponia, Khoái lạc thanh cao và Tình bạn, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa khắc kỷ, Chủ nghĩa khoái lạc và Triết học về cái chết.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa Epicurus** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ataraxia, Aponia và Khoái lạc thanh cao, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa khắc kỷ, Chủ nghĩa khoái lạc và Triết học về cái chết, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa khắc kỷ\n- Chủ nghĩa khoái lạc\n- Triết học về cái chết\n"
+    },
+    {
+      "id": "hoai-nghi-co-dai",
+      "name": "Hoài nghi luận cổ đại",
+      "en": "Ancient Skepticism",
+      "summary": "Pyrrho và Sextus Empiricus đề xuất đình chỉ phán đoán (epoché) để đạt thanh thản, phê phán mọi giáo điều.",
+      "questions": [
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Đình chỉ phán đoán có dẫn đến hạnh phúc?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Hoài nghi luận cổ đại khác hoài nghi Descartes thế nào?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Người hoài nghi có thể hành động không?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Epoché của Pyrrho khác sự không chắc chắn của Aenesidemus ở điểm nào, khi cả hai đều dựa trên khái niệm isostheneia?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Montaigne và Descartes — hai hậu thế của truyền thống hoài nghi — khác nhau ra sao trong cách đối xử với giáo điều?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao các luận điểm của Pyrrho, Timon và Aenesidemus chỉ được truyền lại gián tiếp qua Sextus Empiricus và Diogenes Laërtius?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Các lập luận về đồng nghĩa và gần nghĩa của Sextus Empiricus có ích gì khi đọc các tuyên bố khoa học và chính trị đương đại?"
+        }
+      ],
+      "concepts": [
+        "Epoché",
+        "Ataraxia",
+        "Isostheneia",
+        "Hiện tượng",
+        "Giáo điều",
+        "Lập luận"
+      ],
+      "thinkers": [
+        "Pyrrho",
+        "Timon",
+        "Aenesidemus",
+        "Sextus Empiricus",
+        "Montaigne"
+      ],
+      "texts": [
+        "Sextus Empiricus — Outlines of Pyrrhonism",
+        "Diogenes Laërtius — Lives of the Eminent Philosophers"
+      ],
+      "related": [
+        "hoai-nghi-luan",
+        "stoicism",
+        "epicurus"
+      ],
+      "content": "## Khái quát\n\nPyrrho và Sextus Empiricus đề xuất đình chỉ phán đoán (epoché) để đạt thanh thản, phê phán mọi giáo điều.\n\n**Hoài nghi luận cổ đại** (*Ancient Skepticism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Epoché, Ataraxia, Isostheneia, Hiện tượng, Giáo điều và Lập luận.\n**Triết gia/tác giả tiêu biểu:** Pyrrho, Timon, Aenesidemus, Sextus Empiricus và Montaigne.\n**Tác phẩm/nguồn gợi ý:** Sextus Empiricus — Outlines of Pyrrhonism và Diogenes Laërtius — Lives of the Eminent Philosophers.\n**Chủ đề liên quan:** Hoài nghi luận, Chủ nghĩa khắc kỷ và Chủ nghĩa Epicurus.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Hoài nghi luận cổ đại** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Đình chỉ phán đoán có dẫn đến hạnh phúc?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Epoché của Pyrrho khác sự không chắc chắn của Aenesidemus ở điểm nào, khi cả hai đều dựa trên khái niệm isostheneia?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao các luận điểm của Pyrrho, Timon và Aenesidemus chỉ được truyền lại gián tiếp qua Sextus Empiricus và Diogenes Laërtius?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Montaigne và Descartes — hai hậu thế của truyền thống hoài nghi — khác nhau ra sao trong cách đối xử với giáo điều?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Người hoài nghi có thể hành động không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Hoài nghi luận cổ đại khác hoài nghi Descartes thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Đình chỉ phán đoán có dẫn đến hạnh phúc?\n- Các lập luận về đồng nghĩa và gần nghĩa của Sextus Empiricus có ích gì khi đọc các tuyên bố khoa học và chính trị đương đại?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Hoài nghi luận cổ đại**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Epoché** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ataraxia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Isostheneia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hiện tượng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Giáo điều** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lập luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Pyrrho**\n- **Timon**\n- **Aenesidemus**\n- **Sextus Empiricus**\n- **Montaigne**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Sextus Empiricus — Outlines of Pyrrhonism*\n- *Diogenes Laërtius — Lives of the Eminent Philosophers*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Epoché, Ataraxia, Isostheneia và Hiện tượng, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Hoài nghi luận, Chủ nghĩa khắc kỷ và Chủ nghĩa Epicurus.\n\n## Điều cần ghi nhớ\n\n- **Hoài nghi luận cổ đại** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Epoché, Ataraxia và Isostheneia, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Hoài nghi luận, Chủ nghĩa khắc kỷ và Chủ nghĩa Epicurus, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Hoài nghi luận\n- Chủ nghĩa khắc kỷ\n- Chủ nghĩa Epicurus\n"
+    },
+    {
+      "id": "cynic",
+      "name": "Chủ nghĩa Cynic",
+      "en": "Cynicism",
+      "summary": "Diogenes và các nhà Cynic phê phán quy ước xã hội, sống tối giản và tự do theo tự nhiên, dùng lối sống như một lập luận triết học.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Sống theo tự nhiên có nghĩa là từ bỏ văn minh?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Cynic là tiền thân của vô chính phủ hay khắc kỷ?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Phê phán bằng lối sống có hiệu quả hơn phê phán bằng lý lẽ?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ Antisthenes đến Crates và Diogenes thành Sinope, các nhà Cynic đi từ đối thoại với Socrates đến lối sống tự đủ ra sao?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Foucault đọc Cynic qua khái niệm parrhesia, còn Sloterdijk xem đó là 'lý trí cynic' của thời đại — hai cách đọc này bất đồng thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Tự đủ (autarkeia) của Cynic có bài học gì cho các phong trào sống tối giản và chống tiêu dùng hôm nay?"
+        }
+      ],
+      "concepts": [
+        "Tự nhiên",
+        "Quy ước",
+        "Tự đủ",
+        "Parrhesia",
+        "Tối giản",
+        "Tự do"
+      ],
+      "thinkers": [
+        "Antisthenes",
+        "Diogenes thành Sinope",
+        "Crates",
+        "Michel Foucault",
+        "Peter Sloterdijk"
+      ],
+      "texts": [
+        "Diogenes Laërtius — Lives of the Eminent Philosophers",
+        "Foucault — Fearless Speech",
+        "Sloterdijk — Critique of Cynical Reason"
+      ],
+      "related": [
+        "stoicism",
+        "chu-nghia-vo-chinh-phu",
+        "hien-sinh"
+      ],
+      "content": "## Khái quát\n\nDiogenes và các nhà Cynic phê phán quy ước xã hội, sống tối giản và tự do theo tự nhiên, dùng lối sống như một lập luận triết học.\n\n**Chủ nghĩa Cynic** (*Cynicism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Tự nhiên, Quy ước, Tự đủ, Parrhesia, Tối giản và Tự do.\n**Triết gia/tác giả tiêu biểu:** Antisthenes, Diogenes thành Sinope, Crates, Michel Foucault và Peter Sloterdijk.\n**Tác phẩm/nguồn gợi ý:** Diogenes Laërtius — Lives of the Eminent Philosophers, Foucault — Fearless Speech và Sloterdijk — Critique of Cynical Reason.\n**Chủ đề liên quan:** Chủ nghĩa khắc kỷ, Chủ nghĩa vô chính phủ và Chủ nghĩa hiện sinh.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa Cynic** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Sống theo tự nhiên có nghĩa là từ bỏ văn minh?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Sống theo tự nhiên có nghĩa là từ bỏ văn minh?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ Antisthenes đến Crates và Diogenes thành Sinope, các nhà Cynic đi từ đối thoại với Socrates đến lối sống tự đủ ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Foucault đọc Cynic qua khái niệm parrhesia, còn Sloterdijk xem đó là 'lý trí cynic' của thời đại — hai cách đọc này bất đồng thế nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Phê phán bằng lối sống có hiệu quả hơn phê phán bằng lý lẽ?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Cynic là tiền thân của vô chính phủ hay khắc kỷ?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Tự đủ (autarkeia) của Cynic có bài học gì cho các phong trào sống tối giản và chống tiêu dùng hôm nay?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa Cynic**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy ước** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự đủ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Parrhesia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tối giản** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Antisthenes**\n- **Diogenes thành Sinope**\n- **Crates**\n- **Michel Foucault**\n- **Peter Sloterdijk**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Diogenes Laërtius — Lives of the Eminent Philosophers*\n- *Foucault — Fearless Speech*\n- *Sloterdijk — Critique of Cynical Reason*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tự nhiên, Quy ước, Tự đủ và Parrhesia, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa khắc kỷ, Chủ nghĩa vô chính phủ và Chủ nghĩa hiện sinh.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa Cynic** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tự nhiên, Quy ước và Tự đủ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa khắc kỷ, Chủ nghĩa vô chính phủ và Chủ nghĩa hiện sinh, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa khắc kỷ\n- Chủ nghĩa vô chính phủ\n- Chủ nghĩa hiện sinh\n"
+    },
+    {
+      "id": "tan-plato",
+      "name": "Tân Plato",
+      "en": "Neoplatonism",
+      "summary": "Plotinus và các nhà Tân Plato xây dựng hệ thống vũ trụ phát sinh từ Cái Một, qua Trí tuệ và Linh hồn, ảnh hưởng mạnh đến Kitô giáo, Hồi giáo và Do Thái giáo.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Cái Một có thể diễn đạt bằng ngôn ngữ?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Vũ trụ phát sinh từ Cái Một có phải là thuyết phát lưu?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Tân Plato có ảnh hưởng đến thần học Hồi giáo và Kitô giáo thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Porphyry đóng vai trò gì trong việc sưu tầm và phân loại các Enneads, và điều đó ảnh hưởng thế nào tới hình dạng 'Tân Plato' mà ta biết ngày nay?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Plotinus, Iamblichus và Proclus giải thích khác nhau thế nào mối quan hệ giữa Cái Một, Trí tuệ và Linh hồn?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Linh hồn trong Tân Plato khác linh hồn của Plato ở điểm nào, khi nó được sinh ra từ Trí tuệ và phải trở về nguồn gốc qua chiêm nghiệm?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Ý tưởng 'Cái Một tốt thuần túy' có thể dùng để suy nghĩ về mục đích của vũ trụ trong bối cảnh vũ trụ luận khoa học đương đại ra sao?"
+        }
+      ],
+      "concepts": [
+        "Cái Một",
+        "Phát lưu",
+        "Trí tuệ",
+        "Linh hồn",
+        "Hồi quy",
+        "Chiêm nghiệm"
+      ],
+      "thinkers": [
+        "Plotinus",
+        "Porphyry",
+        "Proclus",
+        "Iamblichus",
+        "Damascius"
+      ],
+      "texts": [
+        "Plotinus — Enneads",
+        "Proclus — Elements of Theology",
+        "Porphyry — Life of Plotinus"
+      ],
+      "related": [
+        "plato",
+        "than-bi-hoc",
+        "kinh-vien"
+      ],
+      "content": "## Khái quát\n\nPlotinus và các nhà Tân Plato xây dựng hệ thống vũ trụ phát sinh từ Cái Một, qua Trí tuệ và Linh hồn, ảnh hưởng mạnh đến Kitô giáo, Hồi giáo và Do Thái giáo.\n\n**Tân Plato** (*Neoplatonism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Cái Một, Phát lưu, Trí tuệ, Linh hồn, Hồi quy và Chiêm nghiệm.\n**Triết gia/tác giả tiêu biểu:** Plotinus, Porphyry, Proclus, Iamblichus và Damascius.\n**Tác phẩm/nguồn gợi ý:** Plotinus — Enneads, Proclus — Elements of Theology và Porphyry — Life of Plotinus.\n**Chủ đề liên quan:** Plato & Thuyết ý niệm, Thần bí học và Triết học kinh viện.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tân Plato** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cái Một có thể diễn đạt bằng ngôn ngữ?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Cái Một có thể diễn đạt bằng ngôn ngữ?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Porphyry đóng vai trò gì trong việc sưu tầm và phân loại các Enneads, và điều đó ảnh hưởng thế nào tới hình dạng 'Tân Plato' mà ta biết ngày nay?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Plotinus, Iamblichus và Proclus giải thích khác nhau thế nào mối quan hệ giữa Cái Một, Trí tuệ và Linh hồn?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Vũ trụ phát sinh từ Cái Một có phải là thuyết phát lưu?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Tân Plato có ảnh hưởng đến thần học Hồi giáo và Kitô giáo thế nào?\n- Linh hồn trong Tân Plato khác linh hồn của Plato ở điểm nào, khi nó được sinh ra từ Trí tuệ và phải trở về nguồn gốc qua chiêm nghiệm?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Ý tưởng 'Cái Một tốt thuần túy' có thể dùng để suy nghĩ về mục đích của vũ trụ trong bối cảnh vũ trụ luận khoa học đương đại ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tân Plato**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Cái Một** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phát lưu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trí tuệ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Linh hồn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hồi quy** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chiêm nghiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plotinus**\n- **Porphyry**\n- **Proclus**\n- **Iamblichus**\n- **Damascius**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Plotinus — Enneads*\n- *Proclus — Elements of Theology*\n- *Porphyry — Life of Plotinus*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Cái Một, Phát lưu, Trí tuệ và Linh hồn, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Plato & Thuyết ý niệm, Thần bí học và Triết học kinh viện.\n\n## Điều cần ghi nhớ\n\n- **Tân Plato** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Cái Một, Phát lưu và Trí tuệ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Plato & Thuyết ý niệm, Thần bí học và Triết học kinh viện, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Plato & Thuyết ý niệm\n- Thần bí học\n- Triết học kinh viện\n"
+    },
+    {
+      "id": "kinh-vien",
+      "name": "Triết học kinh viện",
+      "en": "Scholasticism",
+      "summary": "Phương pháp triết học thời Trung cổ dung hòa đức tin Kitô giáo với triết học Aristotle, nổi bật với tranh luận về phổ quát và thần học lý tính.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Triết học có phải là 'đầy tớ' của thần học?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Tranh luận phổ quát (universals) có còn ý nghĩa?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Phương pháp kinh viện có thể áp dụng cho vấn đề hiện đại?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Danh nghĩa luận (nominalism) và hiện thực luận (realism) của Anselm, Ockham và Scotus tranh luận về điều gì khi bàn về phổ quát?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Mục đích của Abelard khi viết Sic et Non — đặt cạnh nhau các trích dẫn trái ngược của các Giáo phụ — nói lên điều gì về thẩm quyền giáo hội thời Trung cổ?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Thomism, Scotism và Ockhamism bất đồng thế nào về mối quan hệ giữa lý trí, đức tin và quyền toàn năng của Thiên Chúa?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Luật tự nhiên trong kinh viện khác luật tự nhiên của khắc kỷ ra sao, khi cả hai đều gắn chuẩn mực với lý trí?"
+        }
+      ],
+      "concepts": [
+        "Phổ quát",
+        "Danh nghĩa luận",
+        "Hiện thực luận",
+        "Tranh luận",
+        "Thần học",
+        "Luật tự nhiên"
+      ],
+      "thinkers": [
+        "Anselm",
+        "Peter Abelard",
+        "William xứ Ockham",
+        "Thomas Aquinas",
+        "Duns Scotus"
+      ],
+      "texts": [
+        "Anselm — Proslogion",
+        "Abelard — Sic et Non",
+        "Aquinas — Summa Theologiae"
+      ],
+      "related": [
+        "thomas-aquinas",
+        "aristotle",
+        "triet-hoc-ve-thuong-de"
+      ],
+      "content": "## Khái quát\n\nPhương pháp triết học thời Trung cổ dung hòa đức tin Kitô giáo với triết học Aristotle, nổi bật với tranh luận về phổ quát và thần học lý tính.\n\n**Triết học kinh viện** (*Scholasticism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Phổ quát, Danh nghĩa luận, Hiện thực luận, Tranh luận, Thần học và Luật tự nhiên.\n**Triết gia/tác giả tiêu biểu:** Anselm, Peter Abelard, William xứ Ockham, Thomas Aquinas và Duns Scotus.\n**Tác phẩm/nguồn gợi ý:** Anselm — Proslogion, Abelard — Sic et Non và Aquinas — Summa Theologiae.\n**Chủ đề liên quan:** Thomas Aquinas & Thomism, Aristotle & Chủ nghĩa Aristotle và Triết học về Thượng đế.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học kinh viện** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Triết học có phải là 'đầy tớ' của thần học?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Danh nghĩa luận (nominalism) và hiện thực luận (realism) của Anselm, Ockham và Scotus tranh luận về điều gì khi bàn về phổ quát?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Mục đích của Abelard khi viết Sic et Non — đặt cạnh nhau các trích dẫn trái ngược của các Giáo phụ — nói lên điều gì về thẩm quyền giáo hội thời Trung cổ?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Thomism, Scotism và Ockhamism bất đồng thế nào về mối quan hệ giữa lý trí, đức tin và quyền toàn năng của Thiên Chúa?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Triết học có phải là 'đầy tớ' của thần học?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Luật tự nhiên trong kinh viện khác luật tự nhiên của khắc kỷ ra sao, khi cả hai đều gắn chuẩn mực với lý trí?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Tranh luận phổ quát (universals) có còn ý nghĩa?\n- Phương pháp kinh viện có thể áp dụng cho vấn đề hiện đại?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học kinh viện**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Phổ quát** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Danh nghĩa luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hiện thực luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tranh luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thần học** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Luật tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Anselm**\n- **Peter Abelard**\n- **William xứ Ockham**\n- **Thomas Aquinas**\n- **Duns Scotus**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Anselm — Proslogion*\n- *Abelard — Sic et Non*\n- *Aquinas — Summa Theologiae*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Phổ quát, Danh nghĩa luận, Hiện thực luận và Tranh luận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Thomas Aquinas & Thomism, Aristotle & Chủ nghĩa Aristotle và Triết học về Thượng đế.\n\n## Điều cần ghi nhớ\n\n- **Triết học kinh viện** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Phổ quát, Danh nghĩa luận và Hiện thực luận, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Thomas Aquinas & Thomism, Aristotle & Chủ nghĩa Aristotle và Triết học về Thượng đế, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Thomas Aquinas & Thomism\n- Aristotle & Chủ nghĩa Aristotle\n- Triết học về Thượng đế\n"
+    },
+    {
+      "id": "thomas-aquinas",
+      "name": "Thomas Aquinas & Thomism",
+      "en": "Thomas Aquinas and Thomism",
+      "summary": "Tổng hợp Kitô giáo và Aristotle của Aquinas về Thượng đế, luật tự nhiên, đức hạnh và tri thức, nền tảng của triết học Công giáo.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Năm chứng minh của Aquinas có còn thuyết phục?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Luật tự nhiên có thể là nền tảng đạo đức phổ quát?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Đức tin và lý trí hài hòa thế nào trong Thomism?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Aquinas xếp triết học vào thứ bậc nào dưới thần học trong Summa Theologiae, và điều đó ảnh hưởng thế nào tới cách ông đọc lại Aristotle?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Aquinas, Maritain và Gilson đọc khác nhau ra sao về vai trò của lý trí tự nhiên trong việc lập luận về chân lý thần học?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khung 'tính đức' của MacIntyre trong After Virtue khác khung đức hạnh ba phần của Aquinas ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Lý thuyết luật tự nhiên của Aquinas có thể áp dụng vào đạo đức y tế và đạo đức sinh học hiện nay không?"
+        }
+      ],
+      "concepts": [
+        "Luật tự nhiên",
+        "Năm chứng minh",
+        "Đức hạnh",
+        "Ân sủng",
+        "Trí tuệ",
+        "Hài hòa đức tin – lý trí"
+      ],
+      "thinkers": [
+        "Thomas Aquinas",
+        "Albertus Magnus",
+        "Jacques Maritain",
+        "Étienne Gilson",
+        "Alasdair MacIntyre"
+      ],
+      "texts": [
+        "Aquinas — Summa Theologiae",
+        "Aquinas — Summa contra Gentiles",
+        "MacIntyre — After Virtue"
+      ],
+      "related": [
+        "kinh-vien",
+        "triet-hoc-ve-thuong-de",
+        "triet-hoc-luat"
+      ],
+      "content": "## Khái quát\n\nTổng hợp Kitô giáo và Aristotle của Aquinas về Thượng đế, luật tự nhiên, đức hạnh và tri thức, nền tảng của triết học Công giáo.\n\n**Thomas Aquinas & Thomism** (*Thomas Aquinas and Thomism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Luật tự nhiên, Năm chứng minh, Đức hạnh, Ân sủng, Trí tuệ và Hài hòa đức tin – lý trí.\n**Triết gia/tác giả tiêu biểu:** Thomas Aquinas, Albertus Magnus, Jacques Maritain, Étienne Gilson và Alasdair MacIntyre.\n**Tác phẩm/nguồn gợi ý:** Aquinas — Summa Theologiae, Aquinas — Summa contra Gentiles và MacIntyre — After Virtue.\n**Chủ đề liên quan:** Triết học kinh viện, Triết học về Thượng đế và Triết học luật.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thomas Aquinas & Thomism** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Năm chứng minh của Aquinas có còn thuyết phục?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Đức tin và lý trí hài hòa thế nào trong Thomism?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Aquinas xếp triết học vào thứ bậc nào dưới thần học trong Summa Theologiae, và điều đó ảnh hưởng thế nào tới cách ông đọc lại Aristotle?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Aquinas, Maritain và Gilson đọc khác nhau ra sao về vai trò của lý trí tự nhiên trong việc lập luận về chân lý thần học?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Năm chứng minh của Aquinas có còn thuyết phục?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khung 'tính đức' của MacIntyre trong After Virtue khác khung đức hạnh ba phần của Aquinas ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Luật tự nhiên có thể là nền tảng đạo đức phổ quát?\n- Lý thuyết luật tự nhiên của Aquinas có thể áp dụng vào đạo đức y tế và đạo đức sinh học hiện nay không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thomas Aquinas & Thomism**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Luật tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Năm chứng minh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đức hạnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ân sủng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trí tuệ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hài hòa đức tin – lý trí** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Thomas Aquinas**\n- **Albertus Magnus**\n- **Jacques Maritain**\n- **Étienne Gilson**\n- **Alasdair MacIntyre**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Aquinas — Summa Theologiae*\n- *Aquinas — Summa contra Gentiles*\n- *MacIntyre — After Virtue*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Luật tự nhiên, Năm chứng minh, Đức hạnh và Ân sủng, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học kinh viện, Triết học về Thượng đế và Triết học luật.\n\n## Điều cần ghi nhớ\n\n- **Thomas Aquinas & Thomism** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Luật tự nhiên, Năm chứng minh và Đức hạnh, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học kinh viện, Triết học về Thượng đế và Triết học luật, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học kinh viện\n- Triết học về Thượng đế\n- Triết học luật\n"
+    },
+    {
+      "id": "khai-sang",
+      "name": "Khai sáng",
+      "en": "The Enlightenment",
+      "summary": "Phong trào thế kỷ XVII–XVIII đề cao lý trí, tự do, khoa học và phê phán thẩm quyền truyền thống.",
+      "questions": [
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khai sáng có thực sự giải phóng con người?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Lý trí khai sáng có thể trở thành một hình thức thống trị mới?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Di sản khai sáng còn gì trong xã hội hôm nay?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Kant định nghĩa khai sáng bằng câu 'sapere aude' và hình ảnh 'màn chắn tự áp' trong bài viết nổi tiếng của mình — nội dung của chúng mang ý nghĩa gì?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Rousseau phản đối lý trí khai sáng ra sao, và sự khác biệt giữa Rousseau và Voltaire về nguồn gốc đạo đức nói lên điều gì?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Encyclopédie của Diderot và d'Alembert khác chủ nghĩa tự do của Locke và Mill về điều gì, khi cả hai đều tuyên bố bảo vệ cá nhân?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Việc 'tự dám biết' của Kant có thể làm chuẩn để phê phán thuật toán và nền tảng hóa tri thức trong thời đại số không?"
+        }
+      ],
+      "concepts": [
+        "Lý trí",
+        "Tự do",
+        "Tiến bộ",
+        "Phê phán",
+        "Khoa học",
+        "Nhân quyền"
+      ],
+      "thinkers": [
+        "Immanuel Kant",
+        "Voltaire",
+        "Jean-Jacques Rousseau",
+        "Denis Diderot",
+        "Montesquieu"
+      ],
+      "texts": [
+        "Kant — What Is Enlightenment?",
+        "Voltaire — Philosophical Dictionary",
+        "Diderot & d'Alembert — Encyclopédie"
+      ],
+      "related": [
+        "kant",
+        "tien-bo",
+        "chu-nghia-tu-do"
+      ],
+      "content": "## Khái quát\n\nPhong trào thế kỷ XVII–XVIII đề cao lý trí, tự do, khoa học và phê phán thẩm quyền truyền thống.\n\n**Khai sáng** (*The Enlightenment*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Lý trí, Tự do, Tiến bộ, Phê phán, Khoa học và Nhân quyền.\n**Triết gia/tác giả tiêu biểu:** Immanuel Kant, Voltaire, Jean-Jacques Rousseau, Denis Diderot và Montesquieu.\n**Tác phẩm/nguồn gợi ý:** Kant — What Is Enlightenment?, Voltaire — Philosophical Dictionary và Diderot & d'Alembert — Encyclopédie.\n**Chủ đề liên quan:** Immanuel Kant, Tiến bộ và Chủ nghĩa tự do.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Khai sáng** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Khai sáng có thực sự giải phóng con người?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Kant định nghĩa khai sáng bằng câu 'sapere aude' và hình ảnh 'màn chắn tự áp' trong bài viết nổi tiếng của mình — nội dung của chúng mang ý nghĩa gì?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khai sáng có thực sự giải phóng con người?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Rousseau phản đối lý trí khai sáng ra sao, và sự khác biệt giữa Rousseau và Voltaire về nguồn gốc đạo đức nói lên điều gì?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Lý trí khai sáng có thể trở thành một hình thức thống trị mới?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Encyclopédie của Diderot và d'Alembert khác chủ nghĩa tự do của Locke và Mill về điều gì, khi cả hai đều tuyên bố bảo vệ cá nhân?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Di sản khai sáng còn gì trong xã hội hôm nay?\n- Việc 'tự dám biết' của Kant có thể làm chuẩn để phê phán thuật toán và nền tảng hóa tri thức trong thời đại số không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Khai sáng**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Lý trí** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tiến bộ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phê phán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khoa học** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân quyền** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Immanuel Kant**\n- **Voltaire**\n- **Jean-Jacques Rousseau**\n- **Denis Diderot**\n- **Montesquieu**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kant — What Is Enlightenment?*\n- *Voltaire — Philosophical Dictionary*\n- *Diderot & d'Alembert — Encyclopédie*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Lý trí, Tự do, Tiến bộ và Phê phán, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Immanuel Kant, Tiến bộ và Chủ nghĩa tự do.\n\n## Điều cần ghi nhớ\n\n- **Khai sáng** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Lý trí, Tự do và Tiến bộ, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Immanuel Kant, Tiến bộ và Chủ nghĩa tự do, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Immanuel Kant\n- Tiến bộ\n- Chủ nghĩa tự do\n"
+    },
+    {
+      "id": "duy-ly-hien-dai",
+      "name": "Duy lý luận hiện đại",
+      "en": "Modern Rationalism",
+      "summary": "Descartes, Spinoza và Leibniz xây dựng triết học từ lý trí và các nguyên lý tiên nghiệm, tìm nền tảng chắc chắn cho tri thức.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Cogito có thực sự là nền tảng không thể nghi ngờ?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thuyết song song của Spinoza giải quyết vấn đề tâm – thân?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Thuyết đơn tử của Leibniz có còn giá trị?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao Descartes, sau khi viết Meditations, lại trình bày triết học theo lối dễ hiểu hơn cho độc giả không chuyên triết học?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Descartes, Spinoza và Leibniz dựng ba hệ thống triết học trên nền hình học khác nhau như thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Ý niệm bẩm sinh của Leibniz khác cogito của Descartes ở điểm nào, khi cả hai tuyên bố nền tảng chắc chắn cho tri thức?"
+        }
+      ],
+      "concepts": [
+        "Cogito",
+        "Ý niệm bẩm sinh",
+        "Bản thể",
+        "Đơn tử",
+        "Tiên nghiệm",
+        "Hình học"
+      ],
+      "thinkers": [
+        "René Descartes",
+        "Baruch Spinoza",
+        "Gottfried Wilhelm Leibniz",
+        "Nicolas Malebranche",
+        "Christian Wolff"
+      ],
+      "texts": [
+        "Descartes — Meditations",
+        "Spinoza — Ethics",
+        "Leibniz — Monadology"
+      ],
+      "related": [
+        "duy-ly-luan",
+        "duy-nghiem-hien-dai",
+        "kant"
+      ],
+      "content": "## Khái quát\n\nDescartes, Spinoza và Leibniz xây dựng triết học từ lý trí và các nguyên lý tiên nghiệm, tìm nền tảng chắc chắn cho tri thức.\n\n**Duy lý luận hiện đại** (*Modern Rationalism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Cogito, Ý niệm bẩm sinh, Bản thể, Đơn tử, Tiên nghiệm và Hình học.\n**Triết gia/tác giả tiêu biểu:** René Descartes, Baruch Spinoza, Gottfried Wilhelm Leibniz, Nicolas Malebranche và Christian Wolff.\n**Tác phẩm/nguồn gợi ý:** Descartes — Meditations, Spinoza — Ethics và Leibniz — Monadology.\n**Chủ đề liên quan:** Duy lý luận, Duy nghiệm luận hiện đại và Immanuel Kant.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Duy lý luận hiện đại** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cogito có thực sự là nền tảng không thể nghi ngờ?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Cogito có thực sự là nền tảng không thể nghi ngờ?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao Descartes, sau khi viết Meditations, lại trình bày triết học theo lối dễ hiểu hơn cho độc giả không chuyên triết học?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Descartes, Spinoza và Leibniz dựng ba hệ thống triết học trên nền hình học khác nhau như thế nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thuyết song song của Spinoza giải quyết vấn đề tâm – thân?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Ý niệm bẩm sinh của Leibniz khác cogito của Descartes ở điểm nào, khi cả hai tuyên bố nền tảng chắc chắn cho tri thức?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Thuyết đơn tử của Leibniz có còn giá trị?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Duy lý luận hiện đại**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Cogito** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý niệm bẩm sinh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bản thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đơn tử** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tiên nghiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hình học** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **René Descartes**\n- **Baruch Spinoza**\n- **Gottfried Wilhelm Leibniz**\n- **Nicolas Malebranche**\n- **Christian Wolff**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Descartes — Meditations*\n- *Spinoza — Ethics*\n- *Leibniz — Monadology*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Cogito, Ý niệm bẩm sinh, Bản thể và Đơn tử, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Duy lý luận, Duy nghiệm luận hiện đại và Immanuel Kant.\n\n## Điều cần ghi nhớ\n\n- **Duy lý luận hiện đại** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Cogito, Ý niệm bẩm sinh và Bản thể, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Duy lý luận, Duy nghiệm luận hiện đại và Immanuel Kant, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Duy lý luận\n- Duy nghiệm luận hiện đại\n- Immanuel Kant\n"
+    },
+    {
+      "id": "duy-nghiem-hien-dai",
+      "name": "Duy nghiệm luận hiện đại",
+      "en": "Modern Empiricism",
+      "summary": "Locke, Berkeley và Hume khẳng định kinh nghiệm là nguồn gốc tri thức, dẫn đến những thách thức sâu sắc về nhân quả và bản thể.",
+      "questions": [
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Chủ nghĩa duy tâm của Berkeley có phải là hệ quả logic của duy nghiệm?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Hume có phá hủy nền tảng của khoa học?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Duy nghiệm hiện đại dẫn đến triết học phân tích thế nào?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tabula rasa của Locke và các loại ấn tượng — cảm giác và phản chiếu — mà Bacon, Locke và Hume đặt vào nó khác nhau thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hume phản biện nguyên nhân và tất định như thế nào, và Thomas Reid phản hồi ra sao bằng chủ nghĩa trực giác (common sense)?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Duy nghiệm của Hume còn giữ được sức thuyết phục trong tâm lý học nhận thức và các nghiên cứu về ý thức đương đại không?"
+        }
+      ],
+      "concepts": [
+        "Tabula rasa",
+        "Ấn tượng",
+        "Ý niệm",
+        "Nhân quả",
+        "Duy tâm chủ quan",
+        "Hoài nghi"
+      ],
+      "thinkers": [
+        "John Locke",
+        "George Berkeley",
+        "David Hume",
+        "Thomas Reid",
+        "Francis Bacon"
+      ],
+      "texts": [
+        "Locke — Essay Concerning Human Understanding",
+        "Berkeley — A Treatise Concerning the Principles of Human Knowledge",
+        "Hume — A Treatise of Human Nature"
+      ],
+      "related": [
+        "duy-nghiem-luan",
+        "duy-ly-hien-dai",
+        "kant"
+      ],
+      "content": "## Khái quát\n\nLocke, Berkeley và Hume khẳng định kinh nghiệm là nguồn gốc tri thức, dẫn đến những thách thức sâu sắc về nhân quả và bản thể.\n\n**Duy nghiệm luận hiện đại** (*Modern Empiricism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Tabula rasa, Ấn tượng, Ý niệm, Nhân quả, Duy tâm chủ quan và Hoài nghi.\n**Triết gia/tác giả tiêu biểu:** John Locke, George Berkeley, David Hume, Thomas Reid và Francis Bacon.\n**Tác phẩm/nguồn gợi ý:** Locke — Essay Concerning Human Understanding, Berkeley — A Treatise Concerning the Principles of Human Knowledge và Hume — A Treatise of Human Nature.\n**Chủ đề liên quan:** Duy nghiệm luận, Duy lý luận hiện đại và Immanuel Kant.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Duy nghiệm luận hiện đại** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Chủ nghĩa duy tâm của Berkeley có phải là hệ quả logic của duy nghiệm?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Tabula rasa của Locke và các loại ấn tượng — cảm giác và phản chiếu — mà Bacon, Locke và Hume đặt vào nó khác nhau thế nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Duy nghiệm hiện đại dẫn đến triết học phân tích thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hume phản biện nguyên nhân và tất định như thế nào, và Thomas Reid phản hồi ra sao bằng chủ nghĩa trực giác (common sense)?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Hume có phá hủy nền tảng của khoa học?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Chủ nghĩa duy tâm của Berkeley có phải là hệ quả logic của duy nghiệm?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Duy nghiệm của Hume còn giữ được sức thuyết phục trong tâm lý học nhận thức và các nghiên cứu về ý thức đương đại không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Duy nghiệm luận hiện đại**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tabula rasa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ấn tượng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý niệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhân quả** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Duy tâm chủ quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hoài nghi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **John Locke**\n- **George Berkeley**\n- **David Hume**\n- **Thomas Reid**\n- **Francis Bacon**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Locke — Essay Concerning Human Understanding*\n- *Berkeley — A Treatise Concerning the Principles of Human Knowledge*\n- *Hume — A Treatise of Human Nature*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tabula rasa, Ấn tượng, Ý niệm và Nhân quả, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Duy nghiệm luận, Duy lý luận hiện đại và Immanuel Kant.\n\n## Điều cần ghi nhớ\n\n- **Duy nghiệm luận hiện đại** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tabula rasa, Ấn tượng và Ý niệm, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Duy nghiệm luận, Duy lý luận hiện đại và Immanuel Kant, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Duy nghiệm luận\n- Duy lý luận hiện đại\n- Immanuel Kant\n"
+    },
+    {
+      "id": "kant",
+      "name": "Immanuel Kant",
+      "en": "Immanuel Kant",
+      "summary": "Kant dung hòa duy lý và duy nghiệm bằng cách phân tích điều kiện tiên nghiệm của kinh nghiệm, đồng thời đặt nền tảng đạo đức học nghĩa vụ.",
+      "questions": [
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Kant có thực sự vượt qua Hume?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Vật tự thân (Ding an sich) có thể biết được không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Đạo đức học Kant có quá hình thức và thiếu cảm xúc?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Bối cảnh tranh luận nào sau Kant dẫn đến khái niệm 'phán đoán phản biện' (Kritik) trong Critique of Pure Reason?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Schiller, Fichte và Korsgaard lấy cảm hứng từ Kant theo những hướng khác nhau ra sao — thẩm mỹ, tự ý thức và lý trí thực hành — và bất đồng ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Kant có thể làm nền tảng cho một cuộc tranh luận về trách nhiệm đạo đức của kỹ sư và trí tuệ nhân tạo hôm nay không?"
+        }
+      ],
+      "concepts": [
+        "Tiên nghiệm",
+        "Hiện tượng – vật tự thân",
+        "Mệnh lệnh tuyệt đối",
+        "Tự trị",
+        "Phán đoán",
+        "Khai sáng"
+      ],
+      "thinkers": [
+        "Immanuel Kant",
+        "Johann Gottlieb Fichte",
+        "Friedrich Schiller",
+        "John Rawls",
+        "Christine Korsgaard"
+      ],
+      "texts": [
+        "Kant — Critique of Pure Reason",
+        "Kant — Groundwork",
+        "Kant — Critique of Judgment"
+      ],
+      "related": [
+        "duy-ly-hien-dai",
+        "duy-nghiem-hien-dai",
+        "hegel-bien-chung"
+      ],
+      "content": "## Khái quát\n\nKant dung hòa duy lý và duy nghiệm bằng cách phân tích điều kiện tiên nghiệm của kinh nghiệm, đồng thời đặt nền tảng đạo đức học nghĩa vụ.\n\n**Immanuel Kant** (*Immanuel Kant*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Tiên nghiệm, Hiện tượng – vật tự thân, Mệnh lệnh tuyệt đối, Tự trị, Phán đoán và Khai sáng.\n**Triết gia/tác giả tiêu biểu:** Immanuel Kant, Johann Gottlieb Fichte, Friedrich Schiller, John Rawls và Christine Korsgaard.\n**Tác phẩm/nguồn gợi ý:** Kant — Critique of Pure Reason, Kant — Groundwork và Kant — Critique of Judgment.\n**Chủ đề liên quan:** Duy lý luận hiện đại, Duy nghiệm luận hiện đại và Hegel & Biện chứng.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Immanuel Kant** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Kant có thực sự vượt qua Hume?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Vật tự thân (Ding an sich) có thể biết được không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Bối cảnh tranh luận nào sau Kant dẫn đến khái niệm 'phán đoán phản biện' (Kritik) trong Critique of Pure Reason?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Schiller, Fichte và Korsgaard lấy cảm hứng từ Kant theo những hướng khác nhau ra sao — thẩm mỹ, tự ý thức và lý trí thực hành — và bất đồng ở điểm nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Đạo đức học Kant có quá hình thức và thiếu cảm xúc?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Kant có thực sự vượt qua Hume?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Kant có thể làm nền tảng cho một cuộc tranh luận về trách nhiệm đạo đức của kỹ sư và trí tuệ nhân tạo hôm nay không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Immanuel Kant**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tiên nghiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hiện tượng – vật tự thân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mệnh lệnh tuyệt đối** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự trị** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phán đoán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khai sáng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Immanuel Kant**\n- **Johann Gottlieb Fichte**\n- **Friedrich Schiller**\n- **John Rawls**\n- **Christine Korsgaard**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kant — Critique of Pure Reason*\n- *Kant — Groundwork*\n- *Kant — Critique of Judgment*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tiên nghiệm, Hiện tượng – vật tự thân, Mệnh lệnh tuyệt đối và Tự trị, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Duy lý luận hiện đại, Duy nghiệm luận hiện đại và Hegel & Biện chứng.\n\n## Điều cần ghi nhớ\n\n- **Immanuel Kant** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tiên nghiệm, Hiện tượng – vật tự thân và Mệnh lệnh tuyệt đối, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Duy lý luận hiện đại, Duy nghiệm luận hiện đại và Hegel & Biện chứng, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Duy lý luận hiện đại\n- Duy nghiệm luận hiện đại\n- Hegel & Biện chứng\n"
+    },
+    {
+      "id": "hegel-bien-chung",
+      "name": "Hegel & Biện chứng",
+      "en": "Hegel and Dialectics",
+      "summary": "Hegel xây dựng hệ thống duy tâm biện chứng về sự tự phát triển của Tinh thần qua lịch sử, mâu thuẫn và tha hóa.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Biện chứng Hegel có phải là logic của thực tại?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Lịch sử có phải là sự tự nhận thức của Tinh thần?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hegel có thể bị đọc theo hướng tiến bộ hay bảo thủ?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao Hồi giáo, Kitô giáo và các cuộc cách mạng Pháp lại chiếm những vị trí trọng tâm trong Phenomenology of Spirit?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Tha hóa trong hệ thống của Hegel khác ý tưởng tha hóa mà Marx phê phán trong phân tích nền sản xuất tư bản thế kỷ XIX ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khái niệm 'thừa nhận' (Anerkennung) của Hegel có còn là công cụ phân tích hợp lệ cho các xung đột danh tính và công nhận trong xã hội đương đại không?"
+        }
+      ],
+      "concepts": [
+        "Tinh thần",
+        "Biện chứng",
+        "Tha hóa",
+        "Thừa nhận",
+        "Lịch sử",
+        "Tự do"
+      ],
+      "thinkers": [
+        "G.W.F. Hegel",
+        "Alexandre Kojève",
+        "Charles Taylor",
+        "Slavoj Žižek",
+        "Robert Pippin"
+      ],
+      "texts": [
+        "Hegel — Phenomenology of Spirit",
+        "Hegel — Science of Logic",
+        "Hegel — Philosophy of Right"
+      ],
+      "related": [
+        "bien-chung-phap",
+        "kant",
+        "chu-nghia-marx"
+      ],
+      "content": "## Khái quát\n\nHegel xây dựng hệ thống duy tâm biện chứng về sự tự phát triển của Tinh thần qua lịch sử, mâu thuẫn và tha hóa.\n\n**Hegel & Biện chứng** (*Hegel and Dialectics*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Tinh thần, Biện chứng, Tha hóa, Thừa nhận, Lịch sử và Tự do.\n**Triết gia/tác giả tiêu biểu:** G.W.F. Hegel, Alexandre Kojève, Charles Taylor, Slavoj Žižek và Robert Pippin.\n**Tác phẩm/nguồn gợi ý:** Hegel — Phenomenology of Spirit, Hegel — Science of Logic và Hegel — Philosophy of Right.\n**Chủ đề liên quan:** Biện chứng pháp, Immanuel Kant và Chủ nghĩa Marx.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Hegel & Biện chứng** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Biện chứng Hegel có phải là logic của thực tại?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Biện chứng Hegel có phải là logic của thực tại?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao Hồi giáo, Kitô giáo và các cuộc cách mạng Pháp lại chiếm những vị trí trọng tâm trong Phenomenology of Spirit?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hegel có thể bị đọc theo hướng tiến bộ hay bảo thủ?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Lịch sử có phải là sự tự nhận thức của Tinh thần?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Tha hóa trong hệ thống của Hegel khác ý tưởng tha hóa mà Marx phê phán trong phân tích nền sản xuất tư bản thế kỷ XIX ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khái niệm 'thừa nhận' (Anerkennung) của Hegel có còn là công cụ phân tích hợp lệ cho các xung đột danh tính và công nhận trong xã hội đương đại không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Hegel & Biện chứng**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tinh thần** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biện chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tha hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Thừa nhận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lịch sử** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **G.W.F. Hegel**\n- **Alexandre Kojève**\n- **Charles Taylor**\n- **Slavoj Žižek**\n- **Robert Pippin**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Hegel — Phenomenology of Spirit*\n- *Hegel — Science of Logic*\n- *Hegel — Philosophy of Right*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tinh thần, Biện chứng, Tha hóa và Thừa nhận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Biện chứng pháp, Immanuel Kant và Chủ nghĩa Marx.\n\n## Điều cần ghi nhớ\n\n- **Hegel & Biện chứng** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tinh thần, Biện chứng và Tha hóa, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Biện chứng pháp, Immanuel Kant và Chủ nghĩa Marx, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Biện chứng pháp\n- Immanuel Kant\n- Chủ nghĩa Marx\n"
+    },
+    {
+      "id": "duy-tam-duc",
+      "name": "Duy tâm Đức",
+      "en": "German Idealism",
+      "summary": "Trào lưu từ Fichte, Schelling đến Hegel cho rằng thực tại căn bản là tinh thần hay hoạt động tự ý thức, mở đường cho nhiều triết học hiện đại.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Duy tâm Đức có phải là một dạng duy ngã?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tự nhiên có vai trò gì trong hệ thống duy tâm?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Duy tâm Đức đã bị khoa học tự nhiên vượt qua chưa?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Fichte, Schelling và Hegel xử lý khác nhau thế nào mối quan hệ giữa tự ý thức và tự nhiên — từ 'cái tôi' của Fichte tới Tinh thần của Hegel?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Duy tâm Đức hình thành thế nào trong không khí tranh luận của Đức sau Kant, với Jacobi, Mendelssohn và Herder, và điều đó giải thích gì?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Tự do trong Duy tâm Đức khác tự do của Kant ở điểm nào, khi Hegel xem tự do là sự hiện thực trong lịch sử chứ không phải tự do của chủ thể cá biệt?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khái niệm 'tự thừa nhận' của Duy tâm Đức có thể soi chiếu các tranh chấp nhận thức trong xã hội đa văn hóa hiện đại ra sao?"
+        }
+      ],
+      "concepts": [
+        "Tự ý thức",
+        "Tinh thần tuyệt đối",
+        "Tự nhiên",
+        "Tự do",
+        "Biện chứng",
+        "Tha hóa"
+      ],
+      "thinkers": [
+        "Johann Gottlieb Fichte",
+        "Friedrich Schelling",
+        "G.W.F. Hegel",
+        "Friedrich Hölderlin",
+        "Novalis"
+      ],
+      "texts": [
+        "Fichte — Science of Knowledge",
+        "Schelling — System of Transcendental Idealism",
+        "Hegel — Phenomenology of Spirit"
+      ],
+      "related": [
+        "kant",
+        "hegel-bien-chung",
+        "chu-nghia-duy-tam"
+      ],
+      "content": "## Khái quát\n\nTrào lưu từ Fichte, Schelling đến Hegel cho rằng thực tại căn bản là tinh thần hay hoạt động tự ý thức, mở đường cho nhiều triết học hiện đại.\n\n**Duy tâm Đức** (*German Idealism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Tự ý thức, Tinh thần tuyệt đối, Tự nhiên, Tự do, Biện chứng và Tha hóa.\n**Triết gia/tác giả tiêu biểu:** Johann Gottlieb Fichte, Friedrich Schelling, G.W.F. Hegel, Friedrich Hölderlin và Novalis.\n**Tác phẩm/nguồn gợi ý:** Fichte — Science of Knowledge, Schelling — System of Transcendental Idealism và Hegel — Phenomenology of Spirit.\n**Chủ đề liên quan:** Immanuel Kant, Hegel & Biện chứng và Chủ nghĩa duy tâm.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Duy tâm Đức** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Duy tâm Đức có phải là một dạng duy ngã?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Tự nhiên có vai trò gì trong hệ thống duy tâm?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Duy tâm Đức hình thành thế nào trong không khí tranh luận của Đức sau Kant, với Jacobi, Mendelssohn và Herder, và điều đó giải thích gì?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Fichte, Schelling và Hegel xử lý khác nhau thế nào mối quan hệ giữa tự ý thức và tự nhiên — từ 'cái tôi' của Fichte tới Tinh thần của Hegel?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Duy tâm Đức có phải là một dạng duy ngã?\n- Duy tâm Đức đã bị khoa học tự nhiên vượt qua chưa?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Tự do trong Duy tâm Đức khác tự do của Kant ở điểm nào, khi Hegel xem tự do là sự hiện thực trong lịch sử chứ không phải tự do của chủ thể cá biệt?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khái niệm 'tự thừa nhận' của Duy tâm Đức có thể soi chiếu các tranh chấp nhận thức trong xã hội đa văn hóa hiện đại ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Duy tâm Đức**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tự ý thức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tinh thần tuyệt đối** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biện chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tha hóa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Johann Gottlieb Fichte**\n- **Friedrich Schelling**\n- **G.W.F. Hegel**\n- **Friedrich Hölderlin**\n- **Novalis**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Fichte — Science of Knowledge*\n- *Schelling — System of Transcendental Idealism*\n- *Hegel — Phenomenology of Spirit*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tự ý thức, Tinh thần tuyệt đối, Tự nhiên và Tự do, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Immanuel Kant, Hegel & Biện chứng và Chủ nghĩa duy tâm.\n\n## Điều cần ghi nhớ\n\n- **Duy tâm Đức** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tự ý thức, Tinh thần tuyệt đối và Tự nhiên, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Immanuel Kant, Hegel & Biện chứng và Chủ nghĩa duy tâm, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Immanuel Kant\n- Hegel & Biện chứng\n- Chủ nghĩa duy tâm\n"
+    },
+    {
+      "id": "chu-nghia-duy-vat",
+      "name": "Chủ nghĩa duy vật",
+      "en": "Materialism",
+      "summary": "Lập trường cho rằng vật chất là thực tại căn bản, tinh thần là sản phẩm hay thuộc tính của vật chất.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Duy vật có thể giải thích ý thức hoàn toàn?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Duy vật biện chứng khác duy vật cơ giới thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Duy vật có tất yếu dẫn đến vô thần?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Quy giản của Hobbes — mọi hiện tượng tinh thần đều là chuyển động của vật chất — được hình thức hóa thế nào trong Leviathan?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Thuyết nguyên tử của Democritus, được Lucretius hệ thống hóa, đã truyền cảm hứng cho duy vật cơ giới thế kỷ XVII–XVIII ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Chủ nghĩa quy giản của Dennett có còn là cách giải thích hợp lý cho ý thức trong thời đại máy tính và trí tuệ nhân tạo không?"
+        }
+      ],
+      "concepts": [
+        "Vật chất",
+        "Ý thức",
+        "Quy giản",
+        "Biện chứng",
+        "Tự nhiên",
+        "Siêu hiện"
+      ],
+      "thinkers": [
+        "Democritus",
+        "Thomas Hobbes",
+        "La Mettrie",
+        "Karl Marx",
+        "Daniel Dennett"
+      ],
+      "texts": [
+        "Lucretius — On the Nature of Things",
+        "Hobbes — Leviathan",
+        "Marx — Theses on Feuerbach"
+      ],
+      "related": [
+        "chu-nghia-duy-tam",
+        "van-de-tam-than",
+        "chu-nghia-marx"
+      ],
+      "content": "## Khái quát\n\nLập trường cho rằng vật chất là thực tại căn bản, tinh thần là sản phẩm hay thuộc tính của vật chất.\n\n**Chủ nghĩa duy vật** (*Materialism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Vật chất, Ý thức, Quy giản, Biện chứng, Tự nhiên và Siêu hiện.\n**Triết gia/tác giả tiêu biểu:** Democritus, Thomas Hobbes, La Mettrie, Karl Marx và Daniel Dennett.\n**Tác phẩm/nguồn gợi ý:** Lucretius — On the Nature of Things, Hobbes — Leviathan và Marx — Theses on Feuerbach.\n**Chủ đề liên quan:** Chủ nghĩa duy tâm, Vấn đề tâm – thân và Chủ nghĩa Marx.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa duy vật** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Duy vật có thể giải thích ý thức hoàn toàn?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Quy giản của Hobbes — mọi hiện tượng tinh thần đều là chuyển động của vật chất — được hình thức hóa thế nào trong Leviathan?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Thuyết nguyên tử của Democritus, được Lucretius hệ thống hóa, đã truyền cảm hứng cho duy vật cơ giới thế kỷ XVII–XVIII ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Duy vật biện chứng khác duy vật cơ giới thế nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Duy vật có thể giải thích ý thức hoàn toàn?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Duy vật có tất yếu dẫn đến vô thần?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Chủ nghĩa quy giản của Dennett có còn là cách giải thích hợp lý cho ý thức trong thời đại máy tính và trí tuệ nhân tạo không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa duy vật**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Vật chất** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý thức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy giản** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Biện chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Siêu hiện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Democritus**\n- **Thomas Hobbes**\n- **La Mettrie**\n- **Karl Marx**\n- **Daniel Dennett**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Lucretius — On the Nature of Things*\n- *Hobbes — Leviathan*\n- *Marx — Theses on Feuerbach*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Vật chất, Ý thức, Quy giản và Biện chứng, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa duy tâm, Vấn đề tâm – thân và Chủ nghĩa Marx.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa duy vật** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Vật chất, Ý thức và Quy giản, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa duy tâm, Vấn đề tâm – thân và Chủ nghĩa Marx, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa duy tâm\n- Vấn đề tâm – thân\n- Chủ nghĩa Marx\n"
+    },
+    {
+      "id": "chu-nghia-thuc-dung",
+      "name": "Chủ nghĩa thực dụng",
+      "en": "Pragmatism",
+      "summary": "Peirce, James và Dewey cho rằng ý nghĩa và chân lý của một ý tưởng nằm ở hệ quả thực tiễn của nó.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Chân lý có phải là điều hữu ích để tin?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thực dụng có làm mất đi tính khách quan?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Thực dụng có phải là triết học Mỹ đặc trưng?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Peirce, James và Dewey hiểu 'thực dụng' theo những nghĩa khác nhau ra sao — hệ quả thực tiễn, giá trị tiện nghi, và giá trị của việc điều tra?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Phương pháp 'điều tra' của Dewey khác triết học phân tích mà Rorty và Putnam đại diện ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Định nghĩa 'chân lý như điều có lợi' của James có thể dùng để đánh giá các tuyên bố trong tranh luận y tế và công nghệ ra sao?"
+        }
+      ],
+      "concepts": [
+        "Thực dụng",
+        "Chân lý",
+        "Hệ quả thực tiễn",
+        "Kinh nghiệm",
+        "Dân chủ",
+        "Điều tra"
+      ],
+      "thinkers": [
+        "Charles Sanders Peirce",
+        "William James",
+        "John Dewey",
+        "Richard Rorty",
+        "Hilary Putnam"
+      ],
+      "texts": [
+        "Peirce — How to Make Our Ideas Clear",
+        "James — Pragmatism",
+        "Dewey — Experience and Nature"
+      ],
+      "related": [
+        "chan-ly",
+        "tri-thuc-khoa-hoc",
+        "chu-nghia-thuc-chung"
+      ],
+      "content": "## Khái quát\n\nPeirce, James và Dewey cho rằng ý nghĩa và chân lý của một ý tưởng nằm ở hệ quả thực tiễn của nó.\n\n**Chủ nghĩa thực dụng** (*Pragmatism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Thực dụng, Chân lý, Hệ quả thực tiễn, Kinh nghiệm, Dân chủ và Điều tra.\n**Triết gia/tác giả tiêu biểu:** Charles Sanders Peirce, William James, John Dewey, Richard Rorty và Hilary Putnam.\n**Tác phẩm/nguồn gợi ý:** Peirce — How to Make Our Ideas Clear, James — Pragmatism và Dewey — Experience and Nature.\n**Chủ đề liên quan:** Chân lý, Tri thức khoa học và Chủ nghĩa thực chứng.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa thực dụng** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Chân lý có phải là điều hữu ích để tin?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Chân lý có phải là điều hữu ích để tin?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Thực dụng có phải là triết học Mỹ đặc trưng?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Peirce, James và Dewey hiểu 'thực dụng' theo những nghĩa khác nhau ra sao — hệ quả thực tiễn, giá trị tiện nghi, và giá trị của việc điều tra?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thực dụng có làm mất đi tính khách quan?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Phương pháp 'điều tra' của Dewey khác triết học phân tích mà Rorty và Putnam đại diện ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Định nghĩa 'chân lý như điều có lợi' của James có thể dùng để đánh giá các tuyên bố trong tranh luận y tế và công nghệ ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa thực dụng**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Thực dụng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Chân lý** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hệ quả thực tiễn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Kinh nghiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Dân chủ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Điều tra** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Charles Sanders Peirce**\n- **William James**\n- **John Dewey**\n- **Richard Rorty**\n- **Hilary Putnam**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Peirce — How to Make Our Ideas Clear*\n- *James — Pragmatism*\n- *Dewey — Experience and Nature*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Thực dụng, Chân lý, Hệ quả thực tiễn và Kinh nghiệm, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chân lý, Tri thức khoa học và Chủ nghĩa thực chứng.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa thực dụng** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Thực dụng, Chân lý và Hệ quả thực tiễn, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chân lý, Tri thức khoa học và Chủ nghĩa thực chứng, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chân lý\n- Tri thức khoa học\n- Chủ nghĩa thực chứng\n"
+    },
+    {
+      "id": "chu-nghia-thuc-chung",
+      "name": "Chủ nghĩa thực chứng",
+      "en": "Positivism",
+      "summary": "Comte và sau đó là chủ nghĩa thực chứng logic cho rằng tri thức đích thực chỉ đến từ khoa học và phân tích ngôn ngữ có ý nghĩa.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Mệnh đề siêu hình có vô nghĩa không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thực chứng logic có tự mâu thuẫn?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Khoa học xã hội có nên theo mô hình khoa học tự nhiên?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ 'thứ bậc ba chính thức' của Comte đến 'ngôn ngữ có nghĩa' của Carnap và Ayer, hạt nhân của thực chứng đã dịch chuyển thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Nguyên tắc kiểm chứng của Carnap và Ayer khác quan niệm của thực dụng về kiểm chứng ở điểm nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Nguyên tắc kiểm chứng còn dùng được để phân xử các tranh luận về dữ liệu, mô hình dự báo và trí tuệ nhân tạo hôm nay không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Neurath và 'thang điều tra' của ông đáp ứng ra sao với bài toán về các mệnh đề không thể kiểm chứng được?"
+        }
+      ],
+      "concepts": [
+        "Thực chứng",
+        "Kiểm chứng",
+        "Siêu hình",
+        "Ngôn ngữ có nghĩa",
+        "Khoa học",
+        "Quy luật"
+      ],
+      "thinkers": [
+        "Auguste Comte",
+        "Moritz Schlick",
+        "Rudolf Carnap",
+        "A.J. Ayer",
+        "Otto Neurath"
+      ],
+      "texts": [
+        "Comte — Course in Positive Philosophy",
+        "Ayer — Language, Truth and Logic",
+        "Carnap — The Logical Structure of the World"
+      ],
+      "related": [
+        "chu-nghia-thuc-dung",
+        "triet-hoc-phan-tich",
+        "triet-hoc-khoa-hoc"
+      ],
+      "content": "## Khái quát\n\nComte và sau đó là chủ nghĩa thực chứng logic cho rằng tri thức đích thực chỉ đến từ khoa học và phân tích ngôn ngữ có ý nghĩa.\n\n**Chủ nghĩa thực chứng** (*Positivism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Thực chứng, Kiểm chứng, Siêu hình, Ngôn ngữ có nghĩa, Khoa học và Quy luật.\n**Triết gia/tác giả tiêu biểu:** Auguste Comte, Moritz Schlick, Rudolf Carnap, A.J. Ayer và Otto Neurath.\n**Tác phẩm/nguồn gợi ý:** Comte — Course in Positive Philosophy, Ayer — Language, Truth and Logic và Carnap — The Logical Structure of the World.\n**Chủ đề liên quan:** Chủ nghĩa thực dụng, Triết học phân tích và Triết học khoa học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa thực chứng** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Mệnh đề siêu hình có vô nghĩa không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Mệnh đề siêu hình có vô nghĩa không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ 'thứ bậc ba chính thức' của Comte đến 'ngôn ngữ có nghĩa' của Carnap và Ayer, hạt nhân của thực chứng đã dịch chuyển thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Khoa học xã hội có nên theo mô hình khoa học tự nhiên?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thực chứng logic có tự mâu thuẫn?\n- Neurath và 'thang điều tra' của ông đáp ứng ra sao với bài toán về các mệnh đề không thể kiểm chứng được?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Nguyên tắc kiểm chứng của Carnap và Ayer khác quan niệm của thực dụng về kiểm chứng ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Nguyên tắc kiểm chứng còn dùng được để phân xử các tranh luận về dữ liệu, mô hình dự báo và trí tuệ nhân tạo hôm nay không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa thực chứng**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Thực chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Kiểm chứng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Siêu hình** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ngôn ngữ có nghĩa** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khoa học** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy luật** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Auguste Comte**\n- **Moritz Schlick**\n- **Rudolf Carnap**\n- **A.J. Ayer**\n- **Otto Neurath**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Comte — Course in Positive Philosophy*\n- *Ayer — Language, Truth and Logic*\n- *Carnap — The Logical Structure of the World*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Thực chứng, Kiểm chứng, Siêu hình và Ngôn ngữ có nghĩa, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa thực dụng, Triết học phân tích và Triết học khoa học.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa thực chứng** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Thực chứng, Kiểm chứng và Siêu hình, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa thực dụng, Triết học phân tích và Triết học khoa học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa thực dụng\n- Triết học phân tích\n- Triết học khoa học\n"
+    },
+    {
+      "id": "hien-sinh",
+      "name": "Chủ nghĩa hiện sinh",
+      "en": "Existentialism",
+      "summary": "Trào lưu nhấn mạnh sự tồn tại cụ thể, tự do, lựa chọn, lo âu và trách nhiệm của cá nhân trong một thế giới không có ý nghĩa sẵn.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tồn tại có trước bản chất?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tự do hiện sinh có phải là gánh nặng?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Hiện sinh có thể vượt qua hư vô và vô nghĩa?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Kierkegaard, Nietzsche và Heidegger xử lý nỗi lo âu khác nhau thế nào — nhảy cóp, chẳng hạn chống trào lên, và lo âu tồn tại?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Dấn thân của Sartre đối lập với chủ nghĩa chủ nghĩa và siêu nhân của Nietzsche ở điểm nào, khi cả hai đều nói về việc vượt qua các giá trị sẵn có?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Simone de Beauvoir phê phán cách các nhà hiện sinh nam mô tả 'cái nhân' như một chủ thể trung lập ra sao?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Lập luận của Camus trong The Myth of Sisyphus còn giữ được sức sống khi con người đối diện với khủng hoảng khí hậu và đại dịch không?"
+        }
+      ],
+      "concepts": [
+        "Tồn tại",
+        "Bản chất",
+        "Tự do",
+        "Lo âu",
+        "Hư vô",
+        "Dấn thân"
+      ],
+      "thinkers": [
+        "Søren Kierkegaard",
+        "Friedrich Nietzsche",
+        "Martin Heidegger",
+        "Jean-Paul Sartre",
+        "Simone de Beauvoir"
+      ],
+      "texts": [
+        "Kierkegaard — Fear and Trembling",
+        "Sartre — Being and Nothingness",
+        "Camus — The Myth of Sisyphus"
+      ],
+      "related": [
+        "hien-tuong-hoc",
+        "y-nghia-cuoc-song",
+        "triet-hoc-ve-cai-chet"
+      ],
+      "content": "## Khái quát\n\nTrào lưu nhấn mạnh sự tồn tại cụ thể, tự do, lựa chọn, lo âu và trách nhiệm của cá nhân trong một thế giới không có ý nghĩa sẵn.\n\n**Chủ nghĩa hiện sinh** (*Existentialism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Tồn tại, Bản chất, Tự do, Lo âu, Hư vô và Dấn thân.\n**Triết gia/tác giả tiêu biểu:** Søren Kierkegaard, Friedrich Nietzsche, Martin Heidegger, Jean-Paul Sartre và Simone de Beauvoir.\n**Tác phẩm/nguồn gợi ý:** Kierkegaard — Fear and Trembling, Sartre — Being and Nothingness và Camus — The Myth of Sisyphus.\n**Chủ đề liên quan:** Hiện tượng học, Ý nghĩa cuộc sống và Triết học về cái chết.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa hiện sinh** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Tồn tại có trước bản chất?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Tồn tại có trước bản chất?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Kierkegaard, Nietzsche và Heidegger xử lý nỗi lo âu khác nhau thế nào — nhảy cóp, chẳng hạn chống trào lên, và lo âu tồn tại?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Hiện sinh có thể vượt qua hư vô và vô nghĩa?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tự do hiện sinh có phải là gánh nặng?\n- Simone de Beauvoir phê phán cách các nhà hiện sinh nam mô tả 'cái nhân' như một chủ thể trung lập ra sao?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Dấn thân của Sartre đối lập với chủ nghĩa chủ nghĩa và siêu nhân của Nietzsche ở điểm nào, khi cả hai đều nói về việc vượt qua các giá trị sẵn có?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Lập luận của Camus trong The Myth of Sisyphus còn giữ được sức sống khi con người đối diện với khủng hoảng khí hậu và đại dịch không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa hiện sinh**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tồn tại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bản chất** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Lo âu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hư vô** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Dấn thân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Søren Kierkegaard**\n- **Friedrich Nietzsche**\n- **Martin Heidegger**\n- **Jean-Paul Sartre**\n- **Simone de Beauvoir**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Kierkegaard — Fear and Trembling*\n- *Sartre — Being and Nothingness*\n- *Camus — The Myth of Sisyphus*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tồn tại, Bản chất, Tự do và Lo âu, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Hiện tượng học, Ý nghĩa cuộc sống và Triết học về cái chết.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa hiện sinh** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tồn tại, Bản chất và Tự do, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Hiện tượng học, Ý nghĩa cuộc sống và Triết học về cái chết, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Hiện tượng học\n- Ý nghĩa cuộc sống\n- Triết học về cái chết\n"
+    },
+    {
+      "id": "thuyet-cau-truc",
+      "name": "Thuyết cấu trúc",
+      "en": "Structuralism",
+      "summary": "Saussure, Lévi-Strauss và Lacan tìm các cấu trúc sâu ẩn dưới ngôn ngữ, văn hóa và tâm lý, quy định ý nghĩa của các yếu tố.",
+      "questions": [
+        {
+          "angle": "Các lập trường",
+          "q": "Ý nghĩa do cấu trúc hay do chủ thể tạo ra?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Cấu trúc có tính lịch sử hay phổ quát?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Thuyết cấu trúc có làm mất đi tự do con người?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ ngôn ngữ học của Saussure đến nhân chủng học của Lévi-Strauss và tâm thần học của Lacan, việc chuyển khái niệm 'cấu trúc' qua các lĩnh vực diễn ra ra sao?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Vô thức của Lacan khác vô thức của Freud ở điểm nào, khi Lacan xem vô thức được cấu trúc như một ngôn ngữ?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khung phân tích của Althusser giải thích quyền lực và ý thức trong xã hội hiện đại, đặc biệt là quyền lực mềm qua thuật toán, ra sao?"
+        }
+      ],
+      "concepts": [
+        "Cấu trúc",
+        "Ngôn ngữ",
+        "Ký hiệu",
+        "Hệ thống",
+        "Quan hệ",
+        "Vô thức"
+      ],
+      "thinkers": [
+        "Ferdinand de Saussure",
+        "Claude Lévi-Strauss",
+        "Jacques Lacan",
+        "Louis Althusser",
+        "Roland Barthes"
+      ],
+      "texts": [
+        "Saussure — Course in General Linguistics",
+        "Lévi-Strauss — Structural Anthropology",
+        "Lacan — Écrits"
+      ],
+      "related": [
+        "hau-cau-truc",
+        "van-hoa-va-ky-hieu-hoc",
+        "chu-nghia-marx"
+      ],
+      "content": "## Khái quát\n\nSaussure, Lévi-Strauss và Lacan tìm các cấu trúc sâu ẩn dưới ngôn ngữ, văn hóa và tâm lý, quy định ý nghĩa của các yếu tố.\n\n**Thuyết cấu trúc** (*Structuralism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Cấu trúc, Ngôn ngữ, Ký hiệu, Hệ thống, Quan hệ và Vô thức.\n**Triết gia/tác giả tiêu biểu:** Ferdinand de Saussure, Claude Lévi-Strauss, Jacques Lacan, Louis Althusser và Roland Barthes.\n**Tác phẩm/nguồn gợi ý:** Saussure — Course in General Linguistics, Lévi-Strauss — Structural Anthropology và Lacan — Écrits.\n**Chủ đề liên quan:** Hậu cấu trúc, Văn hóa & Ký hiệu học và Chủ nghĩa Marx.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Thuyết cấu trúc** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Ý nghĩa do cấu trúc hay do chủ thể tạo ra?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Cấu trúc có tính lịch sử hay phổ quát?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ ngôn ngữ học của Saussure đến nhân chủng học của Lévi-Strauss và tâm thần học của Lacan, việc chuyển khái niệm 'cấu trúc' qua các lĩnh vực diễn ra ra sao?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Ý nghĩa do cấu trúc hay do chủ thể tạo ra?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Thuyết cấu trúc có làm mất đi tự do con người?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Vô thức của Lacan khác vô thức của Freud ở điểm nào, khi Lacan xem vô thức được cấu trúc như một ngôn ngữ?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khung phân tích của Althusser giải thích quyền lực và ý thức trong xã hội hiện đại, đặc biệt là quyền lực mềm qua thuật toán, ra sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Thuyết cấu trúc**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Cấu trúc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ngôn ngữ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ký hiệu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hệ thống** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quan hệ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vô thức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Ferdinand de Saussure**\n- **Claude Lévi-Strauss**\n- **Jacques Lacan**\n- **Louis Althusser**\n- **Roland Barthes**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Saussure — Course in General Linguistics*\n- *Lévi-Strauss — Structural Anthropology*\n- *Lacan — Écrits*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Cấu trúc, Ngôn ngữ, Ký hiệu và Hệ thống, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Hậu cấu trúc, Văn hóa & Ký hiệu học và Chủ nghĩa Marx.\n\n## Điều cần ghi nhớ\n\n- **Thuyết cấu trúc** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Cấu trúc, Ngôn ngữ và Ký hiệu, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Hậu cấu trúc, Văn hóa & Ký hiệu học và Chủ nghĩa Marx, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Hậu cấu trúc\n- Văn hóa & Ký hiệu học\n- Chủ nghĩa Marx\n"
+    },
+    {
+      "id": "hau-cau-truc",
+      "name": "Hậu cấu trúc",
+      "en": "Post-structuralism",
+      "summary": "Derrida, Foucault, Deleuze phê phán tính ổn định của cấu trúc, nhấn mạnh khác biệt, quyền lực, giải cấu trúc và tính đa bội của ý nghĩa.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Giải cấu trúc có thể giải phóng hay chỉ làm tê liệt phê phán?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Quyền lực có mặt trong mọi quan hệ tri thức?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Có thể hành động chính trị mà không có nền tảng ổn định?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Khái niệm 'vết' (trace) của Derrida có nguồn gốc từ Nietzsche, Freud và Heidegger ra sao, và vì sao xếp ông vào một trường phái riêng vẫn còn tranh luận?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Foucault, Deleuze và Derrida phê phán hiện tại theo những hướng khác nhau ra sao — quyền lực–tri thức, dòng chảy mong muốn, và tính phi trung tâm của ý nghĩa?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Khái niệm 'đa bội' của Deleuze và Guattari khác khái niệm 'khác biệt' của Derrida ở điểm nào?"
+        }
+      ],
+      "concepts": [
+        "Giải cấu trúc",
+        "Khác biệt",
+        "Quyền lực – tri thức",
+        "Đa bội",
+        "Vết",
+        "Phi trung tâm"
+      ],
+      "thinkers": [
+        "Jacques Derrida",
+        "Michel Foucault",
+        "Gilles Deleuze",
+        "Julia Kristeva",
+        "Jean-François Lyotard"
+      ],
+      "texts": [
+        "Derrida — Of Grammatology",
+        "Foucault — Discipline and Punish",
+        "Deleuze & Guattari — A Thousand Plateaus"
+      ],
+      "related": [
+        "thuyet-cau-truc",
+        "hau-hien-dai",
+        "kien-tao-luan-xa-hoi"
+      ],
+      "content": "## Khái quát\n\nDerrida, Foucault, Deleuze phê phán tính ổn định của cấu trúc, nhấn mạnh khác biệt, quyền lực, giải cấu trúc và tính đa bội của ý nghĩa.\n\n**Hậu cấu trúc** (*Post-structuralism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Giải cấu trúc, Khác biệt, Quyền lực – tri thức, Đa bội, Vết và Phi trung tâm.\n**Triết gia/tác giả tiêu biểu:** Jacques Derrida, Michel Foucault, Gilles Deleuze, Julia Kristeva và Jean-François Lyotard.\n**Tác phẩm/nguồn gợi ý:** Derrida — Of Grammatology, Foucault — Discipline and Punish và Deleuze & Guattari — A Thousand Plateaus.\n**Chủ đề liên quan:** Thuyết cấu trúc, Hậu hiện đại và Kiến tạo luận xã hội.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Hậu cấu trúc** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Giải cấu trúc có thể giải phóng hay chỉ làm tê liệt phê phán?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Quyền lực có mặt trong mọi quan hệ tri thức?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Khái niệm 'vết' (trace) của Derrida có nguồn gốc từ Nietzsche, Freud và Heidegger ra sao, và vì sao xếp ông vào một trường phái riêng vẫn còn tranh luận?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Foucault, Deleuze và Derrida phê phán hiện tại theo những hướng khác nhau ra sao — quyền lực–tri thức, dòng chảy mong muốn, và tính phi trung tâm của ý nghĩa?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Giải cấu trúc có thể giải phóng hay chỉ làm tê liệt phê phán?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Khái niệm 'đa bội' của Deleuze và Guattari khác khái niệm 'khác biệt' của Derrida ở điểm nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Có thể hành động chính trị mà không có nền tảng ổn định?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Hậu cấu trúc**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Giải cấu trúc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Khác biệt** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quyền lực – tri thức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đa bội** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vết** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phi trung tâm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Jacques Derrida**\n- **Michel Foucault**\n- **Gilles Deleuze**\n- **Julia Kristeva**\n- **Jean-François Lyotard**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Derrida — Of Grammatology*\n- *Foucault — Discipline and Punish*\n- *Deleuze & Guattari — A Thousand Plateaus*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Giải cấu trúc, Khác biệt, Quyền lực – tri thức và Đa bội, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Thuyết cấu trúc, Hậu hiện đại và Kiến tạo luận xã hội.\n\n## Điều cần ghi nhớ\n\n- **Hậu cấu trúc** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Giải cấu trúc, Khác biệt và Quyền lực – tri thức, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Thuyết cấu trúc, Hậu hiện đại và Kiến tạo luận xã hội, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Thuyết cấu trúc\n- Hậu hiện đại\n- Kiến tạo luận xã hội\n"
+    },
+    {
+      "id": "hau-hien-dai",
+      "name": "Hậu hiện đại",
+      "en": "Postmodernism",
+      "summary": "Tập hợp các lập trường hoài nghi những đại tự sự, chân lý phổ quát và tiến bộ tuyến tính của thời hiện đại.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Hậu hiện đại có phải là chủ nghĩa tương đối cực đoan?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Có thể phê phán hậu hiện đại mà không quay lại đại tự sự?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Hậu hiện đại ảnh hưởng đến văn hóa đương đại thế nào?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Đại tự sự (grand narrative) trong The Postmodern Condition của Lyotard được định nghĩa và phê phán như thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Lyotard (đa nguyên, phản đại tự sự) và Jameson (văn hóa học phê phán gắn hậu hiện đại với chủ nghĩa Marx) bất đồng ở điểm nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Phê phán 'đại tự sự' của Lyotard khác phê phán ý niệm tiến bộ trong biện chứng của Hegel và Marx ở điểm nào về cơ sở của lý trí?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Khái niệm 'bản sao' và 'siêu thực' của Baudrillard có giải thích được hiện tượng deepfake và ảo ảnh do AI tạo ra không?"
+        }
+      ],
+      "concepts": [
+        "Đại tự sự",
+        "Mảnh vỡ",
+        "Bản sao",
+        "Đa nguyên",
+        "Phê phán",
+        "Siêu thực"
+      ],
+      "thinkers": [
+        "Jean-François Lyotard",
+        "Jean Baudrillard",
+        "Fredric Jameson",
+        "Richard Rorty",
+        "Zygmunt Bauman"
+      ],
+      "texts": [
+        "Lyotard — The Postmodern Condition",
+        "Baudrillard — Simulacra and Simulation",
+        "Jameson — Postmodernism"
+      ],
+      "related": [
+        "hau-cau-truc",
+        "ly-thuyet-phe-phan",
+        "triet-hoc-van-hoa"
+      ],
+      "content": "## Khái quát\n\nTập hợp các lập trường hoài nghi những đại tự sự, chân lý phổ quát và tiến bộ tuyến tính của thời hiện đại.\n\n**Hậu hiện đại** (*Postmodernism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Đại tự sự, Mảnh vỡ, Bản sao, Đa nguyên, Phê phán và Siêu thực.\n**Triết gia/tác giả tiêu biểu:** Jean-François Lyotard, Jean Baudrillard, Fredric Jameson, Richard Rorty và Zygmunt Bauman.\n**Tác phẩm/nguồn gợi ý:** Lyotard — The Postmodern Condition, Baudrillard — Simulacra and Simulation và Jameson — Postmodernism.\n**Chủ đề liên quan:** Hậu cấu trúc, Lý thuyết phê phán và Triết học văn hóa.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Hậu hiện đại** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Hậu hiện đại có phải là chủ nghĩa tương đối cực đoan?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Đại tự sự (grand narrative) trong The Postmodern Condition của Lyotard được định nghĩa và phê phán như thế nào?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Hậu hiện đại ảnh hưởng đến văn hóa đương đại thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Lyotard (đa nguyên, phản đại tự sự) và Jameson (văn hóa học phê phán gắn hậu hiện đại với chủ nghĩa Marx) bất đồng ở điểm nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Hậu hiện đại có phải là chủ nghĩa tương đối cực đoan?\n- Có thể phê phán hậu hiện đại mà không quay lại đại tự sự?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Phê phán 'đại tự sự' của Lyotard khác phê phán ý niệm tiến bộ trong biện chứng của Hegel và Marx ở điểm nào về cơ sở của lý trí?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Khái niệm 'bản sao' và 'siêu thực' của Baudrillard có giải thích được hiện tượng deepfake và ảo ảnh do AI tạo ra không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Hậu hiện đại**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Đại tự sự** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Mảnh vỡ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bản sao** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đa nguyên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phê phán** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Siêu thực** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Jean-François Lyotard**\n- **Jean Baudrillard**\n- **Fredric Jameson**\n- **Richard Rorty**\n- **Zygmunt Bauman**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Lyotard — The Postmodern Condition*\n- *Baudrillard — Simulacra and Simulation*\n- *Jameson — Postmodernism*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Đại tự sự, Mảnh vỡ, Bản sao và Đa nguyên, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Hậu cấu trúc, Lý thuyết phê phán và Triết học văn hóa.\n\n## Điều cần ghi nhớ\n\n- **Hậu hiện đại** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Đại tự sự, Mảnh vỡ và Bản sao, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Hậu cấu trúc, Lý thuyết phê phán và Triết học văn hóa, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Hậu cấu trúc\n- Lý thuyết phê phán\n- Triết học văn hóa\n"
+    },
+    {
+      "id": "chu-nghia-ca-nhan",
+      "name": "Chủ nghĩa cá nhân",
+      "en": "Individualism",
+      "summary": "Lập trường đề cao cá nhân, quyền tự chủ và trách nhiệm cá nhân, với nhiều biến thể chính trị, đạo đức và nhận thức luận.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Cá nhân có thực sự độc lập với xã hội?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Chủ nghĩa cá nhân có phải là ích kỷ?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Cá nhân tự trị có thể là nền tảng của đạo đức?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Locke, Mill, Stirner, Hayek và Ayn Rand kiến nghĩa khác nhau về cá nhân thế nào — tự sở hữu, tự chủ chính trị, cái tôi chủ quyền hay tự chịu trách nhiệm?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Từ 'đồng thuận xã hội' của Locke đến 'con người nhân tạo' của Hayek, ý tưởng cá nhân tự chủ đã biến đổi thế nào qua các thế kỷ?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Hayek phê phán chủ nghĩa cá nhân của Mill khác cách Mill phê phán 'cái tôi chủ nghĩa' của Stirner ra sao?"
+        }
+      ],
+      "concepts": [
+        "Cá nhân",
+        "Tự chủ",
+        "Quyền",
+        "Trách nhiệm",
+        "Tự do",
+        "Tư hữu"
+      ],
+      "thinkers": [
+        "John Locke",
+        "John Stuart Mill",
+        "Max Stirner",
+        "Friedrich Hayek",
+        "Ayn Rand"
+      ],
+      "texts": [
+        "Mill — On Liberty",
+        "Stirner — The Ego and Its Own",
+        "Hayek — The Constitution of Liberty"
+      ],
+      "related": [
+        "chu-nghia-tu-do",
+        "tu-do",
+        "triet-hoc-xa-hoi"
+      ],
+      "content": "## Khái quát\n\nLập trường đề cao cá nhân, quyền tự chủ và trách nhiệm cá nhân, với nhiều biến thể chính trị, đạo đức và nhận thức luận.\n\n**Chủ nghĩa cá nhân** (*Individualism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Cá nhân, Tự chủ, Quyền, Trách nhiệm, Tự do và Tư hữu.\n**Triết gia/tác giả tiêu biểu:** John Locke, John Stuart Mill, Max Stirner, Friedrich Hayek và Ayn Rand.\n**Tác phẩm/nguồn gợi ý:** Mill — On Liberty, Stirner — The Ego and Its Own và Hayek — The Constitution of Liberty.\n**Chủ đề liên quan:** Chủ nghĩa tự do, Tự do và Triết học xã hội.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa cá nhân** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Cá nhân có thực sự độc lập với xã hội?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Chủ nghĩa cá nhân có phải là ích kỷ?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Từ 'đồng thuận xã hội' của Locke đến 'con người nhân tạo' của Hayek, ý tưởng cá nhân tự chủ đã biến đổi thế nào qua các thế kỷ?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Locke, Mill, Stirner, Hayek và Ayn Rand kiến nghĩa khác nhau về cá nhân thế nào — tự sở hữu, tự chủ chính trị, cái tôi chủ quyền hay tự chịu trách nhiệm?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Cá nhân có thực sự độc lập với xã hội?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Hayek phê phán chủ nghĩa cá nhân của Mill khác cách Mill phê phán 'cái tôi chủ nghĩa' của Stirner ra sao?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Cá nhân tự trị có thể là nền tảng của đạo đức?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa cá nhân**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Cá nhân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự chủ** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quyền** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trách nhiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tư hữu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **John Locke**\n- **John Stuart Mill**\n- **Max Stirner**\n- **Friedrich Hayek**\n- **Ayn Rand**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Mill — On Liberty*\n- *Stirner — The Ego and Its Own*\n- *Hayek — The Constitution of Liberty*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Cá nhân, Tự chủ, Quyền và Trách nhiệm, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa tự do, Tự do và Triết học xã hội.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa cá nhân** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Cá nhân, Tự chủ và Quyền, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa tự do, Tự do và Triết học xã hội, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa tự do\n- Tự do\n- Triết học xã hội\n"
+    },
+    {
+      "id": "chu-nghia-duy-tam",
+      "name": "Chủ nghĩa duy tâm",
+      "en": "Idealism",
+      "summary": "Lập trường cho rằng thực tại căn bản là tinh thần, ý thức hay ý niệm, từ duy tâm chủ quan đến duy tâm khách quan và tuyệt đối.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Thế giới có tồn tại độc lập với tâm trí?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Duy tâm có thể giải thích khoa học tự nhiên?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Duy tâm Đức khác duy tâm Berkeley thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Duy tâm chủ quan tiến nối từ Berkeley qua Kant đến Hegel như thế nào, và ở mỗi bước đi có gì đổi khác?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Duy tâm chủ quan của Berkeley, duy tâm khách quan của Hegel và duy tâm tuyệt đối của Royce khác nhau thế nào về vị trí của ý thức trong cấu trúc thực tại?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Duy tâm còn là cách lý giải khả thi cho vấn đề ý thức trong thời đại trí tuệ nhân tạo và thực tế ảo, khi ranh giới giữa tâm trí và dữ liệu mờ đi không?"
+        }
+      ],
+      "concepts": [
+        "Tinh thần",
+        "Ý niệm",
+        "Duy tâm chủ quan",
+        "Duy tâm khách quan",
+        "Tuyệt đối",
+        "Nhận thức"
+      ],
+      "thinkers": [
+        "Plato",
+        "George Berkeley",
+        "Immanuel Kant",
+        "G.W.F. Hegel",
+        "Josiah Royce"
+      ],
+      "texts": [
+        "Berkeley — Principles of Human Knowledge",
+        "Kant — Critique of Pure Reason",
+        "Hegel — Phenomenology of Spirit"
+      ],
+      "related": [
+        "chu-nghia-duy-vat",
+        "duy-tam-duc",
+        "van-de-tam-than"
+      ],
+      "content": "## Khái quát\n\nLập trường cho rằng thực tại căn bản là tinh thần, ý thức hay ý niệm, từ duy tâm chủ quan đến duy tâm khách quan và tuyệt đối.\n\n**Chủ nghĩa duy tâm** (*Idealism*) thuộc nhánh **Truyền thống phương Tây**.\nTrong bản đồ này, nhánh đó được hiểu là: Các trường phái và thời kỳ lớn của triết học phương Tây, từ tiền Socrates đến hậu hiện đại.\n\n**Trục khái niệm:** Tinh thần, Ý niệm, Duy tâm chủ quan, Duy tâm khách quan, Tuyệt đối và Nhận thức.\n**Triết gia/tác giả tiêu biểu:** Plato, George Berkeley, Immanuel Kant, G.W.F. Hegel và Josiah Royce.\n**Tác phẩm/nguồn gợi ý:** Berkeley — Principles of Human Knowledge, Kant — Critique of Pure Reason và Hegel — Phenomenology of Spirit.\n**Chủ đề liên quan:** Chủ nghĩa duy vật, Duy tâm Đức và Vấn đề tâm – thân.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Chủ nghĩa duy tâm** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Thế giới có tồn tại độc lập với tâm trí?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Thế giới có tồn tại độc lập với tâm trí?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Duy tâm chủ quan tiến nối từ Berkeley qua Kant đến Hegel như thế nào, và ở mỗi bước đi có gì đổi khác?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Duy tâm chủ quan của Berkeley, duy tâm khách quan của Hegel và duy tâm tuyệt đối của Royce khác nhau thế nào về vị trí của ý thức trong cấu trúc thực tại?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Duy tâm có thể giải thích khoa học tự nhiên?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Duy tâm Đức khác duy tâm Berkeley thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Duy tâm còn là cách lý giải khả thi cho vấn đề ý thức trong thời đại trí tuệ nhân tạo và thực tế ảo, khi ranh giới giữa tâm trí và dữ liệu mờ đi không?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Chủ nghĩa duy tâm**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tinh thần** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý niệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Duy tâm chủ quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Duy tâm khách quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tuyệt đối** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nhận thức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Plato**\n- **George Berkeley**\n- **Immanuel Kant**\n- **G.W.F. Hegel**\n- **Josiah Royce**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Berkeley — Principles of Human Knowledge*\n- *Kant — Critique of Pure Reason*\n- *Hegel — Phenomenology of Spirit*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tinh thần, Ý niệm, Duy tâm chủ quan và Duy tâm khách quan, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Chủ nghĩa duy vật, Duy tâm Đức và Vấn đề tâm – thân.\n\n## Điều cần ghi nhớ\n\n- **Chủ nghĩa duy tâm** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tinh thần, Ý niệm và Duy tâm chủ quan, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Chủ nghĩa duy vật, Duy tâm Đức và Vấn đề tâm – thân, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Chủ nghĩa duy vật\n- Duy tâm Đức\n- Vấn đề tâm – thân\n"
+    }
+  ]
+}

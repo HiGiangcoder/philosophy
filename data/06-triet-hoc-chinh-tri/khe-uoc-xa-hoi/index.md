@@ -1,0 +1,161 @@
+---
+id: khe-uoc-xa-hoi
+order: 4
+name: Khế ước xã hội
+en: Social Contract
+summary: Lý thuyết cho rằng quyền lực chính trị chính đáng xuất phát từ sự đồng thuận của những người bị trị.
+questions:
+- angle: Bản chất & định nghĩa
+  q: Khế ước xã hội là sự kiện lịch sử hay giả thuyết triết học?
+- angle: Phản biện & giới hạn
+  q: Những người không đồng ý vẫn bị ràng buộc bởi khế ước?
+- angle: Vận dụng & hiện sinh
+  q: Khế ước xã hội có thể bảo vệ quyền của thiểu số?
+- angle: Nguồn gốc & lịch sử
+  q: Các cuộc nội chiến ở Anh thế kỷ XVII thúc đẩy tư tưởng khế ước xã hội phát triển thế nào?
+- angle: Các lập trường
+  q: Hobbes, Locke và Rousseau dựng khế ước trên các trạng thái tự nhiên khác nhau, khác biệt ra sao?
+- angle: Liên hệ & so sánh
+  q: Ý chí chung của Rousseau trong The Social Contract khác ý chí tập thể và sự đồng thuận trong Rawls ra sao?
+concepts:
+- Đồng thuận
+- Trạng thái tự nhiên
+- Chủ quyền nhân dân
+- Ý chí chung
+- Khế ước
+thinkers:
+- Thomas Hobbes
+- John Locke
+- Jean-Jacques Rousseau
+- Immanuel Kant
+- John Rawls
+texts:
+- Hobbes — Leviathan
+- Locke — Two Treatises of Government
+- Rousseau — The Social Contract
+related:
+- nha-nuoc-va-quyen-luc
+- tu-do
+- cong-ly
+---
+
+## Khái quát
+
+Lý thuyết cho rằng quyền lực chính trị chính đáng xuất phát từ sự đồng thuận của những người bị trị.
+
+**Khế ước xã hội** (*Social Contract*) thuộc nhánh **Triết học chính trị & Xã hội**.
+Trong bản đồ này, nhánh đó được hiểu là: Quyền lực, nhà nước, công lý, tự do, bình đẳng và các trào lưu chính trị lớn.
+
+**Trục khái niệm:** Đồng thuận, Trạng thái tự nhiên, Chủ quyền nhân dân, Ý chí chung và Khế ước.
+**Triết gia/tác giả tiêu biểu:** Thomas Hobbes, John Locke, Jean-Jacques Rousseau, Immanuel Kant và John Rawls.
+**Tác phẩm/nguồn gợi ý:** Hobbes — Leviathan, Locke — Two Treatises of Government và Rousseau — The Social Contract.
+**Chủ đề liên quan:** Nhà nước & Quyền lực, Tự do và Công lý.
+
+## Vấn đề cốt lõi
+
+Điều làm nên sức nặng của **Khế ước xã hội** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Khế ước xã hội là sự kiện lịch sử hay giả thuyết triết học?*
+
+Khi đọc chủ đề này, nên phân biệt ba lớp:
+
+- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.
+- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.
+- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.
+
+## Bản đồ câu hỏi
+
+Chủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.
+
+### Bản chất & định nghĩa
+*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*
+
+- Khế ước xã hội là sự kiện lịch sử hay giả thuyết triết học?
+
+*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.
+
+### Nguồn gốc & lịch sử
+*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*
+
+- Các cuộc nội chiến ở Anh thế kỷ XVII thúc đẩy tư tưởng khế ước xã hội phát triển thế nào?
+
+*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.
+
+### Các lập trường
+*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*
+
+- Hobbes, Locke và Rousseau dựng khế ước trên các trạng thái tự nhiên khác nhau, khác biệt ra sao?
+
+*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.
+
+### Phản biện & giới hạn
+*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*
+
+- Những người không đồng ý vẫn bị ràng buộc bởi khế ước?
+
+*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.
+
+### Liên hệ & so sánh
+*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*
+
+- Ý chí chung của Rousseau trong The Social Contract khác ý chí tập thể và sự đồng thuận trong Rawls ra sao?
+
+*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.
+
+### Vận dụng & hiện sinh
+*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*
+
+- Khế ước xã hội có thể bảo vệ quyền của thiểu số?
+
+*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.
+
+## Khái niệm then chốt
+
+Các khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Khế ước xã hội**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.
+
+- **Đồng thuận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
+- **Trạng thái tự nhiên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
+- **Chủ quyền nhân dân** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
+- **Ý chí chung** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
+- **Khế ước** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
+
+## Triết gia / tác giả tiêu biểu
+
+Những tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:
+
+- **Thomas Hobbes**
+- **John Locke**
+- **Jean-Jacques Rousseau**
+- **Immanuel Kant**
+- **John Rawls**
+
+Không nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.
+
+## Tác phẩm / nguồn gợi ý
+
+Các nguồn sau giúp đi từ khái quát sang lập luận cụ thể:
+
+- *Hobbes — Leviathan*
+- *Locke — Two Treatises of Government*
+- *Rousseau — The Social Contract*
+
+Một cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.
+
+## Lộ trình đọc gợi ý
+
+1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.
+2. Đi qua các **khái niệm then chốt** (Đồng thuận, Trạng thái tự nhiên, Chủ quyền nhân dân và Ý chí chung, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.
+3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.
+4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.
+5. Mở rộng sang các chủ đề liên quan: Nhà nước & Quyền lực, Tự do và Công lý.
+
+## Điều cần ghi nhớ
+
+- **Khế ước xã hội** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.
+- Các khái niệm Đồng thuận, Trạng thái tự nhiên và Chủ quyền nhân dân, ... là điểm tựa để tránh nói quá chung.
+- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.
+- Chủ đề này nối trực tiếp với Nhà nước & Quyền lực, Tự do và Công lý, nên không nên đọc cô lập.
+
+## Chủ đề liên quan trong bản đồ
+
+- Nhà nước & Quyền lực
+- Tự do
+- Công lý

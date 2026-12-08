@@ -1,0 +1,490 @@
+{
+  "id": "triet-hoc-tam-tri",
+  "order": 4,
+  "name": "Triết học tâm trí",
+  "en": "Philosophy of Mind",
+  "icon": "◍",
+  "description": "Tâm trí và thân thể, ý thức, ý chí tự do, bản sắc cá nhân và trí tuệ nhân tạo.",
+  "topics": [
+    {
+      "id": "triet-hoc-tam-tri",
+      "name": "Triết học tâm trí",
+      "en": "Philosophy of Mind",
+      "summary": "Nghiên cứu bản chất của tâm trí, trạng thái tinh thần, quan hệ giữa tinh thần và vật chất, và vị trí của ý thức trong tự nhiên.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tâm trí có phải là một loại vật chất đặc biệt không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Trạng thái tinh thần có thể quy giản về trạng thái não?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Kinh nghiệm chủ quan có thể được giải thích hoàn toàn bằng khoa học không?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Bài toán tâm trí khởi nguồn từ đâu trong Descartes — Meditations, và vì sao chủ nghĩa hành vi của Ryle trong The Concept of Mind là một bước chuyển lớn?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Descartes, Dennett và Chalmers đang đứng ở những lập trường nào khác nhau về bản chất của tâm trí?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Ý thức và ý hướng là hai nhánh riêng biệt của triết học tâm trí: Chalmers và Searle xử lý chúng khác nhau thế nào?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Các ca lâm sàng điều trị bằng kích thích não cho thấy điều gì về việc quy giản trạng thái tinh thần về trạng thái não?"
+        }
+      ],
+      "concepts": [
+        "Tâm trí",
+        "Ý thức",
+        "Ý hướng",
+        "Quy giản luận",
+        "Siêu hiện",
+        "Tính chủ quan"
+      ],
+      "thinkers": [
+        "René Descartes",
+        "Gilbert Ryle",
+        "Daniel Dennett",
+        "David Chalmers",
+        "John Searle"
+      ],
+      "texts": [
+        "Descartes — Meditations",
+        "Ryle — The Concept of Mind",
+        "Chalmers — The Conscious Mind"
+      ],
+      "related": [
+        "van-de-tam-than",
+        "y-thuc",
+        "tu-do-y-chi"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất của tâm trí, trạng thái tinh thần, quan hệ giữa tinh thần và vật chất, và vị trí của ý thức trong tự nhiên.\n\n**Triết học tâm trí** (*Philosophy of Mind*) thuộc nhánh **Triết học tâm trí**.\nTrong bản đồ này, nhánh đó được hiểu là: Tâm trí và thân thể, ý thức, ý chí tự do, bản sắc cá nhân và trí tuệ nhân tạo.\n\n**Trục khái niệm:** Tâm trí, Ý thức, Ý hướng, Quy giản luận, Siêu hiện và Tính chủ quan.\n**Triết gia/tác giả tiêu biểu:** René Descartes, Gilbert Ryle, Daniel Dennett, David Chalmers và John Searle.\n**Tác phẩm/nguồn gợi ý:** Descartes — Meditations, Ryle — The Concept of Mind và Chalmers — The Conscious Mind.\n**Chủ đề liên quan:** Vấn đề tâm – thân, Ý thức và Tự do ý chí.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Triết học tâm trí** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Tâm trí có phải là một loại vật chất đặc biệt không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Tâm trí có phải là một loại vật chất đặc biệt không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Bài toán tâm trí khởi nguồn từ đâu trong Descartes — Meditations, và vì sao chủ nghĩa hành vi của Ryle trong The Concept of Mind là một bước chuyển lớn?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Kinh nghiệm chủ quan có thể được giải thích hoàn toàn bằng khoa học không?\n- Descartes, Dennett và Chalmers đang đứng ở những lập trường nào khác nhau về bản chất của tâm trí?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Trạng thái tinh thần có thể quy giản về trạng thái não?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Ý thức và ý hướng là hai nhánh riêng biệt của triết học tâm trí: Chalmers và Searle xử lý chúng khác nhau thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Các ca lâm sàng điều trị bằng kích thích não cho thấy điều gì về việc quy giản trạng thái tinh thần về trạng thái não?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Triết học tâm trí**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tâm trí** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý thức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý hướng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quy giản luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Siêu hiện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính chủ quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **René Descartes**\n- **Gilbert Ryle**\n- **Daniel Dennett**\n- **David Chalmers**\n- **John Searle**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Descartes — Meditations*\n- *Ryle — The Concept of Mind*\n- *Chalmers — The Conscious Mind*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tâm trí, Ý thức, Ý hướng và Quy giản luận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Vấn đề tâm – thân, Ý thức và Tự do ý chí.\n\n## Điều cần ghi nhớ\n\n- **Triết học tâm trí** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tâm trí, Ý thức và Ý hướng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Vấn đề tâm – thân, Ý thức và Tự do ý chí, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Vấn đề tâm – thân\n- Ý thức\n- Tự do ý chí\n"
+    },
+    {
+      "id": "van-de-tam-than",
+      "name": "Vấn đề tâm – thân",
+      "en": "The Mind–Body Problem",
+      "summary": "Câu hỏi về quan hệ giữa trạng thái tinh thần và trạng thái thể xác: nhị nguyên, duy vật, duy tâm và các lý thuyết trung gian.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Nếu tâm trí khác biệt với não, chúng tương tác với nhau thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Duy vật luận có bỏ sót kinh nghiệm chủ quan không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Hiện tượng học về cơ thể có giải quyết được vấn đề này?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Trong Meditations VI, Descartes phân biệt tư duy và thân xác ra sao, và vì sao sự phân biệt đó đặt ra câu hỏi cốt lõi của vấn đề tâm – thân?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Ryle chê lập trường nhị nguyên của Descartes trong The Concept of Mind là sai lệch phạm trù như thế nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Spinoza đặt thực thể ở giữa duy vật và duy tâm như thế nào, và lập trường ấy khác gì với hai thực thể của Descartes?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Với người bị liệt tay thật sự, trải nghiệm cử động ý thức cho thấy điều gì về luận điểm tương tác của Descartes?"
+        }
+      ],
+      "concepts": [
+        "Nhị nguyên",
+        "Duy vật",
+        "Duy tâm",
+        "Tương tác luận",
+        "Đồng nhất luận",
+        "Siêu hiện"
+      ],
+      "thinkers": [
+        "René Descartes",
+        "Baruch Spinoza",
+        "Gilbert Ryle",
+        "J.J.C. Smart",
+        "Maurice Merleau-Ponty"
+      ],
+      "texts": [
+        "Descartes — Meditations VI",
+        "Ryle — The Concept of Mind",
+        "Smart — Sensations and Brain Processes"
+      ],
+      "related": [
+        "triet-hoc-tam-tri",
+        "y-thuc",
+        "triet-hoc-sinh-hoc"
+      ],
+      "content": "## Khái quát\n\nCâu hỏi về quan hệ giữa trạng thái tinh thần và trạng thái thể xác: nhị nguyên, duy vật, duy tâm và các lý thuyết trung gian.\n\n**Vấn đề tâm – thân** (*The Mind–Body Problem*) thuộc nhánh **Triết học tâm trí**.\nTrong bản đồ này, nhánh đó được hiểu là: Tâm trí và thân thể, ý thức, ý chí tự do, bản sắc cá nhân và trí tuệ nhân tạo.\n\n**Trục khái niệm:** Nhị nguyên, Duy vật, Duy tâm, Tương tác luận, Đồng nhất luận và Siêu hiện.\n**Triết gia/tác giả tiêu biểu:** René Descartes, Baruch Spinoza, Gilbert Ryle, J.J.C. Smart và Maurice Merleau-Ponty.\n**Tác phẩm/nguồn gợi ý:** Descartes — Meditations VI, Ryle — The Concept of Mind và Smart — Sensations and Brain Processes.\n**Chủ đề liên quan:** Triết học tâm trí, Ý thức và Triết học sinh học.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Vấn đề tâm – thân** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Nếu tâm trí khác biệt với não, chúng tương tác với nhau thế nào?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Trong Meditations VI, Descartes phân biệt tư duy và thân xác ra sao, và vì sao sự phân biệt đó đặt ra câu hỏi cốt lõi của vấn đề tâm – thân?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Ryle chê lập trường nhị nguyên của Descartes trong The Concept of Mind là sai lệch phạm trù như thế nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Duy vật luận có bỏ sót kinh nghiệm chủ quan không?\n- Spinoza đặt thực thể ở giữa duy vật và duy tâm như thế nào, và lập trường ấy khác gì với hai thực thể của Descartes?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Nếu tâm trí khác biệt với não, chúng tương tác với nhau thế nào?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Hiện tượng học về cơ thể có giải quyết được vấn đề này?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Với người bị liệt tay thật sự, trải nghiệm cử động ý thức cho thấy điều gì về luận điểm tương tác của Descartes?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Vấn đề tâm – thân**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Nhị nguyên** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Duy vật** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Duy tâm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tương tác luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đồng nhất luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Siêu hiện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **René Descartes**\n- **Baruch Spinoza**\n- **Gilbert Ryle**\n- **J.J.C. Smart**\n- **Maurice Merleau-Ponty**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Descartes — Meditations VI*\n- *Ryle — The Concept of Mind*\n- *Smart — Sensations and Brain Processes*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Nhị nguyên, Duy vật, Duy tâm và Tương tác luận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tâm trí, Ý thức và Triết học sinh học.\n\n## Điều cần ghi nhớ\n\n- **Vấn đề tâm – thân** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Nhị nguyên, Duy vật và Duy tâm, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tâm trí, Ý thức và Triết học sinh học, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tâm trí\n- Ý thức\n- Triết học sinh học\n"
+    },
+    {
+      "id": "y-thuc",
+      "name": "Ý thức",
+      "en": "Consciousness",
+      "summary": "Nghiên cứu bản chất của trải nghiệm chủ quan, cái 'cảm thấy như thế nào' khi có một trải nghiệm, và những thách thức nó đặt ra cho khoa học.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Vì sao có một cái gì đó để 'là' một sinh thể có ý thức?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Có thể giải thích ý thức hoàn toàn bằng chức năng não không?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Động vật và máy móc có ý thức không, và ta biết bằng cách nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Nagel đã phát biểu vấn đề khó của ý thức trong bài viết về trải nghiệm của con dơi ra sao, và vì sao nó thành điểm mấu chốt trong The Conscious Mind?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Chalmers, Dennett và Tononi đưa ra những lập trường khác nhau nào về bản chất của ý thức?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Ý thức hiện tượng và ý thức tiếp cận mà Block phân biệt khác nhau thế nào khi ta đo lường các trạng thái trí nhớ?"
+        }
+      ],
+      "concepts": [
+        "Qualia",
+        "Vấn đề khó",
+        "Ý thức hiện tượng",
+        "Ý thức tiếp cận",
+        "Siêu hiện",
+        "Tính chủ quan"
+      ],
+      "thinkers": [
+        "David Chalmers",
+        "Thomas Nagel",
+        "Daniel Dennett",
+        "Ned Block",
+        "Giulio Tononi"
+      ],
+      "texts": [
+        "Nagel — What Is It Like to Be a Bat?",
+        "Chalmers — The Conscious Mind",
+        "Dennett — Consciousness Explained"
+      ],
+      "related": [
+        "triet-hoc-tam-tri",
+        "van-de-tam-than",
+        "tri-tue-nhan-tao-va-tam-tri"
+      ],
+      "content": "## Khái quát\n\nNghiên cứu bản chất của trải nghiệm chủ quan, cái 'cảm thấy như thế nào' khi có một trải nghiệm, và những thách thức nó đặt ra cho khoa học.\n\n**Ý thức** (*Consciousness*) thuộc nhánh **Triết học tâm trí**.\nTrong bản đồ này, nhánh đó được hiểu là: Tâm trí và thân thể, ý thức, ý chí tự do, bản sắc cá nhân và trí tuệ nhân tạo.\n\n**Trục khái niệm:** Qualia, Vấn đề khó, Ý thức hiện tượng, Ý thức tiếp cận, Siêu hiện và Tính chủ quan.\n**Triết gia/tác giả tiêu biểu:** David Chalmers, Thomas Nagel, Daniel Dennett, Ned Block và Giulio Tononi.\n**Tác phẩm/nguồn gợi ý:** Nagel — What Is It Like to Be a Bat?, Chalmers — The Conscious Mind và Dennett — Consciousness Explained.\n**Chủ đề liên quan:** Triết học tâm trí, Vấn đề tâm – thân và Trí tuệ nhân tạo & Tâm trí.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Ý thức** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Vì sao có một cái gì đó để 'là' một sinh thể có ý thức?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Vì sao có một cái gì đó để 'là' một sinh thể có ý thức?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Nagel đã phát biểu vấn đề khó của ý thức trong bài viết về trải nghiệm của con dơi ra sao, và vì sao nó thành điểm mấu chốt trong The Conscious Mind?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Chalmers, Dennett và Tononi đưa ra những lập trường khác nhau nào về bản chất của ý thức?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Có thể giải thích ý thức hoàn toàn bằng chức năng não không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Ý thức hiện tượng và ý thức tiếp cận mà Block phân biệt khác nhau thế nào khi ta đo lường các trạng thái trí nhớ?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Động vật và máy móc có ý thức không, và ta biết bằng cách nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Ý thức**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Qualia** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vấn đề khó** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý thức hiện tượng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý thức tiếp cận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Siêu hiện** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính chủ quan** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **David Chalmers**\n- **Thomas Nagel**\n- **Daniel Dennett**\n- **Ned Block**\n- **Giulio Tononi**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Nagel — What Is It Like to Be a Bat?*\n- *Chalmers — The Conscious Mind*\n- *Dennett — Consciousness Explained*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Qualia, Vấn đề khó, Ý thức hiện tượng và Ý thức tiếp cận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tâm trí, Vấn đề tâm – thân và Trí tuệ nhân tạo & Tâm trí.\n\n## Điều cần ghi nhớ\n\n- **Ý thức** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Qualia, Vấn đề khó và Ý thức hiện tượng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tâm trí, Vấn đề tâm – thân và Trí tuệ nhân tạo & Tâm trí, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tâm trí\n- Vấn đề tâm – thân\n- Trí tuệ nhân tạo & Tâm trí\n"
+    },
+    {
+      "id": "y-huong",
+      "name": "Tính ý hướng",
+      "en": "Intentionality",
+      "summary": "Đặc tính của trạng thái tinh thần là 'hướng về' một đối tượng, nội dung hay sự vật, ngay cả khi đối tượng đó không tồn tại.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Làm sao một trạng thái trong não có thể 'nói về' điều gì đó?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Máy tính có thể có trạng thái ý hướng thực sự không?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Ý hướng là đặc trưng của tinh thần hay của ngôn ngữ?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Brentano định nghĩa ý hướng ra sao trong Psychology from an Empirical Standpoint, và vì sao Descartes được xem là tiền thân?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Phòng tiếng Trung của Searle khác tính biểu đạt của Denett ở điểm nào khi nói về việc máy tính xử lý ký hiệu?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Cái búa không 'nói về' cách đóng đinh, nhưng ta vẫn nói như vậy: điều đó nói lên gì về ý hướng thực sự?"
+        }
+      ],
+      "concepts": [
+        "Ý hướng",
+        "Nội dung",
+        "Đối tượng ý hướng",
+        "Tính biểu đạt",
+        "Phòng tiếng Trung"
+      ],
+      "thinkers": [
+        "Franz Brentano",
+        "Edmund Husserl",
+        "John Searle",
+        "Daniel Dennett",
+        "Ruth Millikan"
+      ],
+      "texts": [
+        "Brentano — Psychology from an Empirical Standpoint",
+        "Searle — Intentionality",
+        "Millikan — Language, Thought, and Other Biological Categories"
+      ],
+      "related": [
+        "triet-hoc-tam-tri",
+        "hien-tuong-hoc",
+        "tri-tue-nhan-tao-va-tam-tri"
+      ],
+      "content": "## Khái quát\n\nĐặc tính của trạng thái tinh thần là 'hướng về' một đối tượng, nội dung hay sự vật, ngay cả khi đối tượng đó không tồn tại.\n\n**Tính ý hướng** (*Intentionality*) thuộc nhánh **Triết học tâm trí**.\nTrong bản đồ này, nhánh đó được hiểu là: Tâm trí và thân thể, ý thức, ý chí tự do, bản sắc cá nhân và trí tuệ nhân tạo.\n\n**Trục khái niệm:** Ý hướng, Nội dung, Đối tượng ý hướng, Tính biểu đạt và Phòng tiếng Trung.\n**Triết gia/tác giả tiêu biểu:** Franz Brentano, Edmund Husserl, John Searle, Daniel Dennett và Ruth Millikan.\n**Tác phẩm/nguồn gợi ý:** Brentano — Psychology from an Empirical Standpoint, Searle — Intentionality và Millikan — Language, Thought, and Other Biological Categories.\n**Chủ đề liên quan:** Triết học tâm trí, Hiện tượng học và Trí tuệ nhân tạo & Tâm trí.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tính ý hướng** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Làm sao một trạng thái trong não có thể 'nói về' điều gì đó?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Làm sao một trạng thái trong não có thể 'nói về' điều gì đó?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Brentano định nghĩa ý hướng ra sao trong Psychology from an Empirical Standpoint, và vì sao Descartes được xem là tiền thân?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Ý hướng là đặc trưng của tinh thần hay của ngôn ngữ?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Máy tính có thể có trạng thái ý hướng thực sự không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Phòng tiếng Trung của Searle khác tính biểu đạt của Denett ở điểm nào khi nói về việc máy tính xử lý ký hiệu?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Cái búa không 'nói về' cách đóng đinh, nhưng ta vẫn nói như vậy: điều đó nói lên gì về ý hướng thực sự?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tính ý hướng**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Ý hướng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Nội dung** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đối tượng ý hướng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính biểu đạt** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phòng tiếng Trung** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Franz Brentano**\n- **Edmund Husserl**\n- **John Searle**\n- **Daniel Dennett**\n- **Ruth Millikan**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Brentano — Psychology from an Empirical Standpoint*\n- *Searle — Intentionality*\n- *Millikan — Language, Thought, and Other Biological Categories*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Ý hướng, Nội dung, Đối tượng ý hướng và Tính biểu đạt, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tâm trí, Hiện tượng học và Trí tuệ nhân tạo & Tâm trí.\n\n## Điều cần ghi nhớ\n\n- **Tính ý hướng** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Ý hướng, Nội dung và Đối tượng ý hướng, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tâm trí, Hiện tượng học và Trí tuệ nhân tạo & Tâm trí, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tâm trí\n- Hiện tượng học\n- Trí tuệ nhân tạo & Tâm trí\n"
+    },
+    {
+      "id": "tu-do-y-chi",
+      "name": "Tự do ý chí",
+      "en": "Free Will",
+      "summary": "Câu hỏi liệu con người có thể lựa chọn khác đi trong cùng điều kiện, và điều đó có tương thích với quyết định luận hay không.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Tự do có đòi hỏi khả năng lựa chọn khác đi không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Tương thích luận có bảo vệ được trách nhiệm đạo đức?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Nếu không có tự do, hệ thống pháp luật và đạo đức nên thay đổi thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Hume đã dùng phép thử 'tự nhiên' để chỉ ra xung đột giữa tự do và quyết định luận ra sao, và vì sao Kant phản bác điều đó?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Epictetus và Augustine đồng ý hay bất đồng về việc con người có thể tự quyết định đời mình?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Tự do ý chí khác chủ đề Thuyết quyết định ở chỗ nào, khi cả hai đều đặt câu hỏi về tính tất yếu của hành động?"
+        }
+      ],
+      "concepts": [
+        "Tự do",
+        "Quyết định luận",
+        "Tương thích luận",
+        "Không tương thích luận",
+        "Trách nhiệm",
+        "Ý chí"
+      ],
+      "thinkers": [
+        "Epictetus",
+        "Augustine",
+        "David Hume",
+        "Immanuel Kant",
+        "Harry Frankfurt"
+      ],
+      "texts": [
+        "Augustine — On Free Choice of the Will",
+        "Kant — Groundwork",
+        "Frankfurt — Freedom of the Will and the Concept of a Person"
+      ],
+      "related": [
+        "thuyet-quyet-dinh",
+        "dao-duc-hoc",
+        "triet-hoc-tam-tri"
+      ],
+      "content": "## Khái quát\n\nCâu hỏi liệu con người có thể lựa chọn khác đi trong cùng điều kiện, và điều đó có tương thích với quyết định luận hay không.\n\n**Tự do ý chí** (*Free Will*) thuộc nhánh **Triết học tâm trí**.\nTrong bản đồ này, nhánh đó được hiểu là: Tâm trí và thân thể, ý thức, ý chí tự do, bản sắc cá nhân và trí tuệ nhân tạo.\n\n**Trục khái niệm:** Tự do, Quyết định luận, Tương thích luận, Không tương thích luận, Trách nhiệm và Ý chí.\n**Triết gia/tác giả tiêu biểu:** Epictetus, Augustine, David Hume, Immanuel Kant và Harry Frankfurt.\n**Tác phẩm/nguồn gợi ý:** Augustine — On Free Choice of the Will, Kant — Groundwork và Frankfurt — Freedom of the Will and the Concept of a Person.\n**Chủ đề liên quan:** Thuyết quyết định, Đạo đức học và Triết học tâm trí.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Tự do ý chí** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Tự do có đòi hỏi khả năng lựa chọn khác đi không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Tự do có đòi hỏi khả năng lựa chọn khác đi không?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Hume đã dùng phép thử 'tự nhiên' để chỉ ra xung đột giữa tự do và quyết định luận ra sao, và vì sao Kant phản bác điều đó?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Epictetus và Augustine đồng ý hay bất đồng về việc con người có thể tự quyết định đời mình?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Tương thích luận có bảo vệ được trách nhiệm đạo đức?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Tự do ý chí khác chủ đề Thuyết quyết định ở chỗ nào, khi cả hai đều đặt câu hỏi về tính tất yếu của hành động?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Nếu không có tự do, hệ thống pháp luật và đạo đức nên thay đổi thế nào?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Tự do ý chí**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Tự do** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Quyết định luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tương thích luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Không tương thích luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Trách nhiệm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý chí** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Epictetus**\n- **Augustine**\n- **David Hume**\n- **Immanuel Kant**\n- **Harry Frankfurt**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Augustine — On Free Choice of the Will*\n- *Kant — Groundwork*\n- *Frankfurt — Freedom of the Will and the Concept of a Person*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Tự do, Quyết định luận, Tương thích luận và Không tương thích luận, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Thuyết quyết định, Đạo đức học và Triết học tâm trí.\n\n## Điều cần ghi nhớ\n\n- **Tự do ý chí** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Tự do, Quyết định luận và Tương thích luận, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Thuyết quyết định, Đạo đức học và Triết học tâm trí, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Thuyết quyết định\n- Đạo đức học\n- Triết học tâm trí\n"
+    },
+    {
+      "id": "ban-sac-ca-nhan",
+      "name": "Bản sắc cá nhân",
+      "en": "Personal Identity",
+      "summary": "Điều gì làm cho một người vẫn là chính mình qua thời gian: linh hồn, ký ức, cơ thể, hay một mẫu hình tâm lý liên tục.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Nếu mất hết ký ức, tôi có còn là tôi?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Bản sao hoàn hảo của tôi có phải là tôi không?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Bản sắc cá nhân có phải là một câu chuyện ta kể về mình?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Vì sao tiêu chí bản sắc cá nhân chuyển từ linh hồn sang ký ức và tính liên tục tâm lý qua các tác phẩm của Locke và Hume?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Locke, Parfit và những người theo quan niệm linh hồn đưa ra những tiêu chí bản sắc cá nhân khác nhau như thế nào?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Vấn đề bản sắc cá nhân khác vấn đề cái chết ở chỗ nào: một câu hỏi về cái tôi, một câu hỏi về sự tiêu biến?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Trong tình huống nhân bản bản sao não, tranh luận của Parfit về tính số nhiều của bản ngã gợi ý gì cho cách ta nói về bản sắc của các bản sao?"
+        }
+      ],
+      "concepts": [
+        "Bản sắc",
+        "Tính liên tục",
+        "Ký ức",
+        "Linh hồn",
+        "Tiêu chí tâm lý",
+        "Tính số nhiều của bản ngã"
+      ],
+      "thinkers": [
+        "John Locke",
+        "David Hume",
+        "Derek Parfit",
+        "Paul Ricoeur",
+        "Marya Schechtman"
+      ],
+      "texts": [
+        "Locke — Essay Concerning Human Understanding",
+        "Parfit — Reasons and Persons",
+        "Ricoeur — Oneself as Another"
+      ],
+      "related": [
+        "triet-hoc-tam-tri",
+        "y-nghia-cuoc-song",
+        "triet-hoc-ve-cai-chet"
+      ],
+      "content": "## Khái quát\n\nĐiều gì làm cho một người vẫn là chính mình qua thời gian: linh hồn, ký ức, cơ thể, hay một mẫu hình tâm lý liên tục.\n\n**Bản sắc cá nhân** (*Personal Identity*) thuộc nhánh **Triết học tâm trí**.\nTrong bản đồ này, nhánh đó được hiểu là: Tâm trí và thân thể, ý thức, ý chí tự do, bản sắc cá nhân và trí tuệ nhân tạo.\n\n**Trục khái niệm:** Bản sắc, Tính liên tục, Ký ức, Linh hồn, Tiêu chí tâm lý và Tính số nhiều của bản ngã.\n**Triết gia/tác giả tiêu biểu:** John Locke, David Hume, Derek Parfit, Paul Ricoeur và Marya Schechtman.\n**Tác phẩm/nguồn gợi ý:** Locke — Essay Concerning Human Understanding, Parfit — Reasons and Persons và Ricoeur — Oneself as Another.\n**Chủ đề liên quan:** Triết học tâm trí, Ý nghĩa cuộc sống và Triết học về cái chết.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Bản sắc cá nhân** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Nếu mất hết ký ức, tôi có còn là tôi?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Nếu mất hết ký ức, tôi có còn là tôi?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Vì sao tiêu chí bản sắc cá nhân chuyển từ linh hồn sang ký ức và tính liên tục tâm lý qua các tác phẩm của Locke và Hume?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Bản sắc cá nhân có phải là một câu chuyện ta kể về mình?\n- Locke, Parfit và những người theo quan niệm linh hồn đưa ra những tiêu chí bản sắc cá nhân khác nhau như thế nào?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Bản sao hoàn hảo của tôi có phải là tôi không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Vấn đề bản sắc cá nhân khác vấn đề cái chết ở chỗ nào: một câu hỏi về cái tôi, một câu hỏi về sự tiêu biến?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Trong tình huống nhân bản bản sao não, tranh luận của Parfit về tính số nhiều của bản ngã gợi ý gì cho cách ta nói về bản sắc của các bản sao?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Bản sắc cá nhân**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Bản sắc** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính liên tục** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ký ức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Linh hồn** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tiêu chí tâm lý** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Tính số nhiều của bản ngã** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **John Locke**\n- **David Hume**\n- **Derek Parfit**\n- **Paul Ricoeur**\n- **Marya Schechtman**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Locke — Essay Concerning Human Understanding*\n- *Parfit — Reasons and Persons*\n- *Ricoeur — Oneself as Another*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Bản sắc, Tính liên tục, Ký ức và Linh hồn, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tâm trí, Ý nghĩa cuộc sống và Triết học về cái chết.\n\n## Điều cần ghi nhớ\n\n- **Bản sắc cá nhân** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Bản sắc, Tính liên tục và Ký ức, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tâm trí, Ý nghĩa cuộc sống và Triết học về cái chết, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tâm trí\n- Ý nghĩa cuộc sống\n- Triết học về cái chết\n"
+    },
+    {
+      "id": "tri-tue-nhan-tao-va-tam-tri",
+      "name": "Trí tuệ nhân tạo & Tâm trí",
+      "en": "AI and Mind",
+      "summary": "Liệu máy móc có thể suy nghĩ, hiểu, có ý thức và chịu trách nhiệm; các lập luận về khả năng trí tuệ nhân tạo mạnh.",
+      "questions": [
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Một hệ thống vượt qua mọi bài kiểm tra tư duy có thực sự hiểu không?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Ý thức nhân tạo có thể kiểm chứng được không?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "AI có thể là chủ thể đạo đức hay chỉ là công cụ?"
+        },
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Searle phân biệt hiểu với mô phỏng hiểu ra sao trong Minds, Brains and Programs, và điều đó định nghĩa lại thế nào khái niệm suy nghĩ?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Turing đặt câu hỏi máy có thể nghĩ không trong Computing Machinery and Intelligence khác gì với câu hỏi về linh hồn và tư duy của Descartes?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Dreyfus và Searle đưa ra hai lập trường đối lập nào về khả năng của hệ thống kỹ thuật số trong việc hiểu ngữ nghĩa?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "AI mạnh và phòng tiếng Trung của Searle là hai ý tưởng khác nhau thế nào, và các hệ thống AI hiện đại nghiêng về phía nào?"
+        }
+      ],
+      "concepts": [
+        "AI mạnh",
+        "Phòng tiếng Trung",
+        "Kiểm tra Turing",
+        "Hiểu",
+        "Ý thức nhân tạo",
+        "Đạo đức AI"
+      ],
+      "thinkers": [
+        "Alan Turing",
+        "John Searle",
+        "Hubert Dreyfus",
+        "Daniel Dennett",
+        "Nick Bostrom"
+      ],
+      "texts": [
+        "Turing — Computing Machinery and Intelligence",
+        "Searle — Minds, Brains and Programs",
+        "Bostrom — Superintelligence"
+      ],
+      "related": [
+        "y-thuc",
+        "y-huong",
+        "dao-duc-ai-cong-nghe",
+        "triet-hoc-cong-nghe"
+      ],
+      "content": "## Khái quát\n\nLiệu máy móc có thể suy nghĩ, hiểu, có ý thức và chịu trách nhiệm; các lập luận về khả năng trí tuệ nhân tạo mạnh.\n\n**Trí tuệ nhân tạo & Tâm trí** (*AI and Mind*) thuộc nhánh **Triết học tâm trí**.\nTrong bản đồ này, nhánh đó được hiểu là: Tâm trí và thân thể, ý thức, ý chí tự do, bản sắc cá nhân và trí tuệ nhân tạo.\n\n**Trục khái niệm:** AI mạnh, Phòng tiếng Trung, Kiểm tra Turing, Hiểu, Ý thức nhân tạo và Đạo đức AI.\n**Triết gia/tác giả tiêu biểu:** Alan Turing, John Searle, Hubert Dreyfus, Daniel Dennett và Nick Bostrom.\n**Tác phẩm/nguồn gợi ý:** Turing — Computing Machinery and Intelligence, Searle — Minds, Brains and Programs và Bostrom — Superintelligence.\n**Chủ đề liên quan:** Ý thức, Tính ý hướng, Đạo đức AI & Công nghệ và Triết học công nghệ.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Trí tuệ nhân tạo & Tâm trí** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Một hệ thống vượt qua mọi bài kiểm tra tư duy có thực sự hiểu không?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **7 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Searle phân biệt hiểu với mô phỏng hiểu ra sao trong Minds, Brains and Programs, và điều đó định nghĩa lại thế nào khái niệm suy nghĩ?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Turing đặt câu hỏi máy có thể nghĩ không trong Computing Machinery and Intelligence khác gì với câu hỏi về linh hồn và tư duy của Descartes?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Dreyfus và Searle đưa ra hai lập trường đối lập nào về khả năng của hệ thống kỹ thuật số trong việc hiểu ngữ nghĩa?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Một hệ thống vượt qua mọi bài kiểm tra tư duy có thực sự hiểu không?\n- Ý thức nhân tạo có thể kiểm chứng được không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- AI mạnh và phòng tiếng Trung của Searle là hai ý tưởng khác nhau thế nào, và các hệ thống AI hiện đại nghiêng về phía nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- AI có thể là chủ thể đạo đức hay chỉ là công cụ?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Trí tuệ nhân tạo & Tâm trí**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **AI mạnh** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Phòng tiếng Trung** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Kiểm tra Turing** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Hiểu** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ý thức nhân tạo** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Đạo đức AI** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Alan Turing**\n- **John Searle**\n- **Hubert Dreyfus**\n- **Daniel Dennett**\n- **Nick Bostrom**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Turing — Computing Machinery and Intelligence*\n- *Searle — Minds, Brains and Programs*\n- *Bostrom — Superintelligence*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (AI mạnh, Phòng tiếng Trung, Kiểm tra Turing và Hiểu, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Ý thức, Tính ý hướng, Đạo đức AI & Công nghệ và Triết học công nghệ.\n\n## Điều cần ghi nhớ\n\n- **Trí tuệ nhân tạo & Tâm trí** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm AI mạnh, Phòng tiếng Trung và Kiểm tra Turing, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Ý thức, Tính ý hướng và Đạo đức AI & Công nghệ, ..., nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Ý thức\n- Tính ý hướng\n- Đạo đức AI & Công nghệ\n- Triết học công nghệ\n"
+    },
+    {
+      "id": "vo-thuc",
+      "name": "Vô thức",
+      "en": "The Unconscious",
+      "summary": "Những tầng tâm lý nằm ngoài ý thức nhưng ảnh hưởng đến hành vi, cảm xúc và tư tưởng, từ phân tâm học đến khoa học nhận thức.",
+      "questions": [
+        {
+          "angle": "Bản chất & định nghĩa",
+          "q": "Có thể có trạng thái tinh thần mà chủ thể không biết?"
+        },
+        {
+          "angle": "Phản biện & giới hạn",
+          "q": "Vô thức Freud có còn giá trị khoa học không?"
+        },
+        {
+          "angle": "Liên hệ & so sánh",
+          "q": "Vô thức cá nhân và vô thức tập thể khác nhau thế nào?"
+        },
+        {
+          "angle": "Nguồn gốc & lịch sử",
+          "q": "Leibniz mô tả cảm giác tiền ý thức và apperception như thế nào, và điều đó khác kiến giải giải phóng của Freud ở chỗ nào?"
+        },
+        {
+          "angle": "Các lập trường",
+          "q": "Freud, Jung và Lacan đưa ra những lập trường khác nhau nào về bản chất và nguồn gốc của vô thức?"
+        },
+        {
+          "angle": "Vận dụng & hiện sinh",
+          "q": "Kahneman trong Thinking, Fast and Slow cho thấy xử lý ngầm chi phối quyết định hằng ngày ra sao, và điều đó ủng hộ hay bác bỏ ý tưởng vô thức?"
+        }
+      ],
+      "concepts": [
+        "Vô thức",
+        "Bản năng",
+        "Ức chế",
+        "Vô thức tập thể",
+        "Xử lý ngầm",
+        "Siêu tôi"
+      ],
+      "thinkers": [
+        "Gottfried Wilhelm Leibniz",
+        "Sigmund Freud",
+        "Carl Jung",
+        "Jacques Lacan",
+        "Daniel Kahneman"
+      ],
+      "texts": [
+        "Freud — The Interpretation of Dreams",
+        "Jung — The Archetypes and the Collective Unconscious",
+        "Kahneman — Thinking, Fast and Slow"
+      ],
+      "related": [
+        "triet-hoc-tam-tri",
+        "hien-sinh",
+        "ly-tri-va-cam-tinh"
+      ],
+      "content": "## Khái quát\n\nNhững tầng tâm lý nằm ngoài ý thức nhưng ảnh hưởng đến hành vi, cảm xúc và tư tưởng, từ phân tâm học đến khoa học nhận thức.\n\n**Vô thức** (*The Unconscious*) thuộc nhánh **Triết học tâm trí**.\nTrong bản đồ này, nhánh đó được hiểu là: Tâm trí và thân thể, ý thức, ý chí tự do, bản sắc cá nhân và trí tuệ nhân tạo.\n\n**Trục khái niệm:** Vô thức, Bản năng, Ức chế, Vô thức tập thể, Xử lý ngầm và Siêu tôi.\n**Triết gia/tác giả tiêu biểu:** Gottfried Wilhelm Leibniz, Sigmund Freud, Carl Jung, Jacques Lacan và Daniel Kahneman.\n**Tác phẩm/nguồn gợi ý:** Freud — The Interpretation of Dreams, Jung — The Archetypes and the Collective Unconscious và Kahneman — Thinking, Fast and Slow.\n**Chủ đề liên quan:** Triết học tâm trí, Chủ nghĩa hiện sinh và Lý trí & Cảm tính.\n\n## Vấn đề cốt lõi\n\nĐiều làm nên sức nặng của **Vô thức** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Có thể có trạng thái tinh thần mà chủ thể không biết?*\n\nKhi đọc chủ đề này, nên phân biệt ba lớp:\n\n- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.\n- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.\n- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.\n\n## Bản đồ câu hỏi\n\nChủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.\n\n### Bản chất & định nghĩa\n*Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*\n\n- Có thể có trạng thái tinh thần mà chủ thể không biết?\n\n*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.\n\n### Nguồn gốc & lịch sử\n*Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*\n\n- Leibniz mô tả cảm giác tiền ý thức và apperception như thế nào, và điều đó khác kiến giải giải phóng của Freud ở chỗ nào?\n\n*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.\n\n### Các lập trường\n*So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*\n\n- Freud, Jung và Lacan đưa ra những lập trường khác nhau nào về bản chất và nguồn gốc của vô thức?\n\n*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.\n\n### Phản biện & giới hạn\n*Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*\n\n- Vô thức Freud có còn giá trị khoa học không?\n\n*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.\n\n### Liên hệ & so sánh\n*Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*\n\n- Vô thức cá nhân và vô thức tập thể khác nhau thế nào?\n\n*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.\n\n### Vận dụng & hiện sinh\n*Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*\n\n- Kahneman trong Thinking, Fast and Slow cho thấy xử lý ngầm chi phối quyết định hằng ngày ra sao, và điều đó ủng hộ hay bác bỏ ý tưởng vô thức?\n\n*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.\n\n## Khái niệm then chốt\n\nCác khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Vô thức**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.\n\n- **Vô thức** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Bản năng** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Ức chế** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Vô thức tập thể** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Xử lý ngầm** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n- **Siêu tôi** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.\n\n## Triết gia / tác giả tiêu biểu\n\nNhững tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:\n\n- **Gottfried Wilhelm Leibniz**\n- **Sigmund Freud**\n- **Carl Jung**\n- **Jacques Lacan**\n- **Daniel Kahneman**\n\nKhông nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.\n\n## Tác phẩm / nguồn gợi ý\n\nCác nguồn sau giúp đi từ khái quát sang lập luận cụ thể:\n\n- *Freud — The Interpretation of Dreams*\n- *Jung — The Archetypes and the Collective Unconscious*\n- *Kahneman — Thinking, Fast and Slow*\n\nMột cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.\n\n## Lộ trình đọc gợi ý\n\n1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.\n2. Đi qua các **khái niệm then chốt** (Vô thức, Bản năng, Ức chế và Vô thức tập thể, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.\n3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.\n4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.\n5. Mở rộng sang các chủ đề liên quan: Triết học tâm trí, Chủ nghĩa hiện sinh và Lý trí & Cảm tính.\n\n## Điều cần ghi nhớ\n\n- **Vô thức** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.\n- Các khái niệm Vô thức, Bản năng và Ức chế, ... là điểm tựa để tránh nói quá chung.\n- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.\n- Chủ đề này nối trực tiếp với Triết học tâm trí, Chủ nghĩa hiện sinh và Lý trí & Cảm tính, nên không nên đọc cô lập.\n\n## Chủ đề liên quan trong bản đồ\n\n- Triết học tâm trí\n- Chủ nghĩa hiện sinh\n- Lý trí & Cảm tính\n"
+    }
+  ]
+}
