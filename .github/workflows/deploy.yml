@@ -37,20 +37,31 @@ jobs:
           cat "$RUNNER_TEMP/cloudflared.log"
           exit 1
 
-      - name: Validate SSH key
+      # --- Chẩn đoán secret: mỗi lỗi là một step riêng để nhìn log biết ngay ---
+      - name: Check secret present
         env:
           SSH_KEY: ${{ secrets.PHILO_CICD_SSHKEY }}
         run: |
-          umask 077
-          printf '%s\n' "$SSH_KEY" > "$RUNNER_TEMP/deploy_key"
-          if ! ssh-keygen -y -P "" -f "$RUNNER_TEMP/deploy_key" > "$RUNNER_TEMP/deploy_key.pub"; then
-            echo "::error::PHILO_CICD_SSHKEY không phải private key hợp lệ (đừng dán file .pub)"
+          if [ -z "$SSH_KEY" ]; then
+            echo "::error::Secret PHILO_CICD_SSHKEY rỗng hoặc chưa tồn tại. Phải tạo ở repository secrets (Settings > Secrets and variables > Actions), không phải environment secret."
             exit 1
           fi
+          umask 077
+          printf '%s\n' "$SSH_KEY" > "$RUNNER_TEMP/deploy_key"
+
+      - name: Check key parses
+        run: |
+          if ! ssh-keygen -y -P "" -f "$RUNNER_TEMP/deploy_key" > "$RUNNER_TEMP/deploy_key.pub"; then
+            echo "::error::PHILO_CICD_SSHKEY không phải private key hợp lệ. Phải dán nguyên văn nội dung ~/.ssh/github_ci (không phải file .pub, không thêm dòng nào khác)."
+            exit 1
+          fi
+
+      - name: Check key fingerprint
+        run: |
           fp=$(ssh-keygen -lf "$RUNNER_TEMP/deploy_key.pub" | awk '{print $2}')
-          echo "Fingerprint: $fp"
+          echo "Key fingerprint: $fp"
           if [ "$fp" != "SHA256:V6bAs+2DO5YHRQHUggaJ6EJLtraJCTaReiB+7LT5YdE" ]; then
-            echo "::error::Sai key: cần private key khớp với ~/.ssh/github_ci trên server"
+            echo "::error::Key này không khớp github_ci.pub trên server (mong đợi SHA256:V6bAs+2DO5YHRQHUggaJ6EJLtraJCTaReiB+7LT5YdE)."
             exit 1
           fi
 
