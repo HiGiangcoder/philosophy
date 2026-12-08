@@ -37,13 +37,30 @@ jobs:
           cat "$RUNNER_TEMP/cloudflared.log"
           exit 1
 
+      - name: Validate SSH key
+        env:
+          SSH_KEY: ${{ secrets.PHILO_CICD_SSHKEY }}
+        run: |
+          umask 077
+          printf '%s\n' "$SSH_KEY" > "$RUNNER_TEMP/deploy_key"
+          if ! ssh-keygen -y -P "" -f "$RUNNER_TEMP/deploy_key" > "$RUNNER_TEMP/deploy_key.pub"; then
+            echo "::error::PHILO_CICD_SSHKEY không phải private key hợp lệ (đừng dán file .pub)"
+            exit 1
+          fi
+          fp=$(ssh-keygen -lf "$RUNNER_TEMP/deploy_key.pub" | awk '{print $2}')
+          echo "Fingerprint: $fp"
+          if [ "$fp" != "SHA256:V6bAs+2DO5YHRQHUggaJ6EJLtraJCTaReiB+7LT5YdE" ]; then
+            echo "::error::Sai key: cần private key khớp với ~/.ssh/github_ci trên server"
+            exit 1
+          fi
+
       - name: Deploy
         uses: appleboy/ssh-action@v1.2.5
         with:
           host: 127.0.0.1
           port: 2222
-          username: ${{ secrets.PHILO_CICD_USER }}
-          key: ${{ secrets.PHILO_CICD_SSHKEY }}
+          username: brolyn
+          key_path: ${{ runner.temp }}/deploy_key
           command_timeout: 10m
           script: |
             set -euo pipefail
