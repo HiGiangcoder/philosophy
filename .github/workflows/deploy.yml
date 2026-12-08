@@ -22,7 +22,7 @@ jobs:
         with:
           host: ${{ secrets.PHILO_CICD_HOST }}
           username: ${{ secrets.PHILO_CICD_USER }}
-          key: ${{ secrets.PHILO_CICD_KEY }}
+          key: ${{ secrets.PHILO_CICD_SSHKEY }}
           # Bỏ trống được; nên đặt để xác thực host key (chống MITM).
           fingerprint: ${{ secrets.PHILO_CICD_FINGERPRINT }}
           script_stop: true
