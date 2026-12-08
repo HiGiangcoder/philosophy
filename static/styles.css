@@ -2209,6 +2209,44 @@ button {
   font-weight: 500;
 }
 
+.reading-body h5 {
+  margin: 16px 0 6px;
+  color: var(--gold-soft);
+  font-family: var(--sans);
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.reading-body table {
+  width: 100%;
+  margin: 18px 0 22px;
+  border-collapse: collapse;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.reading-body th,
+.reading-body td {
+  padding: 10px 13px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.reading-body th {
+  background: rgba(201, 169, 106, 0.11);
+  color: var(--gold-soft);
+  font-weight: 600;
+}
+
+.reading-body tbody tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
 .reading-body p {
   margin: 0 0 14px;
 }

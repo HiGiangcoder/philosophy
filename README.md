@@ -1,6 +1,6 @@
 # Φ Atlas Triết học
 
-Web đọc tra cứu **toàn bộ các nhánh triết học** — 274 chủ đề trong 14 nhánh lớn — với nội dung đã được tổng hợp sẵn cho từng chủ đề.
+Web đọc tra cứu **toàn bộ các nhánh triết học** — 289 chủ đề trong 16 nhánh lớn — với nội dung đã được tổng hợp sẵn cho từng chủ đề.
 
 - Giao diện web tĩnh + API Python (FastAPI), chạy trong Docker.
 - Cổng mặc định: **8787**.
@@ -43,15 +43,22 @@ PORT=8788 bash run
 philosophy-atlas/
 ├── app.py                          # FastAPI: catalogue, topic detail, health
 ├── data/
-│   ├── 01-nhap-mon/
+│   ├── 01-co-so-va-khoi-nguon/
 │   │   ├── index.md                # giới thiệu nhánh + metadata
-│   │   ├── triet-hoc-la-gi/
+│   │   ├── tu-thoi-nguyen-so-den-cau-hoi-dau-tien/
 │   │   │   └── index.md            # giới thiệu + nội dung chủ đề
+│   │   └── ...
+│   ├── 02-nhap-mon/
+│   │   ├── index.md
+│   │   ├── triet-hoc-la-gi/
+│   │   │   └── index.md
 │   │   ├── phuong-phap-triet-hoc/
 │   │   │   └── index.md
 │   │   └── ...
 │   ├── ...
-│   ├── 14-cac-chu-nghia/
+│   ├── 12-triet-hoc-tinh-yeu/
+│   ├── ...
+│   ├── 16-cac-chu-nghia/
 │   └── _legacy-json/               # JSON gốc, chỉ giữ để tham khảo
 ├── static/
 │   ├── index.html

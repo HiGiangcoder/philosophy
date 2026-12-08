@@ -14,14 +14,14 @@ const state = {
 };
 
 const CURATED = [
+  "triet-hoc-trong-doi-thuong",
+  "y-nghia-cuoc-song",
   "triet-hoc-la-gi",
   "sieu-hinh-hoc",
   "nhan-thuc-luan",
   "dao-duc-hoc",
   "triet-hoc-chinh-tri",
-  "triet-hoc-tam-tri",
-  "phat-giao-triet-hoc",
-  "hien-sinh",
+  "triet-hoc-ve-tinh-yeu",
 ];
 
 /* ------------------------------------------------------------------ */
@@ -77,7 +77,8 @@ function inlineMd(text) {
     }
   );
 
-  result = result.replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>");
+  result = result.replace(/\*\*\*([^*\n]+)\*\*\*/g, "<strong><em>$1</em></strong>");
+  result = result.replace(/\*\*([^\n]+?)\*\*(?!\*)/g, "<strong>$1</strong>");
   result = result.replace(/__([^_\n]+)__/g, "<strong>$1</strong>");
   result = result.replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>");
   result = result.replace(/(^|[^_])_([^_\n]+)_/g, "$1<em>$2</em>");
@@ -341,6 +342,10 @@ async function init() {
   }
 
   $("#foot-stats").textContent = `${state.topics.size} chủ đề`;
+  const footBranches = $("#foot-branches");
+  if (footBranches) {
+    footBranches.textContent = `${state.categories.length} nhánh lớn`;
+  }
 
   const safeRoute = () => {
     try {
@@ -760,7 +765,7 @@ function renderLibrary() {
           Tra cứu ${authors.length} triết gia, nhà văn cùng tác phẩm và khái niệm
           nổi bật của họ. Mỗi thẻ dẫn thẳng tới chủ đề tương ứng trong bản đồ.
         </p>
-        <div class="page-meta">${authors.length} tác giả · tổng hợp từ toàn bộ 14 nhánh</div>
+        <div class="page-meta">${authors.length} tác giả · tổng hợp từ toàn bộ ${state.categories.length} nhánh</div>
       </div>
     </header>
 
