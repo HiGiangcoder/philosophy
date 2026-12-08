@@ -17,15 +17,33 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Install cloudflared
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin"
+          curl -fsSL -o "$RUNNER_TEMP/bin/cloudflared" \
+            https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
+          chmod +x "$RUNNER_TEMP/bin/cloudflared"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+
+      - name: Open SSH tunnel
+        run: |
+          nohup cloudflared access tcp \
+            --hostname ssh.orzntg.id.vn \
+            --url 127.0.0.1:2222 > "$RUNNER_TEMP/cloudflared.log" 2>&1 &
+          for i in $(seq 1 30); do
+            if (exec 3<>/dev/tcp/127.0.0.1/2222) 2>/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat "$RUNNER_TEMP/cloudflared.log"
+          exit 1
+
       - name: Deploy
         uses: appleboy/ssh-action@v1.2.5
         with:
-          host: ${{ secrets.PHILO_CICD_HOST }}
+          host: 127.0.0.1
+          port: 2222
           username: ${{ secrets.PHILO_CICD_USER }}
           key: ${{ secrets.PHILO_CICD_SSHKEY }}
-          # Bỏ trống được; nên đặt để xác thực host key (chống MITM).
-          fingerprint: ${{ secrets.PHILO_CICD_FINGERPRINT }}
-          script_stop: true
           command_timeout: 10m
           script: |
             set -euo pipefail
