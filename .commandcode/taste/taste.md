@@ -1,2 +1,4 @@
 - Communicates in Vietnamese and expects Vietnamese-language deliverables (UI copy, system prompts, docs, comments) for Vietnamese-language projects. Confidence: 0.8
 - Prefers UIs where clicking a suggested prompt auto-triggers the answer, and the answer plus any follow-up history is persisted locally so re-clicking restores the saved thread instead of recomputing it. Confidence: 0.65
+- Each topic index.md frontmatter must include exactly the keys id, order, name, en, summary, questions, concepts, thinkers, texts, related; `questions` must contain the 6 standard angles in canonical order (Bản chất & định nghĩa, Nguồn gốc & lịch sử, Các lập trường, Phản biện & giới hạn, Liên hệ & so sánh, Vận dụng & hiện sinh), merging duplicates and reordering when missing. Confidence: 0.9
+- Forbidden placeholder tokens in file bodies: "v.v.", "...", "[bổ sung sau]", "[TBD]". Confidence: 0.85

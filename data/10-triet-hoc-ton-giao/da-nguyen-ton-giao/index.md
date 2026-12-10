@@ -6,17 +6,17 @@ en: Religious Pluralism
 summary: 'Các lập trường về việc nhiều tôn giáo cùng tồn tại: độc nhất, bao hàm, đa nguyên và đối thoại liên tôn.'
 questions:
 - angle: Bản chất & định nghĩa
-  q: Chỉ một tôn giáo có thể đúng hoàn toàn?
-- angle: Phản biện & giới hạn
-  q: Đa nguyên tôn giáo có làm mất đi chiều sâu của đức tin?
-- angle: Vận dụng & hiện sinh
-  q: Đối thoại liên tôn có thể tiến tới chân lý chung?
+  q: "Chỉ một tôn giáo có thể đúng hoàn toàn?"
 - angle: Nguồn gốc & lịch sử
-  q: Hick tái định nghĩa 'mặc khải' theo nghĩa mới từ đâu, và vì sao ông cho rằng các truyền thống cổ đại đã 'mặc khải' điều tuyệt đối?
+  q: "Hick tái định nghĩa 'mặc khải' theo nghĩa mới từ đâu, và vì sao ông cho rằng các truyền thống cổ đại đã 'mặc khải' điều tuyệt đối?"
 - angle: Các lập trường
-  q: Độc nhất luận của D'Costa, bao hàm luận của Rahner và đa nguyên luận của Hick bất đồng nhau ở điểm nào về giá trị của khác biệt?
+  q: "Độc nhất luận của D'Costa, bao hàm luận của Rahner và đa nguyên luận của Hick bất đồng nhau ở điểm nào về giá trị của khác biệt?"
+- angle: Phản biện & giới hạn
+  q: "Đa nguyên tôn giáo có làm mất đi chiều sâu của đức tin?"
 - angle: Liên hệ & so sánh
-  q: 'Hick xem các tôn giáo là những con đường ''xác minh cuối cùng'', còn Nasr nhấn mạnh chiều sâu truyền thống: hai tiêu chuẩn chân lý đó khác gì nhau?'
+  q: "Hick xem các tôn giáo là những con đường 'xác minh cuối cùng', còn Nasr nhấn mạnh chiều sâu truyền thống: hai tiêu chuẩn chân lý đó khác gì nhau?"
+- angle: Vận dụng & hiện sinh
+  q: "Đối thoại liên tôn có thể tiến tới chân lý chung?"
 concepts:
 - Độc nhất luận
 - Bao hàm luận
@@ -24,6 +24,8 @@ concepts:
 - Đối thoại
 - Chân lý tôn giáo
 - Khoan dung
+- Thực tại tối thượng
+- Kitô hữu vô danh
 thinkers:
 - John Hick
 - Karl Rahner
@@ -34,6 +36,8 @@ texts:
 - Hick — An Interpretation of Religion
 - Rahner — Theological Investigations
 - Nasr — Knowledge and the Sacred
+- Knitter — Introducing Theologies of Religions
+- D'Costa — The Second Vatican Council on the Religions
 related:
 - triet-hoc-ton-giao
 - triet-hoc-so-sanh
@@ -42,122 +46,284 @@ related:
 
 ## Khái quát
 
-Các lập trường về việc nhiều tôn giáo cùng tồn tại: độc nhất, bao hàm, đa nguyên và đối thoại liên tôn.
+Đa nguyên tôn giáo là chủ đề triết học tôn giáo nghiên cứu ý nghĩa của sự kiện nhiều tôn giáo cùng tồn tại trong một thế giới chung, đồng thời đánh giá các cách trả lời cho câu hỏi chân lý và cứu rỗi thuộc về một truyền thống duy nhất hay có thể được tìm thấy, ở những mức độ khác nhau, trong nhiều truyền thống. Chủ đề này bắt đầu từ một sự kiện mô tả không khó quan sát, đó là Ấn Độ giáo, Phật giáo, Cơ đốc giáo, Hồi giáo, Do Thái giáo và nhiều truyền thống khác cùng tồn tại với các kinh văn, nghi lễ, cộng đoàn và tự hiểu khác nhau, nhưng nó không dừng lại ở việc mô tả sự kiện ấy. Câu hỏi triết học thực sự là sự đa dạng này nên được hiểu theo nghĩa nào: là sai lầm cần được sửa chữa bằng một mặc khải duy nhất, là chân lý một phần được bao hàm trong một mặc khải viên mãn, hay là nhiều đáp trả trung thực đối với cùng một Thực tại tối thượng.
 
-**Đa nguyên tôn giáo** (*Religious Pluralism*) thuộc nhánh **Triết học Tôn giáo**.
-Trong bản đồ này, nhánh đó được hiểu là: Thượng đế, đức tin, cái ác, thần bí học và quan hệ giữa tôn giáo với khoa học, đạo đức.
+Thuật ngữ đa nguyên cần được phân biệt theo hai nghĩa thường bị gộp làm một. Đa nguyên mô tả là sự kiện xã hội và lịch sử rằng nhiều tôn giáo cùng tồn tại và nhiều người có niềm tin khác nhau và thực hành đức tin khác nhau trong cùng một không gian sống, trong khi đa nguyên luận là một luận đề triết học và thần học khẳng định nhiều truyền thống lớn đều có giá trị cứu rỗi thực sự. Chấp nhận đa nguyên mô tả chưa buộc người ta phải chấp nhận đa nguyên luận, vì một người độc nhất luận hoàn toàn có thể thừa nhận sự tồn tại của các tôn giáo khác trong khi vẫn cho rằng chỉ truyền thống của mình nắm giữ chân lý cứu rỗi trọn vẹn. Ngược lại, đa nguyên luận không chỉ nói rằng nhiều tiếng nói khác nhau đang tồn tại như một thực tế, mà còn đánh giá lại vị thế chân lý của mỗi tiếng nói ấy trong tương quan với các tiếng nói còn lại.
 
-**Trục khái niệm:** Độc nhất luận, Bao hàm luận, Đa nguyên luận, Đối thoại, Chân lý tôn giáo và Khoan dung.
-**Triết gia/tác giả tiêu biểu:** John Hick, Karl Rahner, Gavin D'Costa, Seyyed Hossein Nasr và Paul Knitter.
-**Tác phẩm/nguồn gợi ý:** Hick — An Interpretation of Religion, Rahner — Theological Investigations và Nasr — Knowledge and the Sacred.
-**Chủ đề liên quan:** Triết học tôn giáo, Triết học so sánh và Chủ nghĩa phổ quát đạo đức.
+Bản đồ lập trường cổ điển của chủ đề được sắp xếp theo mức độ một truyền thống mở ra đối với giá trị chân lý và cứu rỗi ngoài ranh giới của chính mình. Độc nhất luận khẳng định chỉ một tôn giáo nắm giữ chân lý toàn vẹn cần thiết cho cứu rỗi và các truyền thống khác hoặc sai căn bản hoặc thiếu điều quyết định. Bao hàm luận khẳng định một truyền thống nắm giữ sự viên mãn của mặc khải, nhưng vẫn công nhận chân lý thật và khả năng cứu rỗi thực sự nằm ngoài cộng đoàn hữu hình của truyền thống trung tâm ấy. Đa nguyên luận khẳng định nhiều truyền thống lớn là những đáp trả khác nhau nhưng đều hữu hiệu đối với cùng một Thực tại tối thượng, và không truyền thống nào có thể tự đặt mình làm thước đo duy nhất của toàn bộ chân lý tôn giáo. Đối thoại liên tôn là thực hành nảy sinh từ tranh luận này, trong đó các cộng đoàn không chỉ nói về nhau từ bên ngoài mà học cách lắng nghe tự hiểu của nhau, nhận diện điểm chung, nêu rõ bất đồng và kiểm tra xem tiếp xúc có biến đổi đời sống của mỗi bên hay không.
+
+Phạm vi của chủ đề không giới hạn ở việc xếp loại ba nhãn độc nhất, bao hàm và đa nguyên. Chủ đề còn bao gồm câu hỏi chân lý tôn giáo là mệnh đề đúng sai, biểu tượng có sức biến đổi, hay cách sống được xác minh bằng kết quả cuối cùng, câu hỏi khoan dung là thái độ xã hội hay nguyên tắc nhận thức luận, và câu hỏi đối thoại có thể tiến tới chân lý chung hay chỉ dừng lại ở sự cùng tồn tại hòa bình. Năm tác giả tiêu biểu đại diện cho những vị trí khác nhau trong tranh luận này: John Hick xây dựng giả thuyết đa nguyên, Karl Rahner phát triển mô hình bao hàm qua khái niệm Kitô hữu vô danh, Gavin D'Costa bảo vệ một bao hàm luận Công giáo tỉnh táo dựa trên Công đồng Vatican II và phê phán đa nguyên của Hick, Seyyed Hossein Nasr nhấn mạnh sự thống nhất siêu hình của các truyền thống chính thống và chiều sâu thiêng liêng của mỗi đường chính thống, còn Paul Knitter mở rộng đa nguyên theo hướng đối thoại, thần bí và giải phóng, nhấn mạnh thực hành quan tâm tới người nghèo và hành tinh chung. Các tác phẩm gợi ý đi từ hệ thống của Hick tới các bài tiểu luận thần học của Rahner, từ truyền thống tri thức thiêng của Nasr tới bản đồ thần học tôn giáo của Knitter và nghiên cứu văn kiện Công đồng của D'Costa.
 
 ## Vấn đề cốt lõi
 
-Điều làm nên sức nặng của **Đa nguyên tôn giáo** không chỉ là một định nghĩa, mà là cách người ta đặt câu hỏi và tiêu chuẩn nào được dùng để đánh giá câu trả lời. Câu hỏi mở đầu nên giữ trong đầu là: *Chỉ một tôn giáo có thể đúng hoàn toàn?*
+Sức nặng của đa nguyên tôn giáo nằm ở chỗ cùng một dữ kiện về sự đa dạng lại có thể được đọc theo những cách hoàn toàn trái ngược nhau, và mỗi cách đọc đều phải trả giá bằng một tiền đề riêng. Người độc nhất luận nhìn vào các tôn giáo khác và thấy bằng chứng của sai lạc mà mặc khải duy nhất phải sửa chữa. Người bao hàm luận nhìn vào cùng hiện tượng ấy và thấy dấu vết chân lý cùng ân sủng hoạt động ngoài biên giới hữu hình của cộng đoàn mình. Người đa nguyên theo Hick nhìn vào cùng dữ kiện ấy và thấy nhiều đáp trả văn hóa khả thi đối với một Thực tại vượt mọi mô tả giáo lý. Nhà đối thoại thực hành nhìn vào cùng dữ kiện và hỏi tiếp xúc thành thật có thay đổi cách mỗi cộng đoàn hiểu chính mình hay không. Câu hỏi mở đầu cần giữ trong đầu là chỉ một tôn giáo có thể đúng hoàn toàn hay không, vì câu trả lời cho câu hỏi ngắn này quyết định toàn bộ cấu trúc của các câu hỏi tiếp theo.
 
-Khi đọc chủ đề này, nên phân biệt ba lớp:
+### Căng thẳng trung tâm: một Thực tại, nhiều con đường, nhiều tuyên bố độc quyền
 
-- **Lớp khái niệm:** thuật ngữ nào đang được dùng và nó mang nghĩa gì.
-- **Lớp lập luận:** luận điểm nào đang được bảo vệ, dựa trên tiền đề nào.
-- **Lớp hệ quả:** nếu chấp nhận lập trường đó, ta phải thay đổi cách nhìn điều gì.
+Căng thẳng trung tâm xuất phát từ ba khẳng định cùng lúc mà nhiều tín đồ thành tâm của các truyền thống khác nhau đều đưa ra. Thứ nhất, mỗi tín đồ thường tin rằng truyền thống của mình vạch ra con đường chân thực tới Thực tại tối thượng, cứu rỗi hoặc giải thoát. Thứ hai, nhiều truyền thống đưa ra những tuyên bố dường như không thể cùng đúng theo nghĩa đen, chẳng hạn một Thượng đế nhân cách tạo hóa và Ba Ngôi trong Cơ đốc giáo, tính vô ngã và tính không trong một số dòng Phật giáo, hay một Thực tại siêu nhân cách và siêu phi nhân cách trong hệ thống của Hick. Thứ ba, những người thành tâm sống trong nhiều truyền thống lại có đời sống đạo đức, nghị lực vượt khổ đau và kinh nghiệm biến đổi sâu sắc không thua kém nhau, nên giá trị cứu rỗi không rõ ràng chỉ thuộc về phía bên nào.
+
+- **Tuyên bố chân lý của từng giáo lý** buộc người đọc phải phân biệt điều một truyền thống khẳng định về đối tượng tối hậu với cách đối tượng ấy được mô tả trong ngôn ngữ, nghi lễ và lịch sử của truyền thống đó. Nếu Thượng đế và Brahman và Pháp thân bị xem là những mô tả mệnh đề loại trừ nhau, đa nguyên sẽ khó đứng vững, còn nếu chúng được xem là những biểu hiện có điều kiện văn hóa của cùng một Thực tại, bài toán tham chiếu chung lại xuất hiện.
+- **Giá trị cứu rỗi của các truyền thống khác** là câu hỏi thứ hai thường bị gộp với câu hỏi thứ nhất. Một truyền thống có thể chứa ít chân lý mệnh đề hơn theo đánh giá của bên ngoài nhưng vẫn biến đổi con người khỏi ích kỷ và khổ đau, trong khi một truyền thống tự nhận đầy đủ chân lý vẫn có thể bị tín đồ của chính nó sống một cách hình thức.
+- **Tự hiểu của người trong cuộc** đặt giới hạn cho mọi mô hình từ bên ngoài. Phật tử không tự hiểu mình là đang thờ một Thượng đế nhân cách dưới một tên khác, tín đồ Cơ đốc không tự hiểu mình chỉ đang tiếp cận một Thực tại trống rỗng sau mọi biểu tượng, và người Hồi giáo không tự hiểu giáo lý Tawhid của mình là một biến thể địa phương của một siêu hình học chung chung. Mô hình nào cũng phải trả lời xem nó có tôn trọng tự hiểu ấy hay đang thay thế tự hiểu ấy bằng diễn giải của chính nó.
+
+### Ba lớp cần phân biệt trong mọi tranh luận về đa tôn giáo
+
+Khi đọc bất kỳ lập trường nào trong chủ đề này, nên tách ba lớp sau đây trước khi đồng ý hay phản đối. Tách lớp giúp tránh lỗi phổ biến là đánh bại một mô hình ở lớp này trong khi nó thực sự mạnh ở lớp khác, hoặc bênh vực một mô hình bằng trải nghiệm cứu rỗi trong khi đối thủ đang tranh luận về tính nhất quán của giáo lý.
+
+- **Lớp khái niệm:** xác định tôn giáo, chân lý, cứu rỗi, mặc khải và Thực tại tối thượng đang được hiểu theo nghĩa nào, vì mỗi nghĩa tạo ra một tiêu chuẩn phán quyết khác nhau và không thể tranh luận nghiêm túc khi các bên dùng cùng một từ cho các đối tượng khác nhau.
+- **Lớp lập luận:** dựng lại tiền đề và cầu nối suy luận, ví dụ Hick đi từ sự đa dạng của các đáp trả cứu rỗi tới giả thuyết cùng một Thực tại tự thân đứng sau các biểu hiện hiện tượng, còn Rahner đi từ ý muốn cứu rỗi phổ quát của Thượng đế tới khả năng Kitô hữu vô danh ngoài ranh giới giáo hội hữu hình.
+- **Lớp hệ quả:** hỏi nếu chấp nhận mô hình thì cộng đoàn phải thay đổi điều gì về truyền giáo, cầu nguyện chung, giáo dục con người ngoài truyền thống, đánh giá kinh nghiệm của người khác và trách nhiệm đạo đức khi sống cùng một xã hội với các tín đồ của truyền thống khác.
+
+Ví dụ, câu nói các tôn giáo đều dẫn tới cùng một mục tiêu phải được tách ra trước khi đánh giá. Ở lớp khái niệm, mục tiêu ấy là Thượng đế nhân cách, Niết bàn, giải thoát khỏi luân hồi, hay Thực tại trung tâm vượt mọi phạm trù. Ở lớp lập luận, cần nêu rõ căn cứ để nói các mục tiêu khác tên ấy là cùng một đích hay chỉ là các đích tương tự nhau về chức năng. Ở lớp hệ quả, cần hỏi một tín đồ có thực sự sẵn sàng cầu nguyện, học tập và thay đổi thói quen tôn giáo của mình theo hướng công nhận đích của người bên cạnh hay chỉ đang dùng câu nói hòa nhã để né tránh sự khác biệt thực sự.
+
+### Vì sao sự đa dạng dẫn đến ba mô hình trái ngược
+
+Cùng một hiện tượng về những con người đạo đức và thành tâm trong nhiều truyền thống có thể được giải thích theo ít nhất ba cách. Độc nhất luận giải thích thiện thực sự bên ngoài bằng ân sủng chung, dấu vết chân lý tự nhiên hoặc thiện phong phú của sáng tạo, trong khi vẫn giữ rằng chỉ một cộng đoàn nắm giữ mặc khải cứu rỗi viên mãn. Bao hàm luận giải thích thiện ấy bằng ân sủng hoạt động một cách ẩn danh trong các truyền thống khác và bằng chân lý một phần thực sự được bảo tồn ngoài trung tâm. Đa nguyên luận giải thích thiện ấy bằng các đáp trả khác nhau đối với cùng một Thực tại tối thượng, trong đó sự khác biệt giáo lý chủ yếu phản ánh ngôn ngữ và lịch sử của các nền văn hóa tiếp nhận.
+
+Mỗi cách giải thích đều có chi phí riêng cần được tính công khai. Độc nhất luận phải giải thích vì sao một Thượng đế toàn thiện lại để phần lớn nhân loại sinh ra ngoài con đường duy nhất được cho là cần thiết cho cứu rỗi, và vì sao chân lý cứu rỗi lại gắn với biên giới lịch sử của một cộng đoàn ít người trên toàn nhân loại. Bao hàm luận phải giải thích vì sao người khác nên chấp nhận mô tả Kitô hữu vô danh hay mô tả tương tự dù họ không tự nhận mình như vậy, và vì sao trung tâm của mình vẫn giữ đặc quyền viên mãn. Đa nguyên luận phải giải thích làm sao những giáo lý có vẻ mâu thuẫn có thể cùng chỉ về một Thực tại mà không làm cho Thực tại ấy trở nên mơ hồ tới mức tín đồ không còn thờ phượng một đối tượng có nội dung xác định nào nữa. Công việc của chủ đề này là khôi phục mỗi mô hình ở dạng mạnh nhất có thể, nêu rõ tiền đề ẩn của nó và chỉ kết luận trong phạm vi mà căn cứ thực sự cho phép.
 
 ## Bản đồ câu hỏi
 
-Chủ đề này có **6 câu hỏi trọng tâm**, chia theo **6 góc nhìn**. Đây là các điểm vào chính để đọc, thảo luận và tự kiểm tra mức hiểu.
+Chủ đề này được tổ chức theo sáu góc nhìn chuẩn, mỗi góc nhìn thực hiện một thao tác trí tuệ khác nhau. Góc bản chất làm rõ đối tượng đang được bàn và tiêu chuẩn đúng hoàn toàn nghĩa là gì, góc nguồn gốc truy lịch sử hình thành của các mô hình hiện đại, góc lập trường đặt độc nhất luận, bao hàm luận và đa nguyên luận cạnh nhau, góc phản biện kiểm tra chi phí của đa nguyên đối với chiều sâu đức tin, góc liên hệ so sánh hai tiêu chuẩn chân lý của Hick và Nasr, và góc vận dụng hỏi đối thoại thực hành có thể dẫn tới chân lý chung hay không.
+
+Cách dùng bản đồ câu hỏi là tự viết câu trả lời riêng trong vài câu trước khi đọc tác giả, rồi ghi lại ba dòng cho mỗi góc gồm tiền đề tác giả chấp nhận, tiêu chuẩn đúng sai tác giả dùng và điểm đối thủ tấn công mạnh nhất. Sau đó trở lại ví dụ cụ thể cuối mỗi góc để kiểm tra khái niệm có còn giữ nghĩa ban đầu hay đã trượt sang vấn đề khác trong lúc tranh luận.
 
 ### Bản chất & định nghĩa
 *Làm rõ đối tượng, phạm vi và các khái niệm trung tâm.*
 
-- Chỉ một tôn giáo có thể đúng hoàn toàn?
+- **Câu hỏi chuẩn:** Chỉ một tôn giáo có thể đúng hoàn toàn?
 
-*Cách đọc:* nên bắt đầu bằng việc xác định chính xác đối tượng đang được bàn đến.
+Câu trả lời phụ thuộc vào nghĩa của chữ đúng trong cụm đúng hoàn toàn, vì ít nhất ba nghĩa khác nhau đang bị dùng lẫn nhau. Đúng hoàn toàn có thể nghĩa là mọi mệnh đề giáo lý cốt lõi của một truyền thống đều đúng theo nghĩa đen và mọi truyền thống khác đều sai ở những điểm cốt lõi tương ứng. Đúng hoàn toàn cũng có thể nghĩa là chỉ một truyền thống chứa con đường cứu rỗi đầy đủ, dù trong các truyền thống khác vẫn có chân lý một phần và giá trị đạo đức thực sự. Đúng hoàn toàn còn có thể nghĩa là chỉ một truyền thống mô tả Thực tại tối thượng một cách chính xác cuối cùng, trong khi các truyền thống khác chỉ có những biểu hiện có điều kiện văn hóa và vì thế chính xác một cách tương đối.
+
+Nếu không tách ba nghĩa này, tranh luận sẽ lặp đi lặp lại một vòng luẩn quẩn. Người độc nhất luận có thể thắng ở nghĩa thứ nhất bằng cách chỉ ra mâu thuẫn mệnh đề giữa các giáo lý, nhưng điều đó chưa tự nó thắng ở nghĩa thứ hai là chỉ mình truyền thống ấy cứu rỗi. Người đa nguyên có thể thắng ở nghĩa thứ hai bằng kinh nghiệm biến đổi cứu rỗi trong nhiều truyền thống, nhưng điều đó chưa tự nó chứng minh mọi mô tả giáo lý đều đúng theo nghĩa đen. Người bao hàm luận đứng ở giữa bằng cách giữ nghĩa thứ ba cho truyền thống trung tâm của mình trong khi công nhận cứu rỗi thực sự ở nơi khác, và chính vị trí trung gian này là nơi cần phân tích kỹ nhất.
+
+**Ví dụ:** Hãy xét tuyên bố trong Phúc âm Gioan rằng không ai đến với Chúa Cha ngoài qua Đức Giêsu. Người độc nhất luận đọc tuyên bố này như khẳng định mệnh đề và con đường độc quyền, nghĩa là chân lý cứu rỗi chỉ có ở một nơi. Người bao hàm luận theo Rahner đọc cùng tuyên bố trong khi vẫn cho rằng một Phật tử thành tâm sống lương thiện có thể ở trong ân sủng Kitô giáo một cách ẩn danh mà không tự nhận danh xưng ấy. Người đa nguyên theo Hick đọc tuyên bố như lời tuyên xưng đức tin phát sinh trong cộng đoàn Giêsu sơ khai, mang giá trị cứu rỗi lớn lao trong ngữ cảnh của nó nhưng không loại trừ các biến chuyển cứu rỗi thực sự trong Ấn Độ giáo hay Phật giáo. Cách đọc: trước khi phán quyết, hãy viết rõ tuyên bố đang xét nói về chân lý mệnh đề, về con đường cứu rỗi hay về tính chính xác cuối cùng của mô tả, rồi mới chọn tiêu chuẩn đánh giá tương ứng.
 
 ### Nguồn gốc & lịch sử
 *Theo dõi cách vấn đề được hình thành và biến đổi qua các giai đoạn.*
 
-- Hick tái định nghĩa 'mặc khải' theo nghĩa mới từ đâu, và vì sao ông cho rằng các truyền thống cổ đại đã 'mặc khải' điều tuyệt đối?
+- **Câu hỏi chuẩn:** Hick tái định nghĩa 'mặc khải' theo nghĩa mới từ đâu, và vì sao ông cho rằng các truyền thống cổ đại đã 'mặc khải' điều tuyệt đối?
 
-*Cách đọc:* nên nhìn lại bối cảnh nảy sinh để thấy vì sao câu hỏi này xuất hiện.
+Hick xuất phát từ một lịch sử dài mà trong đó các cộng đoàn đức tin thường xem kinh văn và biến cố sáng lập của mình là mặc khải độc nhất và tuyệt đối của Thực tại tối thượng. Trong thần học Cơ đốc truyền thống, mặc khải là hành động Thượng đế tự tỏ bày qua các tiên tri, nhập thể và kinh văn, và chỉ cộng đoàn được trao mặc khải ấy mới có thẩm quyền phán quyết chân lý cứu rỗi trọn vẹn. Hick kế thừa câu hỏi về thẩm quyền của mặc khải nhưng đặt nó trong bối cảnh thế kỷ hai mươi, khi khoa học lịch sử phê phán đặt lại vấn đề tính lịch sử của kinh văn, khi các cuộc gặp gỡ liên tôn bằng văn bản và trực tiếp trở nên phổ biến hơn, và khi các triết gia tôn giáo như Kant đã phân biệt hiện tượng được con người nhận thức với vật tự thân vượt khỏi trực giác và khái niệm của con người.
+
+Từ nền tảng Kant và từ dữ kiện các truyền thống cổ đại đều tự hiểu mình là đang đáp lại một Thực tại vượt khỏi chính truyền thống ấy, Hick tái định nghĩa mặc khải theo nghĩa mới. Mặc khải không còn là một thông điệp mệnh đề độc quyền được trao cho một cộng đoàn, mà là quy trình lịch sử trong đó con người trong các nền văn hóa khác nhau đáp lại Thực tại tối thượng bằng ngôn ngữ, nghi lễ, đạo đức và tự hiểu của mình. Vì vậy các truyền thống cổ đại đã mặc khải điều tuyệt đối theo một nghĩa khác với nghĩa truyền thống, đó là chúng là những nơi lịch sử trong đó con người đã tiếp nhận và diễn tả sự gặp gỡ với Thực tại, dù mỗi diễn tả đều có điều kiện văn hóa và không truyền thống nào có thể tuyên bố nắm trọn Thực tại tự thân vượt mọi phạm trù nhân cách và phi nhân cách.
+
+**Ví dụ:** Hãy đặt một trang Kinh Thánh kể về biến cố sáng lập cạnh một bản văn Upanishad bàn về Brahman và một bài kinh Phật nói về tính không. Cách đọc độc nhất luận truyền thống xem bản văn của mình là lời mặc khải mệnh đề trực tiếp và hai bản văn kia là suy tư loài người hoặc là sai lạc. Cách đọc của Hick xem cả ba bản văn là những biểu hiện hiện tượng đã được định hình văn hóa trong đó con người đáp lại Thực tại, mỗi bản văn mặc khải Thực tại theo ngôn ngữ của cộng đoàn mình nhưng không chứa Thực tại tự thân như một vật có thể chiếm hữu. Cách đọc: khi gặp chữ mặc khải trong một nguồn, hãy ghi tác giả dùng chữ ấy theo nghĩa thông điệp mệnh đề độc quyền hay theo nghĩa tiến trình đáp lại lịch sử của con người, vì toàn bộ mô hình đa nguyên của Hick đứng trên sự chuyển nghĩa này.
 
 ### Các lập trường
 *So sánh những cách trả lời lớn và điểm bất đồng giữa chúng.*
 
-- Độc nhất luận của D'Costa, bao hàm luận của Rahner và đa nguyên luận của Hick bất đồng nhau ở điểm nào về giá trị của khác biệt?
+- **Câu hỏi chuẩn:** Độc nhất luận của D'Costa, bao hàm luận của Rahner và đa nguyên luận của Hick bất đồng nhau ở điểm nào về giá trị của khác biệt?
 
-*Cách đọc:* nên đặt các cách trả lời cạnh nhau trước khi đánh giá.
+Độc nhất luận, bao hàm luận và đa nguyên luận bất đồng trước hết ở cách đánh giá giá trị của sự khác biệt tôn giáo. Độc nhất luận xem khác biệt chủ yếu là sai lạc hoặc thiếu sót so với chân lý duy nhất, vì thế quan hệ với tôn giáo khác là quan hệ sửa chữa bằng truyền giáo và biện giáo. Bao hàm luận xem khác biệt là chân lý một phần và ân sủng thực sự ngoài trung tâm, vì thế quan hệ với tôn giáo khác là quan hệ công nhận một cách có thứ bậc, trong đó truyền thống trung tâm vẫn là chuẩn mực viên mãn để diễn giải phần còn lại. Đa nguyên luận xem khác biệt là sự đa dạng văn hóa của các đáp trả đối với cùng một Thực tại, vì thế quan hệ với tôn giáo khác là quan hệ đối thoại tương hỗ trong đó không bên nào giữ vị trí chuẩn mực tuyệt đối cho toàn bộ chân lý.
+
+Ba lập trường còn bất đồng ở căn cứ để khẳng định vị thế của mình. Độc nhất luận như D'Costa trình bày từ phía Công giáo nhấn mạnh mặc khải lịch sử cụ thể trong Đức Kitô, thẩm quyền của giáo hội và tính trung gian duy nhất của Đức Kitô trong trật tự cứu rỗi, đồng thời thừa nhận Công đồng Vatican II dạy về giá trị ngoài ranh giới hữu hình mà vẫn không từ bỏ tính viên mãn của mặc khải Kitô giáo. Rahner phát triển bao hàm luận bằng siêu hình học về kinh nghiệm siêu việt và ý muốn cứu rỗi phổ quát của Thượng đế, nên một người ngoài danh xưng Kitô giáo vẫn có thể là Kitô hữu vô danh nếu đời sống của người ấy được ân sủng chi phối một cách thầm lặng. Hick dựa vào giả thuyết đa nguyên, phân biệt Thực tại tự thân với các biểu hiện hiện tượng và đánh giá các truyền thống bằng biến chuyển từ tự kỷ trung tâm sang Thực tại trung tâm, nên khác biệt giáo lý bị đặt xuống hàng thứ yếu so với kết quả cứu rỗi.
+
+**Ví dụ:** Hãy xét một Phật tử Nhật Bản thành tâm tụng niệm, sống tiết chế và từ bi, và qua nhiều năm trở nên ít tham lam, ít giận dữ và quan tâm hơn tới người khác. Độc nhất luận phải nói đời sống tốt ấy là thiện tự nhiên thực sự nhưng chưa chạm tới chân lý cứu rỗi viên mãn và tốt nhất vẫn cần được đưa về mặc khải duy nhất. Bao hàm luận theo Rahner nói đời sống ấy có thể là ân sủng Kitô giáo hoạt động một cách ẩn danh và Phật tử ấy là Kitô hữu vô danh dù tự hiểu mình theo cách khác. Đa nguyên luận theo Hick nói đời sống ấy là biến chuyển cứu rỗi thực sự khi người ấy chuyển từ tự kỷ trung tâm sang Thực tại trung tâm qua biểu hiện Phật giáo của Thực tại. Cách đọc: cùng một đời sống tốt được ba mô hình xếp vào ba vị trí hoàn toàn khác nhau, vì vậy hãy luôn hỏi mô hình đang đánh giá điều gì trước hết, giáo lý mệnh đề, con đường cứu rỗi hay kết quả biến đổi của nhân cách.
 
 ### Phản biện & giới hạn
 *Xem các phản đối mạnh, nghịch lý và chỗ mà lập trường gặp khó.*
 
-- Đa nguyên tôn giáo có làm mất đi chiều sâu của đức tin?
+- **Câu hỏi chuẩn:** Đa nguyên tôn giáo có làm mất đi chiều sâu của đức tin?
 
-*Cách đọc:* nên thử đứng ở phía phản biện để kiểm tra độ bền của lập luận.
+Phản biện mạnh nhất nhắm vào đa nguyên luận cho rằng khi mọi truyền thống đều được xem là những đáp trả tương đối đối với một Thực tại vượt mọi mô tả, cam kết cụ thể với một truyền thống sẽ mất đi tính nghiêm túc của nó. Tín đồ được mời gọi yêu mến một biểu tượng, một nghi lễ và một cộng đoàn lịch sử cụ thể, nhưng nếu hệ thống triết học nói với tín đồ rằng biểu tượng ấy về bản chất chỉ là một trong nhiều vỏ văn hóa tương đương, tín đồ có thể cảm thấy mình được bảo rằng đối tượng thờ phượng sâu xa nhất của mình cuối cùng là một Thực tại trống rỗng sau mọi mô tả. Phê phán này đặc biệt sắc bén trong Cơ đốc giáo và Hồi giáo, nơi đức tin gắn với nhập thể lịch sử hoặc mặc khải kinh văn cụ thể, và cũng sắc bén trong Ấn Độ giáo truyền thống khi mỗi con đường tu tập đòi hỏi sự dấn thân toàn phần vào một hình thức thiêng liêng xác định.
+
+Hick và những người theo đa nguyên trả lời bằng cách phân biệt chiều sâu ở tầng biểu hiện với tính tuyệt đối ở tầng Thực tại tự thân. Theo cách trả lời này, tín đồ vẫn dấn thân toàn phần vào một truyền thống cụ thể, vì con người chỉ gặp Thực tại qua các biểu hiện văn hóa chứ không bao giờ gặp Thực tại trần trụi ngoài mọi hình thức. Chiều sâu đức tin vì thế không bị hủy bỏ mà được đặt lại, đó là sự trung thành với một con đường cụ thể đi cùng với khiêm tốn nhận ra con đường ấy không chiếm hữu được toàn bộ Thực tại. Phản biện tiếp theo hỏi liệu sự phân biệt này có bền vững hay không, vì nếu một tín đồ thực sự tin rằng biểu tượng của mình chỉ là một đáp trả tương đối khả thi thì tính chất khẩn cấp của truyền giáo, của việc giữ gìnpure giáo lý và của việc chịu khổ vì đức tin sẽ thay đổi căn bản so với tín đồ tin rằng mình đang bảo vệ chân lý tuyệt đối.
+
+**Ví dụ:** Một tu sĩ Cơ đốc cầu nguyện mỗi ngày trước thánh giá và tin rằng Đức Giêsu là Thượng đế nhập thể trong lịch sử cụ thể. Một nhà đa nguyên theo Hick sẽ nói tu sĩ ấy trung thành với biểu hiện Kitô giáo của Thực tại và sự trung thành toàn phần ấy là chính đáng ở tầng hiện tượng. Phê phán từ phía độc nhất luận hỏi tu sĩ có còn có thể nói với một Phật tử rằng nhập thể là chân lý lịch sử tuyệt đối mà mọi người cần chấp nhận hay chỉ còn có thể nói rằng đây là cách cộng đoàn của tôi gặp Thực tại và cách của anh cũng là một cách gặp. Cách đọc: hãy tách câu hỏi đời sống cầu nguyện có còn sâu sắc hay không với câu hỏi tuyên bố đức tin còn giữ tính tuyệt đối mệnh đề hay không, vì đa nguyên có thể bảo toàn được chiều sâu thực hành trong khi vẫn thay đổi căn bản cấu trúc của tuyên bố chân lý.
 
 ### Liên hệ & so sánh
 *Đặt chủ đề cạnh những vấn đề lân cận để thấy ranh giới và điểm giao nhau.*
 
-- Hick xem các tôn giáo là những con đường 'xác minh cuối cùng', còn Nasr nhấn mạnh chiều sâu truyền thống: hai tiêu chuẩn chân lý đó khác gì nhau?
+- **Câu hỏi chuẩn:** Hick xem các tôn giáo là những con đường 'xác minh cuối cùng', còn Nasr nhấn mạnh chiều sâu truyền thống: hai tiêu chuẩn chân lý đó khác gì nhau?
 
-*Cách đọc:* nên nối chủ đề với những vùng triết học lân cận để tránh hiểu cô lập.
+Hick xem các tôn giáo là những con đường có thể được xác minh cuối cùng theo nghĩa các tuyên bố tôn giáo sẽ được kiểm chứng bằng kết quả cuối cùng của đời sống con người trong tương quan với Thực tại. Trong hệ thống của ông, tiêu chuẩn hiện tại có thể dùng được là biến chuyển cứu rỗi từ tự kỷ trung tâm sang Thực tại trung tâm, được biểu hiện bằng tăng trưởng tình yêu, công lý, lòng thương xót và giải phóng khỏi ích kỷ trong các truyền thống lớn. Tính có thể sai của các mô tả giáo lý được Hick chấp nhận một cách cởi mở, vì mọi mô tả đều là biểu hiện hiện tượng có điều kiện, còn Thực tại tự thân luôn vượt khỏi mọi xác minh khái niệm trọn vẹn ở đời này. Chân lý tôn giáo vì thế được đánh giá mang tính thực dụng và cánh chung, tức là bằng hướng đi và thành quả cuối cùng của con đường hơn là bằng sự khớp nhau từng mệnh đề trong giáo lý hệ thống.
+
+Nasr nhấn mạnh chiều sâu truyền thống theo hướng ngược lại. Đối với Nasr, mỗi truyền thống chính thống là một hình thức thiêng liêng được bảo tồn qua kinh văn, nghi lễ, nghệ thuật thiêng và một chuỗi truyền thừa không bị gián đoạn, và giá trị của truyền thống nằm chính ở tính toàn thể có hình thức của nó chứ không nằm ở việc nó có thể được quy về một chức năng cứu rỗi chung chung nào. Sự thống nhất của các tôn giáo là thống nhất siêu hình ở tầng nguyên lý tối cao, trong khi sự đa dạng ở tầng hình thức là thực tại cần được tôn trọng chứ không được xóa bỏ bằng một siêu hình học trừu tượng. Tiêu chuẩn chân lý của Nasr vì thế gắn với tính chính thống của hình thức, độ sâu của tri thức thiêng được truyền giữ và khả năng của truyền thống trong việc đưa con người tới Thực tại qua con đường có hình thức đầy đủ của chính nó.
+
+**Ví dụ:** Hãy xét trường hợp một hành giả Sufi trong Hồi giáo đạt tới trạng thái thống nhất quyến luyến với Thượng đế nhân cách và một thiền giả Phật giáo đạt tới kinh nghiệm vô ngã và tính không. Hick sẽ xếp cả hai trường hợp vào cùng một khung đánh giá là biến chuyển từ tự kỷ trung tâm sang Thực tại trung tâm và sẽ nói hai báo cáo khác nhau chủ yếu là hai biểu hiện văn hóa của cùng một gặp gỡ. Nasr sẽ xếp hai trường hợp vào hai hình thức thiêng khác nhau có chiều sâu riêng, trong đó người Sufi đi qua hình thức Tawhid và tình yêu thiêng của Hồi giáo, còn thiền giả đi qua hình thức giải thoát khỏi ngã chấp của Phật giáo, và ông sẽ phản đối việc xóa bỏ khác biệt hình thức ấy bằng một Thực tại trống sau mọi truyền thống. Cách đọc: hãy hỏi tiêu chuẩn đang dùng là thành quả biến đổi chung có thể so sánh giữa các truyền thống hay là tính toàn vẹn có hình thức của từng truyền thống, vì Hick và Nasr sẽ cho hai đáp án khác nhau dù cùng khẳng định các truyền thống đều có giá trị sâu xa.
 
 ### Vận dụng & hiện sinh
 *Thử mang vấn đề trở lại đời sống, thực hành hoặc các câu hỏi đương đại.*
 
-- Đối thoại liên tôn có thể tiến tới chân lý chung?
+- **Câu hỏi chuẩn:** Đối thoại liên tôn có thể tiến tới chân lý chung?
 
-*Cách đọc:* nên đưa khái niệm trở lại tình huống cụ thể để thấy hệ quả thực sự.
+Đối thoại liên tôn có thể tiến tới chân lý chung nếu chân lý chung được hiểu không phải là một bộ mệnh đề trung lập mà mọi bên phải đồng ý ngay từ đầu, mà là một quá trình trong đó các bên học cách nhận diện chân lý một phần trong truyền thống của nhau, sửa chữa tự hiểu của chính mình và đi tới những phán đoán chung về công lý, khổ đau và trách nhiệm chung. Paul Knitter là người nhấn mạnh khía cạnh này khi ông chuyển từ việc xếp loại độc nhất, bao hàm và đa nguyên sang một đa nguyên tương quan và giải phóng, trong đó tiêu chuẩn của đối thoại không chỉ là tính nhất quán giáo lý mà còn là tác động đối với người nghèo, đối với bạo lực liên tôn và đối với hành tinh chung. Đối thoại vì thế không phải là cuộc thi biện giáo, mà là thực hành trong đó mỗi bên chấp nhận bị chất vấn bởi tự hiểu của bên kia.
+
+Giới hạn của đối thoại cũng cần được nói thẳng. Đối thoại không tự nó giải quyết mâu thuẫn mệnh đề cốt lõi, chẳng hạn mâu thuẫn giữa Thượng đế Ba Ngôi và tính duy nhất tuyệt đối của Tawhid, hay giữa vô ngã và linh hồn bất tử. Đối thoại cũng có thể bị biến thành một nghi lễ xã giao trong đó mọi người chỉ nói về điểm chung dễ chịu và tránh mọi bất đồng thực sự. Chân lý chung đạt được trong đối thoại vì thế thường là chân lý tầng hai, tức là sự đồng thuận về cách lắng nghe, về việc không ép buộc niềm tin, về cùng nhau phục vụ người đau khổ và về việc thừa nhận mỗi truyền thống đều chứa chiều sâu mà từ bên ngoài không thể chiếm hữu trọn vẹn. Đó là một thành quả thực sự, nhưng nó không đồng nhất với một hệ thống giáo lý chung.
+
+**Ví dụ:** Hãy hình dung một nhóm gồm linh mục Công giáo, nhà sư Phật giáo, giáo sĩ Hồi giáo và một nhà tư tưởng Ấn Độ giáo cùng điều hành một trung tâm cứu trợ sau thiên tai tại một thành phố đa tôn giáo. Họ không cần đồng ý về bản chất tối hậu của Thực tại để cùng phát thực phẩm, chăm sóc người bị thương và bảo vệ người yếu thế khỏi bạo lực. Qua nhiều năm làm việc chung, họ học được ngôn ngữ cầu nguyện của nhau, biết khi nào một nghi lễ là không thể thương lượng đối với bên kia và sửa chữa những định kiến cũ về nhau. Cách đọc: hãy phân biệt ba tầng tiến bộ trong ví dụ này là hợp tác thực hành, hiểu biết tự hiểu của nhau và đồng thuận về chân lý tối hậu, vì đối thoại có thể đạt tầng thứ nhất và tầng thứ hai một cách vững chắc trong khi tầng thứ ba vẫn là vùng tranh luận mở.
 
 ## Khái niệm then chốt
 
-Các khái niệm dưới đây là điểm tựa để theo dõi lập luận trong **Đa nguyên tôn giáo**. Khi gặp mỗi khái niệm, nên hỏi: nó được định nghĩa thế nào, ai dùng nó, và nó giải quyết hay tạo ra khó khăn gì.
+Các khái niệm dưới đây là điểm tựa để theo dõi lập luận trong đa nguyên tôn giáo. Khi gặp mỗi khái niệm, nên hỏi nó được định nghĩa thế nào, nó xuất phát từ truyền thống và tranh luận nào, nó giúp giải quyết khó khăn gì, nó tạo ra khó khăn mới gì và một ví dụ cụ thể sẽ phơi bày ranh giới sử dụng của nó ở đâu.
 
-- **Độc nhất luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
-- **Bao hàm luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
-- **Đa nguyên luận** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
-- **Đối thoại** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
-- **Chân lý tôn giáo** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
-- **Khoan dung** — cần làm rõ nghĩa, phạm vi áp dụng và vai trò của khái niệm này trong các tranh luận của chủ đề.
+### Độc nhất luận
+
+- **Định nghĩa và nguồn gốc:** Độc nhất luận là lập trường cho rằng chỉ một tôn giáo nắm giữ chân lý cứu rỗi trọn vẹn và các tôn giáo khác hoặc sai căn bản hoặc không đủ để đưa con người tới mục đích tối hậu, thuật ngữ tiếng Anh là exclusivism được các nhà triết học tôn giáo thế kỷ hai mươi dùng để xếp loại các mô hình thay thế cho nhau trong thần học tôn giáo so sánh. Nguồn gốc lịch sử của nó nằm trong các truyền thống mặc khải coi kinh văn và biến cố sáng lập của mình là hành động tự tỏ bày duy nhất và đầy đủ của Thượng đế, từ tuyên bố độc quyền trong các văn bản nền tảng tới các hệ thống giáo điều và thẩm quyền giáo hội được xây dựng để bảo vệ tuyên bố ấy.
+- **Vai trò trong tranh luận:** Độc nhất luận là mô hình đối chiếu mà bao hàm luận và đa nguyên luận phải trả lời, vì nó đặt câu hỏi sắc bén nhất về tính nghiêm túc của cam kết tôn giáo. Nó bảo vệ khả năng một cộng đoàn nói rằng chân lý của mình không phải là ý kiến tương đối mà là mặc khải có thẩm quyền, đồng thời nó phải giải thích thiện và chân lý một phần thực sự xuất hiện ngoài ranh giới của mình và phải đối mặt với vấn đề phần lớn nhân loại sinh ra ngoài con đường duy nhất được cho là cần thiết.
+- **Ví dụ:** Một nhà thần học độc nhất luận trích dẫn tuyên bố không ai đến với Chúa Cha ngoài qua Đức Giêsu và kết luận rằng cứu rỗi đầy đủ chỉ có trong Cơ đốc giáo, trong khi thiện đạo đức của một tín đồ Hồi giáo thành tâm được công nhận là thiện tự nhiên nhưng vẫn được xem là thiếu điều quyết định của mặc khải Kitô giáo. Ví dụ này cho thấy độc nhất luận không nhất thiết phủ nhận mọi thiện bên ngoài, nhưng nó giữ một ranh giới tuyệt đối ở tầng chân lý cứu rỗi viên mãn.
+
+### Bao hàm luận
+
+- **Định nghĩa và nguồn gốc:** Bao hàm luận là lập trường cho rằng một truyền thống nắm giữ sự viên mãn của chân lý và mặc khải, nhưng các truyền thống khác vẫn chứa chân lý thực sự một phần và con người ngoài cộng đoàn hữu hình vẫn có thể tiếp nhận cứu rỗi một cách thực sự qua ân sủng hoạt động ngoài ranh giới chính thức, thuật ngữ tiếng Anh là inclusivism. Nguồn gốc của nó nằm trong thần học Công giáo thế kỷ hai mươi, đặc biệt trong các văn kiện của Công đồng Vatican II như Lumen Gentium và Nostra Aetate, và trong hệ thống siêu hình học của Karl Rahner về ý muốn cứu rỗi phổ quát của Thượng đế và kinh nghiệm siêu việt của con người.
+- **Vai trò trong tranh luận:** Bao hàm luận là mô hình trung gian cố gắng giữ được vừa tính viên mãn của một mặc khải trung tâm vừa khả năng công nhận chân lý và cứu rỗi ở bên ngoài. Nó giúp đối thoại liên tôn có một căn cứ thần học để lắng nghe người khác mà không từ bỏ tự hiểu của mình, đồng thời nó tạo ra điểm căng thẳng dai dẳng là người khác có thể cảm thấy mình bị bao hàm theo cách diễn giải của trung tâm chứ không được tôn trọng theo tự hiểu của chính mình.
+- **Ví dụ:** Rahner nói một Phật tử thành tâm sống trong ân sủng mà không tự nhận danh xưng Kitô hữu vẫn có thể là Kitô hữu vô danh, vì ân sủng chi phối đời sống của người ấy một cách thầm lặng dù ngôn ngữ tôn giáo của người ấy là Phật giáo. Ví dụ này làm rõ sức mạnh và chi phí của bao hàm luận cùng lúc, đó là nó mở ra cứu rỗi phổ quát nhưng vẫn diễn giải đời sống của người khác bằng phạm trù của trung tâm Kitô giáo.
+
+### Đa nguyên luận
+
+- **Định nghĩa và nguồn gốc:** Đa nguyên luận là luận đề cho rằng nhiều truyền thống lớn của thế giới là những đáp trả khác nhau về văn hóa đối với cùng một Thực tại tối thượng và nhiều truyền thống ấy đều có hiệu lực cứu rỗi thực sự, thuật ngữ tiếng Anh là pluralism và dạng triết học có hệ thống nhất của nó là giả thuyết đa nguyên của John Hick trong các tác phẩm từ những năm bảy mươi của thế kỷ hai mươi. Nguồn gốc của nó nằm trong sự gặp gỡ liên tôn hiện đại, trong phê phán lịch sử đối với tính độc quyền của kinh văn, và trong ảnh hưởng của Kant khi phân biệt hiện tượng có điều kiện với vật tự thân vượt khỏi khái niệm.
+- **Vai trò trong tranh luận:** Đa nguyên luận là mô hình thách thức mạnh nhất đối với cả độc nhất luận và bao hàm luận, vì nó phủ nhận đặc quyền chuẩn mực tuyệt đối của bất kỳ truyền thống đơn lẻ nào. Nó buộc tranh luận phải trả lời câu hỏi về tính cùng tham chiếu, tức là làm sao các mô tả khác nhau có thể cùng chỉ về một Thực tại, và câu hỏi về tiêu chuẩn đánh giá, tức là dùng biến chuyển cứu rỗi như thế nào để tránh rơi vào tương đối luận nói rằng mọi tuyên bố đều đúng như nhau.
+- **Ví dụ:** Hick xếp Cơ đốc giáo, Ấn Độ giáo, Phật giáo và Hồi giáo vào một khung chung, trong đó Thượng đế nhân cách, Brahman siêu nhân cách và Pháp thân đều là những biểu hiện hiện tượng của Thực tại tự thân vượt mọi phạm trù, còn giá trị của mỗi truyền thống được đo bằng mức độ nó biến chuyển con người từ tự kỷ trung tâm sang Thực tại trung tâm. Ví dụ này cho thấy đa nguyên luận không nói mọi giáo lý đều đúng theo nghĩa đen, mà nói các giáo lý là những đáp trả có điều kiện văn hóa đối với cùng một Thực tại.
+
+### Đối thoại
+
+- **Định nghĩa và nguồn gốc:** Đối thoại là thực hành gặp gỡ có cấu trúc giữa các tín đồ của các truyền thống khác nhau, trong đó mỗi bên trình bày tự hiểu của mình, lắng nghe tự hiểu của bên kia, nêu rõ điểm chung và bất đồng, và chấp nhận bị chất vấn bởi cuộc gặp gỡ ấy, thuật ngữ tiếng Anh là interreligious dialogue được phát triển mạnh trong thần học sau Công đồng Vatican II và trong các trung tâm đối thoại liên tôn từ giữa thế kỷ hai mươi. Nguồn gốc của nó nằm trong sự suy yếu của giả định một nền văn hóa có đặc quyền tiếp cận chân lý tối hậu, trong các phong trào đại kết Kitô giáo, và trong nhu cầu xã hội về cùng tồn tại hòa bình giữa các cộng đoàn khác đức tin.
+- **Vai trò trong tranh luận:** Đối thoại là nơi ba mô hình độc nhất, bao hàm và đa nguyên ngừng là nhãn phân loại trên giấy và trở thành cách sống cụ thể với người khác. Nó kiểm tra xem một mô hình có thực sự tôn trọng tự hiểu của người kia hay chỉ dùng người kia làm đối tượng xếp loại, và nó tạo ra một dạng chân lý chung ở tầng thực hành và tự hiểu dù mâu thuẫn giáo lý cốt lõi vẫn còn nguyên.
+- **Ví dụ:** Một linh mục và một nhà sư cùng tham gia nhóm học kinh văn của nhau mỗi tháng, trong đó linh mục học cách đọc kinh Pháp cú mà không lập tức quy về phạm trù Kitô giáo, còn nhà sư học cách đọc Phúc âm Gioan mà không lập tức xem đó là thần thoại của một tôn giáo hữu thần. Ví dụ này cho thấy đối thoại nghiêm túc đòi hỏi mỗi bên kiềm chế thói quen diễn giải thuộc địa và chấp nhận để văn bản của bên kia nói theo giọng của chính nó trước khi suy nghĩ về quan hệ với truyền thống của mình.
+
+### Chân lý tôn giáo
+
+- **Định nghĩa và nguồn gốc:** Chân lý tôn giáo là tính đúng, tính chân thực hoặc tính có hiệu lực cứu rỗi của một tuyên bố, một biểu tượng hay một con đường tôn giáo, thuật ngữ tiếng Anh là religious truth bao quát cả nghĩa mệnh đề là một tuyên bố có thể đúng hoặc sai, nghĩa biểu tượng là một hình ảnh có sức biến đổi đời sống, và nghĩa thực dụng là một niềm tin được xác minh bằng thành quả của nó trong đời sống. Nguồn gốc của khái niệm này nằm trong các tranh luận cổ điển về mặc khải và thẩm quyền kinh văn, trong phê phán của Hume và Kant đối với chứng minh siêu hình, và trong các trường phái thực dụng và phân tích ngôn ngữ tôn giáo của thế kỷ hai mươi.
+- **Vai trò trong tranh luận:** Chân lý tôn giáo là khái niệm trung tâm mà toàn bộ chủ đề đa nguyên tôn giáo xoay quanh, vì ba mô hình độc nhất, bao hàm và đa nguyên bất đồng chủ yếu ở tiêu chuẩn chân lý mà chúng dùng. Độc nhất luận thường đặt chân lý mệnh đề của mặc khải làm chuẩn, bao hàm luận đặt chân lý một phần và viên mãn theo thứ bậc, còn đa nguyên luận của Hick đặt tính có thể xác minh cuối cùng và biến chuyển cứu rỗi làm chuẩn hiện tại.
+- **Ví dụ:** Hai người cùng đọc câu nói Thượng đế là tình yêu. Người thứ nhất đánh giá câu nói như một mệnh đề siêu hình có thể đúng hoặc sai về bản chất của Thượng đế. Người thứ hai đánh giá câu nói như một biểu tượng định hướng đời sống có đúng ở mức nó biến chuyển người cầu nguyện khỏi ích kỷ và thù hận. Cách đánh giá khác nhau tạo ra hai tranh luận chân lý hoàn toàn khác nhau về cùng một câu nói, và đó là lý do khái niệm chân lý tôn giáo phải được làm rõ trước khi tranh luận về đa nguyên có thể tiến triển.
+
+### Khoan dung
+
+- **Định nghĩa và nguồn gốc:** Khoan dung là thái độ và nguyên tắc xã hội theo đó một người hoặc một cộng đoàn kiềm chế việc ép buộc, đàn áp hoặc loại trừ những người có niềm tin khác với mình, dù vẫn có thể giữ niềm tin của chính mình một cách nghiêm túc, thuật ngữ tiếng Anh là tolerance có gốc La tinh tolerantia mang nghĩa chịu đựng và sức chịu đựng. Nguồn gốc hiện đại của nó nằm trong các cuộc chiến tranh tôn giáo ở châu Âu, trong triết học của John Locke về thư tín về khoan dung, và trong các hiến chương nhân quyền hiện đại công nhận tự do lương tâm cho mọi người.
+- **Vai trò trong tranh luận:** Khoan dung là điều kiện xã hội tối thiểu để đa nguyên mô tả có thể tồn tại mà không biến thành bạo lực, nhưng nó không tự nó giải quyết câu hỏi chân lý. Một xã hội khoan dung có thể chứa những cộng đồng độc nhất luận nghiêm túc cùng sống chung hòa bình, trong khi một nhà đa nguyên về mặt triết học vẫn có thể hành xử thiếu khoan dung nếu ông ta áp đặt mô hình của mình lên tự hiểu của người khác. Phân biệt hai tầng này giúp tránh nhầm lẫn giữa hòa bình xã hội và đồng ý triết học.
+- **Ví dụ:** Một thành phố có nhà thờ Công giáo, thánh đường Hồi giáo, chùa Phật giáo và đền Ấn Độ giáo cùng được pháp luật bảo vệ quyền tự do thờ phượng và cùng tham gia các hoạt động cứu trợ chung. Sự cùng tồn tại này là khoan dung ở tầng xã hội, trong khi câu hỏi các truyền thống ấy có mô tả cùng một Thực tại hay không vẫn là câu hỏi triết học mở mà khoan dung không tự nó trả lời được.
+
+### Thực tại tối thượng
+
+- **Định nghĩa và nguồn gốc:** Thực tại tối thượng là đối tượng cuối cùng mà các truyền thống tôn giáo hướng tới trong các mô tả khác nhau, được Hick gọi là Thực tại tự thân hay the Real và được phân biệt với các biểu hiện hiện tượng của Thực tại trong từng nền văn hóa, thuật ngữ tiếng Anh là Ultimate Reality xuất phát từ các tranh luận siêu hình học so sánh của thế kỷ hai mươi. Nguồn gốc của khái niệm này nằm trong ảnh hưởng của Kant về phân biệt hiện tượng và vật tự thân, trong các học thuyết về Brahman, Thượng đế và Pháp thân của các truyền thống lớn, và trong nỗ lực triết học tìm một khung chung để so sánh các tôn giáo mà không xóa bỏ sự khác biệt của chúng.
+- **Vai trò trong tranh luận:** Thực tại tối thượng là khái niệm cho phép đa nguyên luận tuyên bố tính cùng tham chiếu của các tôn giáo, tức là nhiều mô tả khác nhau vẫn có thể là đang nói về cùng một đối tượng tối hậu. Đồng thời nó cũng là điểm bị tấn công nhiều nhất, vì nếu Thực tại tự thân hoàn toàn vượt khỏi mọi phạm trù nhân cách và phi nhân cách thì rất khó nói các tín đồ đang thờ phượng chính Thực tại ấy hay chỉ đang thờ phượng các biểu hiện văn hóa của mình.
+- **Ví dụ:** Hick nói Thượng đế của Cơ đốc giáo và Brahman của Ấn Độ giáo là hai biểu hiện hiện tượng khác nhau về văn hóa của cùng một Thực tại tự thân, vì vậy một tín đồ Cơ đốc thờ phượng Thượng đế nhân cách và một hành giả Ấn Độ giáo chiêm nghiệm Brahman siêu nhân cách đều đang đáp lại Thực tại nhưng qua các phạm trù khác nhau. Phê phán của Nasr và của nhiều nhà thần học khác là Thực tại trần trụi như thế quá trống rỗng để có thể là đối tượng của thờ phượng, tình yêu và cầu nguyện thực sự.
+
+### Kitô hữu vô danh
+
+- **Định nghĩa và nguồn gốc:** Kitô hữu vô danh là khái niệm của Karl Rahner chỉ một người không tự nhận danh xưng Kitô hữu nhưng đời sống của người ấy, theo mô hình thần học của Rahner, đã được ân sủng Kitô giáo chi phối một cách thầm lặng qua kinh nghiệm siêu việt và lựa chọn tự do hướng về thiện, thuật ngữ tiếng Anh là anonymous Christian được Rahner phát triển trong các tiểu luận thần học từ cuối những năm sáu mươi của thế kỷ hai mươi. Nguồn gốc của nó nằm trong học thuyết của Rahner về ý muốn cứu rỗi phổ quát của Thượng đế, về siêu nhiên hiện sinh được ban cho mọi con người, và trong nỗ lực giải thích các văn kiện Vatican II về khả năng cứu rỗi ngoài ranh giới hữu hình của giáo hội.
+- **Vai trò trong tranh luận:** Kitô hữu vô danh là khái niệm then chốt của bao hàm luận, vì nó cho phép khẳng định tính trung tâm của Đức Kitô trong trật tự cứu rỗi trong khi vẫn công nhận cứu rỗi thực sự ở những người ngoài danh xưng Kitô giáo. Nó cũng tạo ra bất đồng sâu sắc với đa nguyên luận, vì Rahner giữ một trung tâm lịch sử cụ thể trong khi Hick xóa bỏ đặc quyền trung tâm ấy, và nó tạo ra bất đồng với tự hiểu của chính người được gọi là vô danh, vì một Phật tử hay một người Hồi giáo thành tâm thường không chấp nhận mô tả của Rahner về đời sống mình.
+- **Ví dụ:** Một bác sĩ Phật tử không tin vào Thượng đế tạo hóa, không bao giờ tham dự nghi lễ Kitô giáo, nhưng suốt đời hy sinh cho bệnh nhân nghèo vì tình thương vô ngã và vì nhận thức về khổ đau chung của nhân loại. Rahner sẽ nói đời sống ấy là ân sủng hoạt động một cách ẩn danh và bác sĩ ấy là Kitô hữu vô danh theo nghĩa thần học của ông. Cách nói này mở ra khả năng cứu rỗi phổ quát nhưng đồng thời đặt ra câu hỏi liệu bác sĩ ấy có quyền tự hiểu đời sống mình theo Phật giáo hay không.
+
+Ba cặp phân biệt cần giữ trong đầu sau phần khái niệm này là đa nguyên mô tả và đa nguyên luận, khoan dung xã hội và đồng ý triết học về chân lý, và Thực tại tự thân với các biểu hiện hiện tượng của Thực tại trong từng truyền thống. Gộp các cặp này làm một là nguồn gốc của phần lớn hiểu lầm trong tranh luận về đa tôn giáo.
 
 ## Triết gia / tác giả tiêu biểu
 
-Những tên tuổi sau là các điểm mốc hoặc các giọng đối thoại quan trọng cho chủ đề:
+Năm tác giả dưới đây không đồng thuận với nhau, và chính các bất đồng của họ tạo thành trục của chủ đề. Hick xây dựng giả thuyết đa nguyên và xóa bỏ đặc quyền trung tâm của bất kỳ truyền thống đơn lẻ nào, Rahner phát triển bao hàm luận bằng khái niệm Kitô hữu vô danh và giữ Đức Kitô làm trung tâm cứu rỗi, D'Costa bảo vệ bao hàm luận Công giáo dựa trên Công đồng Vatican II và phê phán đa nguyên của Hick, Nasr nhấn mạnh thống nhất siêu hình và chiều sâu hình thức của các truyền thống chính thống, còn Knitter mở rộng đa nguyên theo hướng đối thoại tương quan và giải phóng thực hành.
 
-- **John Hick**
-- **Karl Rahner**
-- **Gavin D'Costa**
-- **Seyyed Hossein Nasr**
-- **Paul Knitter**
+### John Hick
 
-Không nên gom các tác giả này vào một lập trường duy nhất; điều đáng chú ý là họ bất đồng ở đâu và vì sao.
+John Hick, triết gia tôn giáo người Anh, xây dựng trong An Interpretation of Religion giả thuyết đa nguyên, luận điểm rằng các tôn giáo lớn của thế giới là những đáp trả khác nhau về văn hóa đối với cùng một Thực tại tối thượng mà ông thường gọi là the Real. Hick phân biệt Thực tại tự thân vượt mọi phạm trù nhân cách và phi nhân cách, bao gồm cả khởi đầu của vũ trụ và ý nghĩa của vũ trụ, khỏi các biểu hiện hiện tượng của Thực tại trong từng truyền thống như Thượng đế nhân cách, Brahman hay Pháp thân. Ông đánh giá các truyền thống bằng tiêu chuẩn cứu rỗi là biến chuyển từ tự kỷ trung tâm sang Thực tại trung tâm, biểu hiện bằng tăng trưởng tình yêu vị tha, công lý và lòng thương xót.
+
+Sức mạnh của Hick là cung cấp một khung triết học có hệ thống để xử lý sự đa dạng tôn giáo mà không phủ nhận trải nghiệm cứu rỗi thực sự được báo cáo trong nhiều truyền thống. Phê phán chủ yếu nhắm vào khái niệm Thực tại tự thân, cho rằng nó quá trống rỗng để nói các truyền thống cùng tham chiếu nó, rằng tín đồ thờ phượng các biểu hiện chứ không bao giờ hướng về Thực tại trần trụi ấy, và rằng mô hình của ông áp đặt một siêu hình học tự do lên các truyền thống tự hiểu mình theo cách khác. Hick trả lời rằng mọi tham chiếu tôn giáo đều qua các khái niệm có điều kiện văn hóa và rằng tính có thể xác minh cuối cùng của các tôn giáo sẽ chỉ rõ ở cánh chung, nhưng điểm căng thẳng này vẫn là nơi tranh luận dai dẳng nhất quanh thuyết đa nguyên.
+
+### Karl Rahner
+
+Karl Rahner, nhà thần học dòng Tên người Đức, phát triển một mô hình bao hàm có hệ thống trong các tiểu luận thu thập ở Theological Investigations, đặc biệt qua các bài viết về Cơ đốc giáo và các tôn giáo phi Kitô giáo và về Kitô hữu vô danh. Rahner xuất phát từ siêu hình học về kinh nghiệm siêu việt, theo đó con người trong mọi nền văn hóa đều có một mở ngỏ thầm lặng hướng về mầu nhiệm tuyệt đối, và từ tín lý về ý muốn cứu rỗi phổ quát của Thượng đế, theo đó ân sủng không bị giới hạn trong ranh giới hữu hình của giáo hội. Từ hai tiền đề này ông kết luận rằng một người ngoài danh xưng Kitô giáo vẫn có thể sống trong ân sủng và được cứu, và người ấy có thể được gọi là Kitô hữu vô danh theo nghĩa thần học.
+
+Đóng góp của Rahner là cho bao hàm luận một nền tảng siêu hình học và nhân học sâu xa thay vì chỉ là một tuyên bố mục vụ hòa nhã. Ông giữ Đức Kitô là trung tâm lịch sử và siêu hình của cứu rỗi, vì thế mô hình của ông không phải là đa nguyên theo nghĩa Hick. Điểm căng thẳng là tự hiểu của người được gọi là Kitô hữu vô danh thường không chấp nhận mô tả này, và các nhà phê phán đa nguyên hỏi vì sao một Phật tử phải được diễn giải bằng phạm trù Kitô giáo để được công nhận giá trị cứu rỗi. Rahner trả lời bằng cách phân biệt tầng hiện sinh tiền khái niệm với tầng tuyên xưng khái niệm, nhưng tranh luận về quyền diễn giải tự hiểu của người khác vẫn là chi phí cố hữu của bao hàm luận.
+
+### Gavin D'Costa
+
+Gavin D'Costa, nhà thần học Công giáo người Anh gốc Ấn Độ, nghiên cứu cách Công đồng Vatican II nói về các tôn giáo khác trong tác phẩm The Second Vatican Council on the Religions và sau đó trở thành một trong những tiếng nói phê phán sắc bén nhất đối với đa nguyên luận kiểu Hick trong thần học tôn giáo so sánh. D'Costa phân tích các văn kiện Lumen Gentium, Nostra Aetate và Ad Gentes để chỉ ra rằng Công đồng công nhận chân lý và thánh thiện ngoài ranh giới hữu hình của giáo hội, đồng thời vẫn khẳng định tính trung gian duy nhất của Đức Kitô và sứ mạng truyền giáo của giáo hội. Ông gọi lập trường này là bao hàm luận và bảo vệ nó như một vị trí Công giáo trung thành với cả văn kiện lẫn truyền thống.
+
+Bất đồng của D'Costa với Hick nằm ở chỗ ông cho rằng đa nguyên luận xóa bỏ tính cụ thể lịch sử của mặc khải và biến các truyền thống thành những biểu tượng chức năng tương đương, trong khi Công đồng giữ cả hai tầng là công nhận chân lý bên ngoài và khẳng định viên mãn của mặc khải Kitô giáo. Bất đồng của ông với một độc nhất luận thô nằm ở chỗ ông nhấn mạnh Công đồng thực sự mở ra đối với giá trị của các tôn giáo khác và từ chối xem mọi người ngoài giáo hội hữu hình là đứng ngoài mọi ân sủng. Điểm căng thẳng trong lập trường của ông là ranh giới giữa bao hàm luận tỉnh táo và đa nguyên vẫn bị các bên khác nhau kéo về hai phía, vì người đa nguyên cho rằng ông vẫn giữ đặc quyền trung tâm, còn người độc nhất luận cho rằng ông đã nhượng bộ quá nhiều.
+
+### Seyyed Hossein Nasr
+
+Seyyed Hossein Nasr, triết gia người Iran thuộc truyền thống duy nhất tính siêu việt, trình bày trong Knowledge and the Sacred và các tác phẩm khác một lập trường nhấn mạnh thống nhất siêu việt của các tôn giáo chính thống và phê phán thế giới quan hiện đại duy khoa học. Đối với Nasr, mỗi truyền thống chính thống là một hình thức thiêng liêng toàn vẹn được bảo tồn qua kinh văn, nghi lễ, nghệ thuật thiêng và truyền thừa thiêng liêng, và sự đa dạng hình thức là cần thiết vì Thực tại tối cao tự tỏ bày qua nhiều hình thức mà không bị bất kỳ hình thức đơn lẻ nào chiếm hữu trọn vẹn. Ông phân biệt thống nhất ở tầng nguyên lý với đa dạng ở tầng hình thức, và từ đó bảo vệ tính chính thống của mỗi con đường mà không rơi vào độc nhất luận hẹp hay đa nguyên trừu tượng kiểu Hick.
+
+Sức mạnh của Nasr là tôn trọng chiều sâu hình thức của từng truyền thống, điều mà nhiều mô hình đa nguyên bị phê phán là đã làm phẳng. Ông cho rằng một người Hồi giáo, một tín đồ Ấn Độ giáo và một Phật tử có thể gặp nhau ở tầng nguyên lý siêu việt trong khi vẫn trung thành trọn vẹn với hình thức thiêng của con đường mình, và ông phê phán chủ nghĩa hiện đại đã làm suy yếu tri thức thiêng bằng cách chỉ công nhận tri thức duy lượng và duy thực chứng. Điểm căng thẳng là lập trường của ông dựa trên một siêu hình học truyền thống đầy đủ về nguyên lý và biểu hiện, và câu hỏi đặt ra cho mô hình này là tiêu chuẩn nào phân biệt truyền thống chính thống với hình thức tôn giáo đã suy biến, cũng như làm sao đối thoại có thể diễn ra khi mỗi bên đều tự xem hình thức của mình là toàn vẹn thiêng liêng.
+
+### Paul Knitter
+
+Paul Knitter, nhà thần học người Mỹ, hệ thống hóa các thần học tôn giáo trong Introducing Theologies of Religions và đề xuất một mô hình vượt qua cách xếp loại cũ. Trong các tác phẩm của mình, Knitter trình bày độc nhất luận, bao hàm luận và đa nguyên luận như những mô hình đầu tiên, sau đó chỉ ra giới hạn của đa nguyên luận kiểu Hick khi nó vẫn đặt trung tâm vào Thực tại trừu tượng và ít chú ý tới thực hành. Ông đề xuất một đa nguyên tương quan và giải phóng, trong đó các tôn giáo gặp nhau qua đối thoại về kinh nghiệm thần bí, về tính tối hậu của Thực tại và về trách nhiệm chung đối với người nghèo, bạo lực và môi trường sống chung của hành tinh.
+
+Đóng góp của Knitter là đưa tiêu chuẩn thực hành và giải phóng vào trái tim của tranh luận đa nguyên. Đối với ông, một tuyên bố tôn giáo không chỉ được đánh giá bằng tính nhất quán khái niệm hay bằng chức năng cứu rỗi cá nhân, mà còn bằng tác động của nó đối với khổ đau của người khác và đối với công lý xã hội. Điểm căng thẳng là tiêu chuẩn giải phóng có nguy cơ trở thành một thước đo bên ngoài mới áp lên mọi truyền thống, và câu hỏi đặt ra là liệu các truyền thống có tự hiểu mình chủ yếu như những phong trào giải phóng xã hội hay không. Knitter trả lời rằng đối thoại liên tôn nghiêm túc phải để mỗi truyền thống chất vấn tiêu chuẩn của bên kia, chứ không phải áp một tiêu chuẩn chung từ trên xuống.
+
+| Triết gia | Lập trường về các tôn giáo khác | Căn cứ chân lý hoặc cứu rỗi | Điểm căng thẳng chính |
+|---|---|---|---|
+| John Hick | Nhiều truyền thống lớn đều là đáp trả hữu hiệu đối với cùng một Thực tại tự thân qua các biểu hiện hiện tượng khác nhau | Biến chuyển từ tự kỷ trung tâm sang Thực tại trung tâm và tính có thể xác minh cuối cùng | Thực tại tự thân quá trống rỗng và tự hiểu của từng truyền thống bị làm phẳng |
+| Karl Rahner | Ngoài danh xưng Kitô giáo vẫn có cứu rỗi thực sự qua Kitô hữu vô danh và ân sủng phổ quát | Ý muốn cứu rỗi phổ quát của Thượng đế và kinh nghiệm siêu việt của con người | Người khác bị diễn giải bằng phạm trù Kitô giáo mà không tự nhận như vậy |
+| Gavin D'Costa | Công đồng công nhận chân lý và thánh thiện ngoài giáo hội hữu hình trong khi giữ trung gian duy nhất của Đức Kitô | Văn kiện Vatican II, mặc khải lịch sử cụ thể và truyền thống giáo hội | Ranh giới giữa bao hàm luận tỉnh táo và đa nguyên bị kéo về hai phía |
+| Seyyed Hossein Nasr | Mỗi truyền thống chính thống là hình thức thiêng toàn vẹn thống nhất ở tầng nguyên lý tối cao | Tri thức thiêng, truyền thừa chính thống và chiều sâu hình thức của từng con đường | Tiêu chuẩn phân biệt chính thống và suy biến cần một siêu hình học truyền thống đầy đủ |
+| Paul Knitter | Các tôn giáo gặp nhau qua đối thoại tương quan về thần bí, tối hậu và giải phóng | Thực hành giải phóng, quan tâm tới người nghèo và trách nhiệm với hành tinh chung | Tiêu chuẩn giải phóng có thể trở thành thước đo bên ngoài mới áp lên mọi truyền thống |
 
 ## Tác phẩm / nguồn gợi ý
 
-Các nguồn sau giúp đi từ khái quát sang lập luận cụ thể:
+Năm tác phẩm dưới đây được trình bày theo thứ tự từ hệ thống đa nguyên đầy đủ nhất tới bao hàm luận thần học, tới truyền thống tri thức thiêng, tới bản đồ các thần học tôn giáo và tới nghiên cứu văn kiện Công đồng. Mỗi tác phẩm nên được đọc với một câu hỏi trong bản đồ câu hỏi mở bên cạnh, thay vì đọc như một khối văn bản phải nuốt trọn từ đầu tới cuối.
 
-- *Hick — An Interpretation of Religion*
-- *Rahner — Theological Investigations*
-- *Nasr — Knowledge and the Sacred*
+### Hick — An Interpretation of Religion
 
-Một cách đọc hiệu quả là chọn một câu hỏi trọng tâm ở trên, rồi lần theo câu trả lời của từng nguồn.
+- **Bàn gì:** Tác phẩm năm 1973 hệ thống hóa giả thuyết đa nguyên: Thực tại tối thượng tự thân vượt mọi phạm trù nhân cách và phi nhân cách, các tôn giáo lớn là những biểu hiện hiện tượng có điều kiện văn hóa của Thực tại ấy, và tôn giáo được đánh giá bằng biến chuyển cứu rỗi từ tự kỷ trung tâm sang Thực tại trung tâm. Hick phân tích kinh nghiệm tôn giáo, ngôn ngữ biểu tượng và các tuyên bố độc quyền của từng truyền thống dưới khung phân biệt giữa Thực tại tự thân và biểu hiện của Thực tại.
+- **Vì sao nên đọc:** Đây là hệ thống triết học đa nguyên hoàn chỉnh nhất trong triết học tôn giáo thế kỷ hai mươi, và bất kỳ ai muốn bảo vệ độc nhất luận hay bao hàm luận đều phải trả lời mô hình này ở dạng mạnh nhất của nó thay vì chỉ phê phán một khẩu hiệu đa nguyên mơ hồ. Đọc Hick giúp thấy rõ chi phí của việc giữ một Thực tại vượt mọi mô tả.
+- **Đọc từ đâu:** Đọc phần mở đầu đặt vấn đề đa nguyên tôn giáo, tiếp theo là các chương bàn về Thực tại vượt phạm trù và các biểu hiện hiện tượng của Thực tại trong những truyền thống lớn, rồi chương về tiêu chuẩn cứu rỗi là biến chuyển từ tự kỷ trung tâm sang Thực tại trung tâm, và cuối cùng là chương kết luận về hàm ý cho tự hiểu của từng tôn giáo. Trong khi đọc, hãy ghi lại mỗi lần Hick phân biệt chân lý theo nghĩa mô tả chính xác với chân lý theo nghĩa có hiệu lực cứu rỗi.
+
+### Rahner — Theological Investigations
+
+- **Bàn gì:** Bộ tiểu luận thần học nhiều tập của Rahner gồm các bài viết then chốt về Cơ đốc giáo và các tôn giáo phi Kitô giáo, về Kitô hữu vô danh, về kinh nghiệm siêu việt và về ý muốn cứu rỗi phổ quát của Thượng đế. Rahner dựng một thần học nhân học trong đó ân sủng là điều kiện siêu nhiên phổ quát của mọi kinh nghiệm con người, vì thế cứu rỗi có thể hoạt động ngoài ranh giới tuyên xưng Kitô giáo hữu hình.
+- **Vì sao nên đọc:** Đây là nguồn gốc hệ thống của bao hàm luận hiện đại, cho thấy một mô hình có thể giữ trung tâm Kitô giáo trong khi mở ra cứu rỗi phổ quát bằng lập luận siêu hình học chứ không chỉ bằng thiện chí mục vụ. Đối chiếu Rahner với Hick giúp thấy rõ hai cách khác nhau để công nhận giá trị của người khác.
+- **Đọc từ đâu:** Bắt đầu với bài tiểu luận về Cơ đốc giáo và các tôn giáo phi Kitô giáo để nắm khung bao hàm, chuyển sang bài về Kitô hữu vô danh để thấy khái niệm then chốt được định nghĩa, rồi đọc các bài về kinh nghiệm siêu việt và về tính vô điều kiện của ân sủng để hiểu tiền đề nhân học đứng sau khái niệm ấy. Hãy đánh dấu mọi đoạn Rahner phân biệt tầng tiền khái niệm của kinh nghiệm với tầng khái niệm của tuyên xưng đức tin.
+
+### Nasr — Knowledge and the Sacred
+
+- **Bàn gì:** Tác phẩm gồm các bài giảng Gifford năm 1981 bàn về tri thức thiêng như một dạng tri thức có nền tảng siêu hình, về phê phán chủ nghĩa duy khoa học hiện đại, về thống nhất siêu việt của các tôn giáo chính thống và về sự cần thiết của các hình thức thiêng khác nhau. Nasr cho rằng mỗi truyền thống chính thống bảo tồn một con đường toàn vẹn tới Thực tại tối cao qua kinh văn, nghi lễ và truyền thừa thiêng liêng của chính nó.
+- **Vì sao nên đọc:** Đây là đối trọng quan trọng nhất đối với đa nguyên luận trừu tượng kiểu Hick trong danh sách này, vì Nasr bảo vệ chiều sâu hình thức và tính toàn vẹn thiêng của từng truyền thống thay vì quy chúng về một chức năng chung. Đọc Nasr giúp người đọc không xem sự khác biệt tôn giáo là vấn đề cần xóa bỏ bằng một khung trừu tượng.
+- **Đọc từ đâu:** Đọc các chương đầu về bản chất của tri thức thiêng và về khủng hoảng của tri thức hiện đại, chuyển sang các chương bàn về thống nhất siêu việt của các tôn giáo và về hình thức thiêng của từng truyền thống, rồi đọc chương kết luận về ý nghĩa của tri thức thiêng đối với con người hiện đại. Trong khi đọc, hãy ghi lại cách Nasr phân biệt thống nhất ở tầng nguyên lý với đa dạng ở tầng hình thức.
+
+### Knitter — Introducing Theologies of Religions
+
+- **Bàn gì:** Tác phẩm năm 2002 là bản đồ tổng hợp các thần học tôn giáo, trình bày độc nhất luận, bao hàm luận và đa nguyên luận, phân tích giới hạn của từng mô hình, rồi đề xuất một đa nguyên tương quan và giải phóng nhấn mạnh đối thoại, kinh nghiệm thần bí và thực hành quan tâm tới người nghèo cùng hành tinh chung. Knitter đặt câu hỏi về những tiêu chuẩn nào nên dùng để đánh giá các tôn giáo khi chúng gặp nhau.
+- **Vì sao nên đọc:** Đây là tác phẩm nhập môn tốt nhất để nắm toàn bộ bản đồ lập trường trước khi đi sâu vào từng tác giả, đồng thời nó đưa tiêu chuẩn thực hành giải phóng vào tranh luận vốn thường chỉ xoay quanh giáo lý và cứu rỗi cá nhân. Người đọc mới nên bắt đầu từ Knitter để thấy mình đang đứng ở đâu trên bản đồ trước khi đọc các hệ thống khó hơn.
+- **Đọc từ đâu:** Đọc các chương trình bày ba mô hình cổ điển theo thứ tự, tiếp theo là chương phê phán đa nguyên luận kiểu Hick, rồi các chương về mô hình tương quan và giải phóng của chính Knitter cùng phần kết luận về đối thoại liên tôn. Hãy lập một bảng nhỏ gồm tên mô hình, tiêu chuẩn chân lý của mô hình và ví dụ thực hành của mô hình trong lúc đọc.
+
+### D'Costa — The Second Vatican Council on the Religions
+
+- **Bàn gì:** Tác phẩm năm 1986 phân tích cách Công đồng Vatican II nói về các tôn giáo khác qua các văn kiện Lumen Gentium, Nostra Aetate và Ad Gentes, đặc biệt là cách Công đồng công nhận yếu tố chân lý và thánh thiện ngoài ranh giới hữu hình của giáo hội trong khi vẫn khẳng định tính trung gian duy nhất của Đức Kitô và sứ mạng truyền giáo. D'Costa dùng phân tích này để bảo vệ bao hàm luận Công giáo và phê phán đa nguyên luận của Hick.
+- **Vì sao nên đọc:** Đây là nguồn chính để hiểu bao hàm luận không phải là một khẩu hiệu mơ hồ mà là một lập trường có căn cứ văn kiện và truyền thống, đồng thời nó cho thấy cách một nhà thần học độc nhất truyền thống có thể học được điều gì từ Công đồng mà không từ bỏ trung tâm Kitô giáo. Đối chiếu D'Costa với Hick và Rahner giúp thấy ba cách đặt quan hệ giữa trung tâm và phần còn lại.
+- **Đọc từ đâu:** Đọc phần phân tích Lumen Gentium điều 16 về những người ngoài giáo hội hữu hình, chuyển sang phân tích Nostra Aetate về thái độ của giáo hội đối với các tôn giáo phi Kitô giáo, rồi đọc phần kết luận nơi D'Costa đối thoại trực tiếp với Hick và với các mô hình đa nguyên. Trong khi đọc, hãy trích lại nguyên văn các câu văn kiện và ghi chú D'Costa diễn giải câu ấy theo hướng nào.
 
 ## Lộ trình đọc gợi ý
 
-1. Đọc phần **Khái quát** để nắm đối tượng và phạm vi của chủ đề.
-2. Đi qua các **khái niệm then chốt** (Độc nhất luận, Bao hàm luận, Đa nguyên luận và Đối thoại, ...) và tự đặt định nghĩa làm việc cho từng khái niệm.
-3. Chọn một góc nhìn trong **Bản đồ câu hỏi** (ví dụ: Bản chất & định nghĩa) và lần theo từng câu hỏi.
-4. Đối chiếu các lập trường qua tên tác giả/tác phẩm, chú ý điểm họ bất đồng.
-5. Mở rộng sang các chủ đề liên quan: Triết học tôn giáo, Triết học so sánh và Chủ nghĩa phổ quát đạo đức.
+1. Đọc phần Khái quát và tự viết định nghĩa làm việc của đa nguyên mô tả và đa nguyên luận trong hai câu riêng biệt, rồi ghi rõ điều gì sẽ thay đổi ở định nghĩa thứ hai nếu một mô hình bao hàm được chấp nhận thay vì đa nguyên luận.
+2. Đi qua bốn khái niệm đầu là Độc nhất luận, Bao hàm luận, Đa nguyên luận và Đối thoại, mỗi khái niệm tự đặt một ví dụ tôn giáo cụ thể ngoài sách rồi kiểm tra ví dụ ấy thuộc mô hình nào và còn giữ được tự hiểu của người trong cuộc hay không.
+3. Làm việc với câu hỏi Bản chất và định nghĩa bằng cách chọn một tuyên bố độc quyền cụ thể, tách thành phần chân lý mệnh đề, thành phần con đường cứu rỗi và thành phần tính chính xác cuối cùng của mô tả, rồi áp tiêu chuẩn đánh giá riêng cho từng thành phần.
+4. Đọc Hick ở dạng có hệ thống nhất trong An Interpretation of Religion, viết lại phân biệt giữa Thực tại tự thân và biểu hiện hiện tượng, dựng phản đối mạnh nhất từ phía Nasr hoặc D'Costa, rồi đọc lại cách Hick trả lời bằng tiêu chuẩn biến chuyển cứu rỗi.
+5. Đối chiếu Rahner và D'Costa trên cùng một văn kiện hoặc cùng một tuyên bố về cứu rỗi ngoài giáo hội, ghi vào bảng ba cột gồm điều bao hàm luận công nhận, điều bao hàm luận giữ lại cho trung tâm và điều người ngoài trung tâm có thể không chấp nhận trong mô hình ấy.
+6. Đọc Nasr về thống nhất siêu việt và đa dạng hình thức, áp khung nguyên lý và hình thức lên một cặp thực hành tôn giáo cụ thể, rồi kiểm tra xem khung này có tôn trọng tự hiểu của cả hai phía hay đang áp một siêu hình học bên ngoài lên chúng.
+7. Đọc Knitter để lập bản đồ đầy đủ các thần học tôn giáo, tự viết một đoạn ngắn bảo vệ một trong ba mô hình đối với sự đa dạng tôn giáo và một đoạn ngắn tấn công chính mô hình vừa bảo vệ bằng tiêu chuẩn thực hành giải phóng của Knitter.
+8. Hoàn thành bằng một cuộc đối thoại thực hành có thật hoặc mô phỏng, trong đó người đọc trình bày tự hiểu của một truyền thống khác cho một người thuộc truyền thống ấy kiểm tra, ghi lại chỗ diễn giải của mình bị sửa chữa và chuyển sang ba chủ đề liên quan với các câu hỏi đã chuẩn bị từ bảng so sánh.
 
 ## Điều cần ghi nhớ
 
-- **Đa nguyên tôn giáo** là một vấn đề có cấu trúc, nên đọc bằng câu hỏi, khái niệm và lập luận — không chỉ bằng khẩu hiệu.
-- Các khái niệm Độc nhất luận, Bao hàm luận và Đa nguyên luận, ... là điểm tựa để tránh nói quá chung.
-- Cần phân biệt rõ các góc nhìn như bản chất & định nghĩa, nguồn gốc & lịch sử và các lập trường (và các góc khác), vì mỗi góc đặt một kiểu câu hỏi khác.
-- Chủ đề này nối trực tiếp với Triết học tôn giáo, Triết học so sánh và Chủ nghĩa phổ quát đạo đức, nên không nên đọc cô lập.
+> Đa nguyên tôn giáo không hỏi trước hết là có nên khoan dung với người khác hay không, mà hỏi chân lý và cứu rỗi nên được phân phối như thế nào giữa các truyền thống, và tiêu chuẩn nào đang được dùng để phân phối ấy.
+> Độc nhất luận giữ một trung tâm duy nhất và xem khác biệt chủ yếu là thiếu sót, bao hàm luận giữ một trung tâm viên mãn và công nhận chân lý một phần ở bên ngoài, còn đa nguyên luận xóa bỏ đặc quyền trung tâm và xem khác biệt là các đáp trả văn hóa đối với cùng một Thực tại.
+> Phân biệt đa nguyên mô tả với đa nguyên luận, khoan dung xã hội với đồng ý triết học, và Thực tại tự thân với biểu hiện hiện tượng là ba thao tác giữ cho toàn bộ tranh luận không trượt khỏi nghĩa ban đầu của nó.
+
+- Phân biệt chân lý mệnh đề, hiệu lực cứu rỗi và tính chính xác cuối cùng của mô tả trong mọi lần dùng chữ đúng về một tôn giáo, vì ba nghĩa này chịu các tiêu chuẩn đánh giá khác nhau và gộp chúng làm một là nguồn gốc của phần lớn bế tắc trong tranh luận đa nguyên.
+- Phân biệt công nhận thiện đạo đức bên ngoài với công nhận cứu rỗi đầy đủ bên ngoài, vì một mô hình có thể làm điều thứ nhất trong khi vẫn phủ nhận điều thứ hai như độc nhất luận vẫn làm.
+- Đọc Hick để thấy sức mạnh và chi phí của việc đặt Thực tại tự thân sau mọi biểu hiện, đọc Rahner và D'Costa để thấy cách bao hàm luận giữ trung tâm trong khi mở ra bên ngoài, đọc Nasr để không làm phẳng chiều sâu hình thức của từng truyền thống, và đọc Knitter để đưa thực hành giải phóng vào tiêu chuẩn đánh giá.
+- Nhớ rằng đối thoại liên tôn đạt được thành quả vững chắc nhất ở tầng hợp tác thực hành và hiểu biết tự hiểu của nhau, trong khi đồng thuận về chân lý tối hậu vẫn là vùng tranh luận mở cần tiếp tục bằng lập luận chứ không thể giả vờ đã giải quyết bằng thiện chí xã giao.
+
+Ai kết thúc chủ đề này mà chỉ nhớ ba nhãn độc nhất, bao hàm và đa nguyên thì chưa học được điều quan trọng nhất, vì điều cần nắm là cách dựng lại một mô hình ở dạng mạnh nhất, nêu rõ chân lý và cứu rỗi đang được định nghĩa thế nào trong mô hình ấy, bảo vệ tự hiểu của người trong cuộc trước mọi diễn giải từ bên ngoài và quyết định kết luận tối thiểu mà căn cứ thực sự cho phép.
 
 ## Chủ đề liên quan trong bản đồ
 
-- Triết học tôn giáo
-- Triết học so sánh
-- Chủ nghĩa phổ quát đạo đức
+### Triết học tôn giáo — triet-hoc-ton-giao
+
+Chủ đề triết học tôn giáo cung cấp khung phương pháp chung cho toàn bộ tranh luận về đa nguyên, vì nó rèn luyện các thao tác phân tích khái niệm, dựng lại lập luận và phân biệt các nguồn thẩm quyền là lý trí, mặc khải và kinh nghiệm tôn giáo. Ba mô hình độc nhất, bao hàm và đa nguyên đều là những lập trường triết học tôn giáo theo nghĩa này, vì chúng đều phải nói rõ mình dựa trên tiền đề nào, dùng tiêu chuẩn đúng sai nào và chấp nhận chi phí nào khi đối mặt với phản đối mạnh nhất. Học chủ đề hiện tại trước sẽ giúp người đọc triết học tôn giáo thấy rằng câu hỏi về Thượng đế, đức tin và kinh nghiệm không đứng một mình mà luôn gặp câu hỏi về sự đa dạng của các cộng đoàn tin khác nhau.
+
+Ngược lại, chủ đề hiện tại mở rộng ra ngoài khung chung ấy tới cấu trúc ba mô hình và tới thực hành đối thoại liên tôn, nên hai chủ đề bổ sung nhau theo hướng một bên đào sâu trục lý trí, mặc khải và kinh nghiệm, một bên đặt trục ấy vào toàn cảnh của nhiều truyền thống cùng tồn tại trong một thế giới chung. Người đọc nên chuyển qua lại giữa hai chủ đề mỗi khi gặp một tuyên bố về chân lý tôn giáo, để kiểm tra tuyên bố ấy có được biện minh bằng tiêu chuẩn chung hay chỉ bằng thẩm quyền nội bộ của một cộng đoàn.
+
+### Triết học so sánh — triet-hoc-so-sanh
+
+Chủ đề triết học so sánh là nơi phương pháp so sánh giữa các truyền thống được rèn luyện một cách trực tiếp, vì mọi mô hình trong chủ đề này đều là những bài tập so sánh có mức độ trừu tượng khác nhau. Hick so sánh các tôn giáo bằng khung Thực tại tự thân và biểu hiện hiện tượng, Rahner so sánh bằng khung trung tâm Kitô giáo và phần được bao hàm, Nasr so sánh bằng khung nguyên lý thống nhất và hình thức đa dạng, còn Knitter so sánh bằng khung đối thoại tương quan và thực hành giải phóng chung. So sánh triết học cẩn thận buộc người đọc phải học tự hiểu của từng truyền thống trước khi xếp loại truyền thống ấy vào một mô hình.
+
+Ngược lại, chủ đề hiện tại cho triết học so sánh một bài toán cụ thể để luyện phương pháp ấy, đó là làm thế nào so sánh mà không xóa bỏ sự khác biệt, làm thế nào công nhận giá trị của bên kia mà không áp đặt phạm trù của mình lên đời sống của bên kia, và làm thế nào kết luận về chân lý chung mà không biến kết luận thành một khẩu hiệu hòa nhã. Hai chủ đề cùng nhau tạo thành một cặp đọc tự nhiên, trong đó triết học so sánh cung cấp kỷ luật phương pháp còn đa nguyên tôn giáo cung cấp trường hợp kiểm tra khó nhất cho kỷ luật ấy.
+
+### Chủ nghĩa phổ quát đạo đức — chu-nghia-pho-quat-dao-duc
+
+Chủ đề chủ nghĩa phổ quát đạo đức kiểm tra một tiền đề thầm lặng của nhiều mô hình đa nguyên, đó là các giá trị như tình yêu vị tha, công lý, lòng thương xót và giải phóng khỏi ích kỷ có phải là những chuẩn mực phổ quát để đánh giá mọi truyền thống hay không. Hick dùng biến chuyển từ tự kỷ trung tâm sang Thực tại trung tâm như một tiêu chuẩn cứu rỗi có thể áp dụng cho mọi truyền thống lớn, và Knitter dùng quan tâm tới người nghèo cùng hành tinh chung như một tiêu chuẩn thực hành phổ quát, nên cả hai mô hình đều ngầm dựa vào một dạng phổ quát đạo đức nào đó. Hiểu chủ đề phổ quát đạo đức giúp người đọc đánh giá xem tiêu chuẩn chung này có trung lập thực sự hay chỉ là quan điểm của một truyền thống hiện đại được phổ quát hóa.
+
+Ngược lại, chủ đề hiện tại đặt câu hỏi sắc bén trở lại cho chủ nghĩa phổ quát đạo đức, đó là một chuẩn đạo đức phổ quát có thể đứng vững giữa các truyền thống tự hiểu khác nhau như thế nào, và liệu việc công nhận các truyền thống khác có đòi hỏi một nền tảng đạo đức chung hay chỉ đòi hỏi khoan dung xã hội cùng hợp tác thực hành. Đọc hai chủ đề cạnh nhau giúp người đọc phân biệt ba tầng khác nhau là cùng tồn tại hòa bình nhờ khoan dung, hợp tác đạo đức chung vì khổ đau chung, và đồng ý triết học về bản chất tối hậu của Thực tại, trong đó tầng thứ nhất dễ đạt nhất và tầng thứ ba vẫn là vùng tranh luận mở của toàn bộ bản đồ.
